@@ -1,5 +1,9 @@
 # Release compatibility checklist
 
+## Code style
+
+- Always use curly braces for conditional and loop bodies, including single-statement bodies; do not write single-line unbraced conditions.
+
 Apply this release rule across the user's legacy Thunderbird add-ons, including QuickFolders, quickFilters, FiltaQuilla, and SmartTemplates:
 
 - Release notes (`release-notes.html` and `release-notes.md`) describe the completed release. Do not add "work in progress", "WIP", or equivalent labels unless the user explicitly requests them. This is independent of retaining `preXX` during testing and accurately labeling publication status in `version.html`.
@@ -12,3 +16,4 @@ Apply this release rule across the user's legacy Thunderbird add-ons, including 
 - Experimental add-ons require manual ATN review. Plan submission preferably 10 days before the relevant Thunderbird release, with one week as the normal minimum lead time. These are planning buffers, not guaranteed review times; flag a shorter window when assessing release readiness.
 - If the live ATN version list cannot be read, report that limitation rather than claiming the highest accepted version was verified.
 - Keep the `preXX` suffix during preparation and testing; remove it only when the release is fully ready, immediately before the final release commits.
+- Across all of the user's add-ons, the user runs the XPI build themselves, typically using `build.bat`. Prepare changes for testing and let the user build; do not run the build or package an XPI unless they explicitly request it.

@@ -300,8 +300,29 @@
     
     -->
 		<a name="6.19">&nbsp;</a>
+		<a name="6.19.1">&nbsp;</a>
 		<li>
-		  <h4>Version 6.19 - WIP (submitted to ATN for review)</h4>
+		  <h4>Version 6.19.1 - WIP</h4>
+		  <div class="psa announcement">
+		    <p><strong class="emphasis">Thunderbird 162 drag-and-drop quick fix available</strong></p>
+		    <p>
+		      If dragging messages onto QuickFolders tabs fails in Thunderbird 162,
+		      get the quick fix from <a href="https://github.com/RealRaven2000/QuickFolders/issues/728">[issue 728]</a>
+		      while QuickFolders 6.19.1 is still pending publication on Thunderbird Add-ons.
+		    </p>
+		  </div>
+		  <ul>
+				<h4 class="inList">Maintenance Version 6.19.1</h4>
+				<li>
+					Fixed dragging messages onto QuickFolders tabs in Thunderbird 162. 
+					The move could fail when <code>msgWindow</code> was unavailable.
+					Thunderbird 162 also changed the copy service to accept an 
+					<code>isUserAction</code> flag instead of a message window; 
+					QuickFolders now passes the appropriate argument for each version 
+					and supplies the window when retrieving a drag session.
+					<a href="https://github.com/RealRaven2000/QuickFolders/issues/728">[issue 728]</a>
+				</li>
+		  </ul>
 		  <ul>
 				<h4 class="inList">Improvements</h4>
 				<li>

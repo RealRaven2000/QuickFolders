@@ -9666,10 +9666,10 @@ QuickFolders.Interface = {
       let toolbarId = "QuickFolders-PreviewToolbarPanel"; // (selector=="messageWindow") ? "QuickFolders-PreviewToolbarPanel-Single" :
 
       let currentFolderBar = doc.getElementById(toolbarId);
-      if (optionsOrEvent.display && !currentFolderBar) {
+      if (optionsOrEvent.display && !isFromWindow && !currentFolderBar) {
         if (!contentWin.QuickFolders_injectCurrentFolderBar) {
-          let cw = gTabmail.currentTabInfo.chromeBrowser.contentWindow;
-          if (cw && cw) {
+          let cw = contentWin;
+          if (cw) {
             // optionally inject script again, depending on your loader API
             // messenger.WindowListener.loadScript
             safeLoadScript(cw, "chrome/content/scripts/qf-3pane.js");
@@ -9686,7 +9686,7 @@ QuickFolders.Interface = {
               "interface.currentFolderBar",
               currentFolderBar
                 ? "Toolbar ready: injection returned an existing panel."
-                : "Injection scheduled; toolbar is not ready yet."
+                : "Injection finished without a toolbar panel."
               );
             }
           } catch (ex) {

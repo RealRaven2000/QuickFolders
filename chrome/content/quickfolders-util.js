@@ -777,7 +777,7 @@ QuickFolders.Util = {
     if (!dragSession) {
       dragSession = Cc["@mozilla.org/widget/dragservice;1"]
         .getService(Ci.nsIDragService)
-        .getCurrentSession();
+        .getCurrentSession(window);
     }
 
     // alert ("numDropItems = " + dragSession.numDropItems + ", isDataFlavorSupported=" + dragSession.isDataFlavorSupported("text/x-moz-folder"));
@@ -839,7 +839,11 @@ QuickFolders.Util = {
     const Ci = Components.interfaces,
       Cr = Components.results,
       util = QuickFolders.Util,
-      mw = top?.msgWindow || msgWindow;
+      // Thunderbird 162 replaced the message-window argument with isUserAction.
+      // Earlier versions still use the window for prompts and undo.
+      copyContext = util.versionGreaterOrEqual(util.ApplicationVersion, "162.0")
+        ? true
+        : (top?.msgWindow || window.msgWindow || null);
 
     const isMove = !makeCopy;
     let step = 0;
@@ -1001,7 +1005,7 @@ QuickFolders.Util = {
               targetFolder,
               isMove && sourceFolder.canDeleteMessages,
               param5,
-              mw, // msgWindow
+              copyContext, // isUserAction in TB 162+, otherwise nsIMsgWindow
               true, // allowUndo
             );
           });
@@ -1049,20 +1053,17 @@ QuickFolders.Util = {
       step = 6;
       targetFolder = targetFolder.QueryInterface(Ci.nsIMsgFolder);
       step = 7;
-      // util.logDebugOptional('dnd,quickMove,dragToNew', ...)
-      if (QuickFolders.Preferences.isDebugOption("dnd,quickMove,dragToNew")) {
-        console.log(
-          `QuickFolders.Util.moveMessages()
-  calling copyMessages (
+      util.logDebugOptional(
+        "dnd,quickMove,dragToNew",
+          `QuickFolders.Util.moveMessages() calling copyMessages (
 sourceFolder = ${sourceFolder.prettyName || sourceFolder.localizedName} ,
 messages = ${messageList} ,
 destinationFolder = ${targetFolder.prettyName || targetFolder.localizedName} ,
 isMove = ${isMove} 
 listener = ${QuickFolders.CopyListener} ,
-window = ${mw} ,
+copyContext = ${copyContext} ,
 allowUndo = true)`,
-        );
-      }
+      );
       let currentTab = tabmail.selectedTab;
 
       // workaround to sync imap server:

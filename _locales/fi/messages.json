@@ -439,7 +439,7 @@
   },
   "whats-new-list": {
     "description": "🇫🇮 change log",
-    "message": "{L} {b}{+extensionName}{/b} on nyt yhteensopiva Thunderbird 162:n kanssa.{/L}{L} Korvasimme vanhan rekisteröinti-ikkunan uudella HTML-muotoisella lisenssivälilehdellä. Sen asettelu on selkeämpi ja helppokäyttöisempi, ja se toimii luotettavammin Thunderbirdin eri versioissa. [issue 723]{/L}{L} Korjasimme nykyisen kansion työkalupalkin näkyvyyssäätimet: päävalikon komento vaihtaa nyt palkin näkyvyyttä, ja lisäasetus määrittää näkyvyyden käynnistyksen yhteydessä sekä ottaa muutokset käyttöön heti. [issue 722]{/L}{L} Korjasimme Etsi viestejä -kansion komennon, joka avasi tyhjän ikkunan Thunderbird 160:ssa. [issue 724]{/L}"
+    "message": "{L} {b class=maintenance}6.19.1{/b} Korjattu viestien vetäminen QuickFolders-välilehdille Thunderbird 162:ssa. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} on nyt yhteensopiva Thunderbird 162:n kanssa.{/L}{L} Korvasimme vanhan rekisteröinti-ikkunan uudella HTML-muotoisella lisenssivälilehdellä. Sen asettelu on selkeämpi ja helppokäyttöisempi, ja se toimii luotettavammin Thunderbirdin eri versioissa. [issue 723]{/L}{L} Korjasimme nykyisen kansion työkalupalkin näkyvyyssäätimet: päävalikon komento vaihtaa nyt palkin näkyvyyttä, ja lisäasetus määrittää näkyvyyden käynnistyksen yhteydessä sekä ottaa muutokset käyttöön heti. [issue 722]{/L}{L} Korjasimme Etsi viestejä -kansion komennon, joka avasi tyhjän ikkunan Thunderbird 160:ssa. [issue 724]{/L}"
   },
   "whats-new-maintenance": {
     "message": "Ylläpitopäivitys $ver$. Tämä versio korjaa edellisen version aiheuttamia kiireellisiä regressiovirheitä.",

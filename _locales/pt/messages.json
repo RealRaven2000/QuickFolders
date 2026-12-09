@@ -2499,7 +2499,7 @@
   },
   "whats-new-list": {
     "description": "🇵🇹 change log",
-    "message": "{L} {b}{+extensionName}{/b} agora é compatível com o Thunderbird 162.{/L}{L} Substituímos a antiga janela de registo por um novo separador HTML de licença. Tem um esquema mais claro e acessível e funciona de forma mais fiável em várias versões do Thunderbird. [issue 723]{/L}{L} Corrigimos os controlos de visibilidade da barra de ferramentas da pasta atual: o comando do menu principal alterna agora a sua apresentação, e a opção avançada controla a visibilidade no arranque e aplica as alterações de imediato. [issue 722]{/L}{L} Corrigimos o comando da pasta Procurar mensagens, que abria uma janela vazia no Thunderbird 160. [issue 724]{/L}"
+    "message": "{L} {b class=maintenance}6.19.1{/b} Corrigido o arrastar de mensagens para separadores do QuickFolders no Thunderbird 162. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} agora é compatível com o Thunderbird 162.{/L}{L} Substituímos a antiga janela de registo por um novo separador HTML de licença. Tem um esquema mais claro e acessível e funciona de forma mais fiável em várias versões do Thunderbird. [issue 723]{/L}{L} Corrigimos os controlos de visibilidade da barra de ferramentas da pasta atual: o comando do menu principal alterna agora a sua apresentação, e a opção avançada controla a visibilidade no arranque e aplica as alterações de imediato. [issue 722]{/L}{L} Corrigimos o comando da pasta Procurar mensagens, que abria uma janela vazia no Thunderbird 160. [issue 724]{/L}"
   },
   "whats-new-maintenance": {
     "message": "Atualização de manutenção $ver$. Esta versão corrige regressões urgentes introduzidas na versão anterior.",

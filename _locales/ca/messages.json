@@ -2447,7 +2447,7 @@
   },
   "whats-new-list": {
     "description": "🇨🇦 change log",
-    "message": "{L} {b}{+extensionName}{/b} ara és compatible amb Thunderbird 162.{/L}{L} Hem substituït el diàleg de registre antic per una nova pestanya HTML de llicència. Ofereix un disseny més clar i accessible i funciona de manera més fiable en diferents versions del Thunderbird. [issue 723]{/L}{L} Hem corregit els controls de visibilitat de la barra d'eines de la carpeta actual: l'ordre del menú principal ara alterna entre mostrar-la i ocultar-la, i l'opció avançada controla la visibilitat a l'inici i aplica els canvis immediatament. [issue 722]{/L}{L} Hem corregit l'ordre de carpeta «Cerca missatges», que obria una finestra buida al Thunderbird 160. [issue 724]{/L}"
+    "message": "{L} {b class=maintenance}6.19.1{/b} S’ha corregit l’arrossegament de missatges a pestanyes de QuickFolders al Thunderbird 162. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} ara és compatible amb Thunderbird 162.{/L}{L} Hem substituït el diàleg de registre antic per una nova pestanya HTML de llicència. Ofereix un disseny més clar i accessible i funciona de manera més fiable en diferents versions del Thunderbird. [issue 723]{/L}{L} Hem corregit els controls de visibilitat de la barra d'eines de la carpeta actual: l'ordre del menú principal ara alterna entre mostrar-la i ocultar-la, i l'opció avançada controla la visibilitat a l'inici i aplica els canvis immediatament. [issue 722]{/L}{L} Hem corregit l'ordre de carpeta «Cerca missatges», que obria una finestra buida al Thunderbird 160. [issue 724]{/L}"
   },
   "whats-new-maintenance": {
     "message": "Actualització de manteniment $ver$. Aquesta versió corregeix regressions urgents de la versió anterior.",

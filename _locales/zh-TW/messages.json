@@ -2472,7 +2472,7 @@
   },
   "whats-new-list": {
     "description": "🇹🇼 change log",
-    "message": "{L} {b}{+extensionName}{/b} 現已相容於 Thunderbird 162。{/L}{L} 我們以新的 HTML 授權分頁取代舊的註冊對話方塊。新介面版面更清楚、易於使用，且在不同 Thunderbird 版本中運作更可靠。 [issue 723]{/L}{L} 修正了目前資料夾工具列的顯示控制：主選單命令現在可切換顯示與隱藏，進階設定可控制啟動時是否顯示，並會立即套用變更。 [issue 722]{/L}{L} 修正了「搜尋郵件」資料夾命令在 Thunderbird 160 中開啟空白視窗的問題。 [issue 724]{/L}"
+    "message": "{L} {b class=maintenance}6.19.1{/b} 修正 Thunderbird 162 中將郵件拖放至 QuickFolders 分頁的問題。 [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} 現已相容於 Thunderbird 162。{/L}{L} 我們以新的 HTML 授權分頁取代舊的註冊對話方塊。新介面版面更清楚、易於使用，且在不同 Thunderbird 版本中運作更可靠。 [issue 723]{/L}{L} 修正了目前資料夾工具列的顯示控制：主選單命令現在可切換顯示與隱藏，進階設定可控制啟動時是否顯示，並會立即套用變更。 [issue 722]{/L}{L} 修正了「搜尋郵件」資料夾命令在 Thunderbird 160 中開啟空白視窗的問題。 [issue 724]{/L}"
   },
   "whats-new-maintenance": {
     "message": "維護更新 $ver$。此版本修正了上一版本引入、需要緊急處理的回歸問題。",

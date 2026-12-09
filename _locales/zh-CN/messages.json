@@ -2461,7 +2461,7 @@
   },
   "whats-new-list": {
     "description": "🇨🇳 change log",
-    "message": "{L} {b}{+extensionName}{/b} 现已兼容 Thunderbird 162。{/L}{L} 我们用新的 HTML 许可证标签页替换了旧的注册对话框。新界面布局更清晰、易于访问，并且在不同 Thunderbird 版本中运行更可靠。 [issue 723]{/L}{L} 修复了当前文件夹工具栏的显示控制：主菜单命令现在可切换显示与隐藏，高级设置可控制启动时是否显示，并会立即应用更改。 [issue 722]{/L}{L} 修复了“搜索邮件”文件夹命令在 Thunderbird 160 中打开空窗口的问题。 [issue 724]{/L}"
+    "message": "{L} {b class=maintenance}6.19.1{/b} 修复了 Thunderbird 162 中将邮件拖放到 QuickFolders 标签页的问题。 [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} 现已兼容 Thunderbird 162。{/L}{L} 我们用新的 HTML 许可证标签页替换了旧的注册对话框。新界面布局更清晰、易于访问，并且在不同 Thunderbird 版本中运行更可靠。 [issue 723]{/L}{L} 修复了当前文件夹工具栏的显示控制：主菜单命令现在可切换显示与隐藏，高级设置可控制启动时是否显示，并会立即应用更改。 [issue 722]{/L}{L} 修复了“搜索邮件”文件夹命令在 Thunderbird 160 中打开空窗口的问题。 [issue 724]{/L}"
   },
   "whats-new-maintenance": {
     "message": "维护更新 $ver$。此版本修复了上一版本引入、需要紧急处理的回归问题。",

@@ -2535,7 +2535,7 @@
   },
   "whats-new-list": {
     "description": "🇸🇪 change log",
-    "message": "{L} {b}{+extensionName}{/b} är nu kompatibelt med Thunderbird 162.{/L}{L} Den gamla registreringsdialogrutan har ersatts med en ny HTML-flik för licensen. Den har en tydligare och mer tillgänglig layout och fungerar tillförlitligare med olika Thunderbird-versioner. [issue 723]{/L}{L} Vi har rättat synlighetskontrollerna för verktygsfältet för aktuell mapp: kommandot i huvudmenyn växlar nu visningen, och den avancerade inställningen styr synligheten vid start och tillämpar ändringar direkt. [issue 722]{/L}{L} Vi har rättat mappkommandot Sök meddelanden, som öppnade ett tomt fönster i Thunderbird 160. [issue 724]{/L}"
+    "message": "{L} {b class=maintenance}6.19.1{/b} Fixade att dra meddelanden till QuickFolders-flikar i Thunderbird 162. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} är nu kompatibelt med Thunderbird 162.{/L}{L} Den gamla registreringsdialogrutan har ersatts med en ny HTML-flik för licensen. Den har en tydligare och mer tillgänglig layout och fungerar tillförlitligare med olika Thunderbird-versioner. [issue 723]{/L}{L} Vi har rättat synlighetskontrollerna för verktygsfältet för aktuell mapp: kommandot i huvudmenyn växlar nu visningen, och den avancerade inställningen styr synligheten vid start och tillämpar ändringar direkt. [issue 722]{/L}{L} Vi har rättat mappkommandot Sök meddelanden, som öppnade ett tomt fönster i Thunderbird 160. [issue 724]{/L}"
   },
   "whats-new-maintenance": {
     "message": "Underhållsuppdatering $ver$. Den här versionen åtgärdar brådskande regressioner från den föregående versionen.",

@@ -376,7 +376,7 @@ var { MailServices } = ChromeUtils.importESModule("resource:///modules/MailServi
     ## Fixed colorzilla link to be secure
     ## Removed thunderbird as external icon for branding
   
-  6.19 QuickFolders Pro - WIP
+  6.19 QuickFolders Pro - 21/11/2026
     ## [issue 723] Replaced the legacy registration workflow with an HTML license tab 
        - Support purchases, renewals, extensions and upgrades with license or feature attribution at checkout.
        - Show appropriate license choices for restricted features and include the domain when adding seats.
@@ -386,6 +386,9 @@ var { MailServices } = ChromeUtils.importESModule("resource:///modules/MailServi
     ## [issue 724] Fixed contextual Search Messages opening an empty window in Thunderbird 160.
     ## [issue 722] Keep Current Folder Toolbar visibility controls synchronized. Make the main-menu command a show/hide toggle, and clarify that the Advanced setting controls startup visibility while applying changes immediately.
 
+  6.19.1 QuickFolders Pro - WIP
+    ## [issue 728] Fixed: Dragging messages to a QuickFolders tab fails in Thunderbird 162.0
+    ## Pass the target window to getCurrentSession() so Thunderbird resolves the drag session for that window.
 
 
 	TO DO next
@@ -1053,7 +1056,7 @@ var QuickFolders = {
 
       let dragSession = Cc["@mozilla.org/widget/dragservice;1"]
         .getService(Ci.nsIDragService)
-        .getCurrentSession();
+        .getCurrentSession(window);
       let types = Array.from(evt.dataTransfer.mozTypesAt(0)),
         contentType = types[0];
       // [Bug 26560] add text/plain
@@ -1140,7 +1143,7 @@ var QuickFolders = {
       if (!dragSession && !directUri) {
         dragSession = Cc["@mozilla.org/widget/dragservice;1"]
           .getService(Ci.nsIDragService)
-          .getCurrentSession();
+          .getCurrentSession(window);
       }
 
       if (this.prefs.isDebugOption("dnd")) {
@@ -1269,7 +1272,7 @@ var QuickFolders = {
       if (!dragSession) {
         dragSession = Cc["@mozilla.org/widget/dragservice;1"]
           .getService(Ci.nsIDragService)
-          .getCurrentSession();
+          .getCurrentSession(window);
       }
 
       let popupStart = evt.target;
@@ -1351,7 +1354,7 @@ var QuickFolders = {
       if (!dragSession) {
         dragSession = Components.classes["@mozilla.org/widget/dragservice;1"]
           .getService(Components.interfaces.nsIDragService)
-          .getCurrentSession();
+          .getCurrentSession(window);
       }
 
       // find parent node!
@@ -1372,7 +1375,7 @@ var QuickFolders = {
       if (!dragSession) {
         dragSession = Components.classes["@mozilla.org/widget/dragservice;1"]
           .getService(Components.interfaces.nsIDragService)
-          .getCurrentSession();
+          .getCurrentSession(window);
       }
 
       let types = Array.from(evt.dataTransfer.mozTypesAt(0)),
@@ -1402,7 +1405,7 @@ var QuickFolders = {
       if (!dragSession) {
         dragSession = Cc["@mozilla.org/widget/dragservice;1"]
           .getService(Ci.nsIDragService)
-          .getCurrentSession();
+          .getCurrentSession(window);
       }
 
       let isThread = evt.isThread,
@@ -1613,7 +1616,7 @@ var QuickFolders = {
       if (!dragSession) {
         dragSession = Components.classes["@mozilla.org/widget/dragservice;1"]
           .getService(Components.interfaces.nsIDragService)
-          .getCurrentSession();
+          .getCurrentSession(window);
       }
 
       const util = QuickFolders.Util,
@@ -1944,7 +1947,7 @@ var QuickFolders = {
       if (!dragSession) {
         dragSession = Components.classes["@mozilla.org/widget/dragservice;1"]
           .getService(Components.interfaces.nsIDragService)
-          .getCurrentSession();
+          .getCurrentSession(window);
       }
       util.logDebugOptional(
         "dnd",
@@ -2027,7 +2030,7 @@ var QuickFolders = {
       if (!dragSession) {
         dragSession = Components.classes["@mozilla.org/widget/dragservice;1"]
           .getService(Components.interfaces.nsIDragService)
-          .getCurrentSession();
+          .getCurrentSession(window);
       }
       const types = Array.from(evt.dataTransfer.mozTypesAt(0)); // replace flavour param
       const canDrop =
@@ -2078,7 +2081,7 @@ var QuickFolders = {
         Cc = Components.classes;
       let dragSession = Cc["@mozilla.org/widget/dragservice;1"]
         .getService(Ci.nsIDragService)
-        .getCurrentSession();
+        .getCurrentSession(window);
 
       let isShift = evt.shiftKey,
         isCtrl = evt.ctrlKey,

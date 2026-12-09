@@ -5,6 +5,14 @@ Additional regressions are expected within the Thunderbird release branch and wi
 Read the full version <a href="https://quickfolders.org/version.html#6.19">here</a>.
 
 
+<strong>Maintenance release 6.19.1</strong>
+
+<ul>
+<li>Fixed dragging messages onto QuickFolders tabs in Thunderbird 162. The message move could fail when <tt>msgWindow</tt> was unavailable; Thunderbird 162 also changed the copy service to take an <tt>isUserAction</tt> flag instead of a message window. QuickFolders now supplies the appropriate argument for each Thunderbird version and passes the window when retrieving a drag session. <a href="https://github.com/RealRaven2000/QuickFolders/issues/728">[issue 728]</a>.</li>
+</ul>
+
+<strong>Release 6.19</strong>
+
 <ul>
 <li> Fixed Current Folder Toolbar visibility controls: the main-menu command now toggles show/hide, and the Advanced setting clearly controls startup visibility while applying changes immediately. <a href="https://github.com/RealRaven2000/QuickFolders/issues/722">[issue 722]</a>.</li>
 <li> Replaced the legacy registration dialog with a new HTML license tab. <a href="https://github.com/RealRaven2000/QuickFolders/issues/723">[issue 723]</a>.</li>

@@ -2610,7 +2610,7 @@
   },
   "whats-new-list": {
     "description": "🇬🇧 change log",
-    "message": "{L} {b}{+extensionName}{/b} is now compatible with Thunderbird 162.{/L}{L} Replaced the legacy registration dialog with a new HTML license tab. It offers a clearer, more accessible layout and works more reliably across Thunderbird versions. [issue 723]{/L}{L} Fixed Current Folder Toolbar visibility controls: the main-menu command now toggles show/hide, and the Advanced setting controls startup visibility while applying changes immediately. [issue 722]{/L}{L} Fixed the Search Messages folder command opening an empty window in Thunderbird 160. [issue 724]{/L}"
+    "message": "{L} {b class=maintenance}6.19.1{/b} Fixed dragging messages onto QuickFolders tabs in Thunderbird 162. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} is now compatible with Thunderbird 162.{/L}{L} Replaced the legacy registration dialog with a new HTML license tab. It offers a clearer, more accessible layout and works more reliably across Thunderbird versions. [issue 723]{/L}{L} Fixed Current Folder Toolbar visibility controls: the main-menu command now toggles show/hide, and the Advanced setting controls startup visibility while applying changes immediately. [issue 722]{/L}{L} Fixed the Search Messages folder command opening an empty window in Thunderbird 160. [issue 724]{/L}"
   },
   "whats-new-maintenance": {
     "message": "Maintenance Update $ver$. This release addresses urgent regressions following the previous release.",

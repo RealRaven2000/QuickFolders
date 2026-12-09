@@ -2514,7 +2514,7 @@
   },
   "whats-new-list": {
     "description": "🇩🇪 change log",
-    "message": "{L} {b}{+extensionName}{/b} ist jetzt mit Thunderbird 162 kompatibel.{/L}{L} Der alte Registrierungsdialog wurde durch einen neuen HTML-Lizenz-Tab ersetzt. Er bietet eine übersichtlichere und barriereärmere Darstellung und funktioniert zuverlässiger mit verschiedenen Thunderbird-Versionen. [issue 723]{/L}{L} Die Sichtbarkeitssteuerung der Symbolleiste für den aktuellen Ordner wurde korrigiert: Der Befehl im Hauptmenü schaltet sie jetzt ein und aus. Die erweiterte Einstellung steuert die Sichtbarkeit beim Start und übernimmt Änderungen sofort. [issue 722]{/L}{L} Der Ordnerbefehl „Nachrichten suchen“, der in Thunderbird 160 ein leeres Fenster öffnete, wurde korrigiert. [issue 724]{/L}"
+    "message": "{L} {b class=maintenance}6.19.1{/b} Das Ziehen von Nachrichten auf QuickFolders-Tabs in Thunderbird 162 wurde korrigiert. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} ist jetzt mit Thunderbird 162 kompatibel.{/L}{L} Der alte Registrierungsdialog wurde durch einen neuen HTML-Lizenz-Tab ersetzt. Er bietet eine übersichtlichere und barriereärmere Darstellung und funktioniert zuverlässiger mit verschiedenen Thunderbird-Versionen. [issue 723]{/L}{L} Die Sichtbarkeitssteuerung der Symbolleiste für den aktuellen Ordner wurde korrigiert: Der Befehl im Hauptmenü schaltet sie jetzt ein und aus. Die erweiterte Einstellung steuert die Sichtbarkeit beim Start und übernimmt Änderungen sofort. [issue 722]{/L}{L} Der Ordnerbefehl „Nachrichten suchen“, der in Thunderbird 160 ein leeres Fenster öffnete, wurde korrigiert. [issue 724]{/L}"
   },
   "whats-new-maintenance": {
     "message": "Wartungsupdate $ver$. Diese Version behebt dringende Regressionen der vorherigen Version.",

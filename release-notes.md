@@ -4,6 +4,10 @@ Additional regressions are expected within the Thunderbird release branch and wi
 
 Read the full [version history](https://quickfolders.org/version.html#6.19).
 
+**Maintenance release 6.19.1**
+
+- Fixed dragging messages onto QuickFolders tabs in Thunderbird 162. The message move could fail when `msgWindow` was unavailable; Thunderbird 162 also changed the copy service to take an `isUserAction` flag instead of a message window. QuickFolders now supplies the appropriate argument for each Thunderbird version and passes the window when retrieving a drag session. #728
+
 **Release 6.19**
 
 - Compatibility with Tb 162 (To do: fix layout regressions caused by missing system styles in Tb162)

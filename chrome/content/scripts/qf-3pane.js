@@ -475,6 +475,25 @@ async function setCurrentFolderButtonState(active, commandName) {
 var globalThemehandler;
 
 async function injectCurrentFolderBar(activatedWhileWindowOpen, isManual = false) {
+  if (QFInjector.injectionPromise) {
+    return await QFInjector.injectionPromise;
+  }
+  const panel = window.document.getElementById("QuickFolders-PreviewToolbarPanel");
+  if (panel) {
+    return panel;
+  }
+  if (!QFInjector.injectionPromise) {
+    QFInjector.injectionPromise = QFInjector.performCurrentFolderBarInjection(
+      activatedWhileWindowOpen,
+      isManual
+    ).finally(() => {
+      QFInjector.injectionPromise = null;
+    });
+  }
+  return await QFInjector.injectionPromise;
+}
+
+QFInjector.performCurrentFolderBarInjection = async function (activatedWhileWindowOpen, isManual) {
   QFInjector.trace("injectCurrentFolderBar entered", { activatedWhileWindowOpen, isManual });
   const WAIT_FOR_3PANE = 1000;
   // const win = window;
@@ -497,85 +516,101 @@ async function injectCurrentFolderBar(activatedWhileWindowOpen, isManual = false
     }
     return null;
   }
-  if (prefs.isDebugOption("interface.currentFolderBar")) { 
+  if (prefs.isDebugOption("interface.currentFolderBar")) {
     // eslint-disable-next-line no-debugger
     debugger;
-  }  
+  }
   let sheet = QFInjector.injectCSS(window, "chrome://quickfolders/content/qf-foldertree.css");
-  sheet.setAttribute("title", "QuickFoldersFolderTreeGlobalStyles"); 
+  sheet.setAttribute("title", "QuickFoldersFolderTreeGlobalStyles");
 
   window.QuickFolders = window.parent.QuickFolders;
 
   // let's make sure 3Pane is really ready (we might want to attach this to a window.DOMContentLoaded event instead)
-  window.setTimeout(async (win = window) => {
-    let stage = "preferences readiness";
-    try {
-    QFInjector.trace(stage);
-    util.logDebug("QuickFolders: injecting current folder");
-    const contentDoc = win.document;
-    const prefs = win.QuickFolders.Preferences;
-    const prefsResult = await prefs.ensureReady();
-    if (!prefsResult?.ok) {
-      QFInjector.trace("preferences readiness failed");
-      return;
-    }
-    // Storage readiness alone does not mean the parent's license data is ready.
-    // Do not inject Current Folder Bar markup until both have completed.
-    try {
-      stage = "utility/license readiness";
-      QFInjector.trace(stage);
-      await util.init();
-    } catch (error) {
-      QFInjector.trace("initialization failed", { stage, error: String(error), stack: error?.stack });
-      util.logException("3pane initialization failed", error);
-      return;
-    }
-    if (win.closed) {
-      QFInjector.trace("stopped: window closed");
-      return;
-    }
-    const debug = prefs?.isDebug;
-    const isDebug3pane = prefs.isDebugOption("3pane");
+  const injection = new Promise((resolve, reject) =>
+    window.setTimeout(async (win = window) => {
+      let stage = "preferences readiness";
+      try {
+        QFInjector.trace(stage);
+        util.logDebug("QuickFolders: injecting current folder");
+        const contentDoc = win.document;
+        const prefs = win.QuickFolders.Preferences;
+        const prefsResult = await prefs.ensureReady();
+        if (!prefsResult?.ok) {
+          QFInjector.trace("preferences readiness failed");
+          resolve(null);
+          return;
+        }
+        // Storage readiness alone does not mean the parent's license data is ready.
+        // Do not inject Current Folder Bar markup until both have completed.
+        try {
+          stage = "utility/license readiness";
+          QFInjector.trace(stage);
+          await util.init();
+        } catch (error) {
+          QFInjector.trace("initialization failed", {
+            stage,
+            error: String(error),
+            stack: error?.stack,
+          });
+          util.logException("3pane initialization failed", error);
+          resolve(null);
+          return;
+        }
+        if (win.closed) {
+          QFInjector.trace("stopped: window closed");
+          resolve(null);
+          return;
+        }
+        const debug = prefs?.isDebug;
+        const isDebug3pane = prefs.isDebugOption("3pane");
 
-    const logDebugNavBar = (...args) => {
-      if (!isDebug3pane) { return; }
-      if (!debug) { return;}
-      const format = {
-        color: "#fcd80f",
-        background: "#05588b",
-        fontWeight: "bold",
-      };
-      util.logHighlight("[QuickFolders Navigation Bar]", format, ...args);
-    };
-    const checkDuplicateThreadPanes = (label) => {
-      const panes = contentDoc.querySelectorAll("#threadPane");
-      if (panes.length !== 1) {
-        logDebugNavBar(`${label}: unexpected number of #threadPane elements: ${panes.length}`);
-      }
-    }
-    
-    win.QuickFolders.Util.logDebug(
-      `============INJECT==========\nqf-3pane.js onLoad(${activatedWhileWindowOpen})`
-    );
-    stage = "stylesheet readiness";
-    QFInjector.trace(stage);
-    const stylesReady = await QFInjector.loadStyleSheets(win, [
-      "chrome://quickfolders/content/quickfolders-layout.css?v=6.15.1",
-      "chrome://quickfolders/content/quickfolders-tools.css?v=2",
-      "chrome://quickfolders/content/skin/quickfolders-navigation.css",
-      "chrome://quickfolders/content/quickfolders-filters.css",
-      "chrome://quickfolders/content/skin/quickfolders-palettes.css",
-    ]);
-    if (!stylesReady || win.closed) {
-      QFInjector.trace("stylesheet readiness stopped", { stylesReady, closed: win.closed });
-      return;
-    }
-    stage = "markup injection / container readiness";
-    QFInjector.trace(stage);
-    util.logDebugOptional("css", "Navigation stylesheets ready; initializing current folder bar");
+        const logDebugNavBar = (...args) => {
+          if (!isDebug3pane) {
+            return;
+          }
+          if (!debug) {
+            return;
+          }
+          const format = {
+            color: "#fcd80f",
+            background: "#05588b",
+            fontWeight: "bold",
+          };
+          util.logHighlight("[QuickFolders Navigation Bar]", format, ...args);
+        };
+        const checkDuplicateThreadPanes = (label) => {
+          const panes = contentDoc.querySelectorAll("#threadPane");
+          if (panes.length !== 1) {
+            logDebugNavBar(`${label}: unexpected number of #threadPane elements: ${panes.length}`);
+          }
+        };
 
-    //------------------------------------ overlay current folder (navigation bar)
-    const INJECTED_ELEMENTS = `<hbox id="QuickFolders-PreviewToolbarPanel" class="QuickFolders-NavigationPanel quickFoldersToolbar">
+        win.QuickFolders.Util.logDebug(
+          `============INJECT==========\nqf-3pane.js onLoad(${activatedWhileWindowOpen})`
+        );
+        stage = "stylesheet readiness";
+        QFInjector.trace(stage);
+        const stylesReady = await QFInjector.loadStyleSheets(win, [
+          "chrome://quickfolders/content/quickfolders-layout.css?v=6.15.1",
+          "chrome://quickfolders/content/quickfolders-tools.css?v=2",
+          "chrome://quickfolders/content/skin/quickfolders-navigation.css",
+          "chrome://quickfolders/content/quickfolders-filters.css",
+          "chrome://quickfolders/content/skin/quickfolders-palettes.css",
+        ]);
+        if (!stylesReady || win.closed) {
+          QFInjector.trace("stylesheet readiness stopped", { stylesReady, closed: win.closed });
+          resolve(null);
+          return;
+        }
+        stage = "markup injection / container readiness";
+        QFInjector.trace(stage);
+        util.logDebugOptional(
+          "css",
+          "Navigation stylesheets ready; initializing current folder bar"
+        );
+
+        //------------------------------------ overlay current folder (navigation bar)
+        const INJECTED_ELEMENTS = `<hbox id="QuickFolders-PreviewToolbarPanel" class="QuickFolders-NavigationPanel quickFoldersToolbar">
   <span flex="5" id="QF-CurrentLeftSpacer"> </span>
   <toolbar id="QuickFolders-CurrentFolderTools" class="contentTabToolbar quickFoldersToolbar" iconsize="small">
     <toolbarbutton id="QuickFolders-CurrentMail"
@@ -689,67 +724,92 @@ async function injectCurrentFolderBar(activatedWhileWindowOpen, isManual = false
   <span flex="5" id="QF-CurrentRightSpacer"> </span>
 </hbox>`;
 
-
-    switch (contentDoc.URL) {
-      case "about:3pane": // inject into thread pane (bottom)
-        {
-          const existingPane = await QFInjector.waitForElement(
-            contentDoc,
-            "#threadPane",
-            15000,
-            logDebugNavBar
-          );
-          logDebugNavBar(
-            `[QuickFolders 3pane] about:3pane PRE-inject: threadPane ${existingPane ? `EXISTS (childCount=${existingPane.childElementCount})` : "NOT FOUND"}`
-          );
-          if (existingPane) {
-            logDebugNavBar(
-              "[QuickFolders 3pane] about:3pane threadPane children:",
-              [...existingPane.children]
-                .map((c) => `${c.tagName}#${c.id || "(no id)"}`)
-                .join(", ")
-            );
-          }
-          const result = QFInjector.injectElements(`<div id="threadPane">${INJECTED_ELEMENTS}</div>`, isManual);
-          windowMode = "";
-          logDebugNavBar(`about:3pane - injection result: ${result}`, result);
-          checkDuplicateThreadPanes("POST-inject");
-        }
-        break;
-      case "about:message": // inject into messagepane (on top)
-        {
-          const msgPane = await QFInjector.waitForElement(contentDoc,"#messagepanebox", 1500, logDebugNavBar);
-          if (!msgPane) {
-            logDebugNavBar("[QuickFolders about:message] before injecting Current Folder Toolbar: #messagepanebox not found");
-          }
-          const result = QFInjector.injectElements(
-            `<vbox id="messagepanebox">${INJECTED_ELEMENTS}</vbox>`, isManual
-          );
-          logDebugNavBar(`about:message - injection result: ${result}`, result);
-          if (window.parent.document.URL.endsWith("messageWindow.xhtml")) {
-            // single message windows get a reduced set of commands:
-            windowMode = "messageWindow";
-            let ft = contentDoc.getElementById("QuickFolders-CurrentFolderTools");
-            if (ft) {
-              // remove obsolete navigation elements!
-              let navs = ft.querySelectorAll(".qf_navigation");
-              for (let navElement of navs) {
-                navElement.remove();
+        switch (contentDoc.URL) {
+          case "about:3pane": // inject into thread pane (bottom)
+            {
+              const paneWaitStarted = Date.now();
+              const paneAlreadyPresent = !!contentDoc.querySelector("#threadPane");
+              QFInjector.trace("thread pane wait started", { paneAlreadyPresent });
+              const existingPane = await QFInjector.waitForElement(
+                contentDoc,
+                "#threadPane",
+                15000,
+                logDebugNavBar
+              );
+              QFInjector.trace("thread pane found", {
+                paneAlreadyPresent,
+                waitMs: Date.now() - paneWaitStarted,
+                sinceOnLoadMs: QFInjector.onLoadStarted
+                  ? Date.now() - QFInjector.onLoadStarted
+                  : null,
+              });
+              logDebugNavBar(
+                `[QuickFolders 3pane] about:3pane PRE-inject: threadPane ${existingPane ? `EXISTS (childCount=${existingPane.childElementCount})` : "NOT FOUND"}`
+              );
+              if (existingPane) {
+                logDebugNavBar(
+                  "[QuickFolders 3pane] about:3pane threadPane children:",
+                  [...existingPane.children]
+                    .map((c) => `${c.tagName}#${c.id || "(no id)"}`)
+                    .join(", ")
+                );
+              }
+              if (!existingPane) {
+                QFInjector.trace("thread pane unavailable; injection can be retried");
+                resolve(null);
+                return;
+              }
+              const result = QFInjector.injectElements(
+                `<div id="threadPane">${INJECTED_ELEMENTS}</div>`,
+                isManual
+              );
+              windowMode = "";
+              logDebugNavBar(`about:3pane - injection result: ${result}`, result);
+              checkDuplicateThreadPanes("POST-inject");
+            }
+            break;
+          case "about:message": // inject into messagepane (on top)
+            {
+              const msgPane = await QFInjector.waitForElement(
+                contentDoc,
+                "#messagepanebox",
+                1500,
+                logDebugNavBar
+              );
+              if (!msgPane) {
+                logDebugNavBar(
+                  "[QuickFolders about:message] before injecting Current Folder Toolbar: #messagepanebox not found"
+                );
+              }
+              const result = QFInjector.injectElements(
+                `<vbox id="messagepanebox">${INJECTED_ELEMENTS}</vbox>`,
+                isManual
+              );
+              logDebugNavBar(`about:message - injection result: ${result}`, result);
+              if (window.parent.document.URL.endsWith("messageWindow.xhtml")) {
+                // single message windows get a reduced set of commands:
+                windowMode = "messageWindow";
+                let ft = contentDoc.getElementById("QuickFolders-CurrentFolderTools");
+                if (ft) {
+                  // remove obsolete navigation elements!
+                  let navs = ft.querySelectorAll(".qf_navigation");
+                  for (let navElement of navs) {
+                    navElement.remove();
+                  }
+                }
+                let fa = contentDoc.getElementById("QuickFolders-currentFolderFilterActive");
+                if (fa) {
+                  fa.remove();
+                }
+              } else {
+                windowMode = "singleMailTab";
               }
             }
-            let fa = contentDoc.getElementById("QuickFolders-currentFolderFilterActive");
-            if (fa) {
-              fa.remove();
-            }
-          } else {
-            windowMode = "singleMailTab";
-          }
+            break;
         }
-        break;
-    }
-    // when to set windowMode = "messageWindow" ??
+        // when to set windowMode = "messageWindow" ??
 
-    /*
+        /*
   <!-- if conversation view (extension) is active ?? then the browser element multimessage will be visible
       in this case we need to move the toolbar panel into the messagepanebox before multimessage
       <hbox id="QuickFolders-PreviewToolbarPanel-ConversationView" class=QuickFolders-PreviewToolbarPanel insertbefore="multimessage">
@@ -757,39 +817,39 @@ async function injectCurrentFolderBar(activatedWhileWindowOpen, isManual = false
       </hbox>
   -->
   */
-    // main window: win.parent
+        // main window: win.parent
 
-    // relocate to make it visible (bottom of thread)
-    stage = "positioning and visibility";
-    QFInjector.trace(stage);
-    win.QuickFolders.Interface.liftNavigationbar(contentDoc); // passes HTMLDocument "about:3pane"
+        // relocate to make it visible (bottom of thread)
+        stage = "positioning and visibility";
+        QFInjector.trace(stage);
+        win.QuickFolders.Interface.liftNavigationbar(contentDoc); // passes HTMLDocument "about:3pane"
 
-    const myToolbar = contentDoc.getElementById("QuickFolders-CurrentFolderTools");
-    if (myToolbar) {
-      // inject brighttext if necessary
-      // for some reason this is not generated automatically
-      // which leads to badly matching icons in the toolbar...
-      if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
-        myToolbar.setAttribute("brighttext", true);
-      } else {
-        myToolbar.removeAttribute("brighttext");
-      }
-    }
+        const myToolbar = contentDoc.getElementById("QuickFolders-CurrentFolderTools");
+        if (myToolbar) {
+          // inject brighttext if necessary
+          // for some reason this is not generated automatically
+          // which leads to badly matching icons in the toolbar...
+          if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+            myToolbar.setAttribute("brighttext", true);
+          } else {
+            myToolbar.removeAttribute("brighttext");
+          }
+        }
 
-    const themeHandler = {
-      handleEvent(event) {
-        window.QuickFolders.Util.logDebugOptional("interface", "3pane themeHandler..");
-        window.QuickFolders.Interface.patchToolbarTheme(event, {
-          win: win,
-          doc: contentDoc,
-          toolbarId: "QuickFolders-CurrentFolderTools",
-        });
-      },
-    };
-    win.addEventListener("windowlwthemeupdate", themeHandler);
-    globalThemehandler = themeHandler; // keep a reference to unload
+        const themeHandler = {
+          handleEvent(event) {
+            window.QuickFolders.Util.logDebugOptional("interface", "3pane themeHandler..");
+            window.QuickFolders.Interface.patchToolbarTheme(event, {
+              win: win,
+              doc: contentDoc,
+              toolbarId: "QuickFolders-CurrentFolderTools",
+            });
+          },
+        };
+        win.addEventListener("windowlwthemeupdate", themeHandler);
+        globalThemehandler = themeHandler; // keep a reference to unload
 
-    /* Bridge the gap for theme changes (e.g., system or custom themes) that
+        /* Bridge the gap for theme changes (e.g., system or custom themes) that
     // don't trigger windowlwthemeupdate.
     Services.obs.addObserver(() => {
       const event = { type: "lightweightthemechange" };
@@ -797,52 +857,61 @@ async function injectCurrentFolderBar(activatedWhileWindowOpen, isManual = false
     }, "lightweight-theme-changed");
     */
 
-    // remember whether toolbar was shown, and make invisible or initialize if necessary
-    // default to folder view
-    // avoid circular calling:
+        // remember whether toolbar was shown, and make invisible or initialize if necessary
+        // default to folder view
+        // avoid circular calling:
 
-    if (!isManual) {
-      // this parameter is set when we want to force display and the element was not already injected onLoad:
-      const willDisplay = prefs.isShowCurrentFolderToolbar(windowMode);
-      if (prefs.isDebug) {
-        console.log(`[QuickFolders 3pane] displayNavigationToolbar: isShowCurrentFolderToolbar(windowMode="${windowMode}") = ${willDisplay} — bar will be ${willDisplay ? 'SHOWN' : 'HIDDEN'}`);
+        if (!isManual) {
+          // this parameter is set when we want to force display and the element was not already injected onLoad:
+          const willDisplay = prefs.isShowCurrentFolderToolbar(windowMode);
+          if (prefs.isDebug) {
+            console.log(
+              `[QuickFolders 3pane] displayNavigationToolbar: isShowCurrentFolderToolbar(windowMode="${windowMode}") = ${willDisplay} — bar will be ${willDisplay ? "SHOWN" : "HIDDEN"}`
+            );
+          }
+          await win.QuickFolders.Interface.displayNavigationToolbar({
+            isFromWindow: true,
+            display: willDisplay,
+            doc: contentDoc,
+            selector: windowMode,
+          });
+        }
+        if (isManual) {
+          QFInjector.trace("visibility skipped: manual caller must apply visibility", {
+            windowMode,
+          });
+        }
+        stage = "navigation and folder-tree initialization";
+        let tabInfo;
+        try {
+          tabInfo = contentDoc.defaultView.tabOrWindow.tabNode;
+        } catch {;}
+        win.QuickFolders.Interface.updateNavigationBar(contentDoc, tabInfo);
+        // -- now we have the current folder toolbar, tell quickFilters to inject its buttons:
+        // small delay to allow quickFilters to finish registering its external message listener
+        window.setTimeout(() => {
+          window.QuickFolders.Util.notifyTools.notifyBackground({ func: "updateQuickFilters" });
+        }, 500);
+
+        // initialise custom icons in folder tree (only 3pane tabs)
+        if (windowMode == "" && win.QuickFolders.FolderTree) {
+          win.QuickFolders.FolderTree.init(contentDoc, win.tabOrWindow);
+        }
+
+        // add a listener for switching the view
+        Services.prefs.addObserver("mail.pane_config.dynamic", viewLayoutObserver);
+        QFInjector.trace("initialization complete");
+        resolve(contentDoc.getElementById("QuickFolders-PreviewToolbarPanel"));
+      } catch (error) {
+        QFInjector.trace("initialization failed", {
+          stage,
+          error: String(error),
+          stack: error?.stack,
+        });
+        reject(error);
       }
-      await win.QuickFolders.Interface.displayNavigationToolbar({
-        isFromWindow: true,
-        display: willDisplay,
-        doc: contentDoc,
-        selector: windowMode,
-      });
-    }
-    if (isManual) {
-      QFInjector.trace("visibility skipped: manual caller must apply visibility", { windowMode });
-    }
-    stage = "navigation and folder-tree initialization";
-    let tabInfo;
-    try {
-      tabInfo = contentDoc.defaultView.tabOrWindow.tabNode;
-    } catch {;}
-    win.QuickFolders.Interface.updateNavigationBar(contentDoc, tabInfo);
-    // -- now we have the current folder toolbar, tell quickFilters to inject its buttons:
-    // small delay to allow quickFilters to finish registering its external message listener
-    window.setTimeout(() => {
-      window.QuickFolders.Util.notifyTools.notifyBackground({ func: "updateQuickFilters" });
-    }, 500);
-
-    // initialise custom icons in folder tree (only 3pane tabs)
-    if (windowMode == "" && win.QuickFolders.FolderTree) {
-      win.QuickFolders.FolderTree.init(contentDoc, win.tabOrWindow);
-    }
-
-    // add a listener for switching the view
-    Services.prefs.addObserver("mail.pane_config.dynamic", viewLayoutObserver);
-    QFInjector.trace("initialization complete");
-    } catch (error) {
-      QFInjector.trace("initialization failed", { stage, error: String(error), stack: error?.stack });
-      throw error;
-    }
-  }, WAIT_FOR_3PANE);
-
+    }, WAIT_FOR_3PANE)
+  );
 
   if (!window.QuickFolders_notifyToolsLoaded) {
     // the following adds the notifyTools API to communicate with the background page
@@ -851,13 +920,10 @@ async function injectCurrentFolderBar(activatedWhileWindowOpen, isManual = false
     );
     let ext = ExtensionParent.GlobalManager.getExtension("quickfolders@curious.be");
     const chromeURI = ext.rootURI.resolve("chrome/content/scripts/notifyTools.js");
-    Services.scriptloader.loadSubScriptWithOptions(
-      chromeURI,
-      {
-        target: this,
-        allowUnsafeURL: true,
-      }
-    );
+    Services.scriptloader.loadSubScriptWithOptions(chromeURI, {
+      target: this,
+      allowUnsafeURL: true,
+    });
 
     this.notifyTools.setAddOnId("quickfolders@curious.be");
     this.notifyListenerId = this.notifyTools.addListener((data) => {
@@ -866,13 +932,14 @@ async function injectCurrentFolderBar(activatedWhileWindowOpen, isManual = false
     window.QuickFolders_notifyToolsLoaded = true;
   }
 
-  const toolbar = window.document.getElementById("QuickFolders-PreviewToolbarPanel") || null;
-  return toolbar; // null if injection failed
-}
+  return await injection;
+};
 
 // eslint-disable-next-line no-unused-vars
 async function onLoad(activatedWhileWindowOpen) {
   try {
+    QFInjector.onLoadStarted = Date.now();
+    QFInjector.trace("3pane onLoad started", { activatedWhileWindowOpen });
     if (typeof window.hasDOMContentLoaded === "object") {
       QFInjector.trace("waiting for hasDOMContentLoaded");
       await window.hasDOMContentLoaded;

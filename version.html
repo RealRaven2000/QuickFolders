@@ -278,10 +278,10 @@
     <a name="6.*">&nbsp;</a>
     <li>
       <h4>
-      <a href="https://addons.thunderbird.net/thunderbird/addon/quickfolders-tabbed-folders/versions/6.*" 
-			   onclick="alert('This is still Work in Progress!\nPlease mail me if you want a preview version for testing.')">
-				 Version 6.* - WIP
-		  </a>
+				<a href="https://addons.thunderbird.net/thunderbird/addon/quickfolders-tabbed-folders/versions/6.*" 
+					onclick="alert('This is still Work in Progress!\nPlease mail me if you want a preview version for testing.')">
+					Version 6.* - WIP
+				</a>
       </h4>
       <ul>
 				<h4 class="inList">Improvements</h4>
@@ -299,20 +299,37 @@
     </li>
     
     -->
+		<a name="latest">&nbsp;</a>
 		<a name="6.19">&nbsp;</a>
 		<a name="6.19.1">&nbsp;</a>
+		<a name="6.19.2">&nbsp;</a>
 		<li>
-		  <h4>
-		    <a href="#quick-fix-728">Version 6.19.1 - WIP</a>
-		  </h4>
-		  <div id="quick-fix-728" class="psa announcement">
-		    <p><strong class="emphasis">Thunderbird 162 drag-and-drop quick fix available</strong></p>
-		    <p>
-		      If dragging messages onto QuickFolders tabs fails in Thunderbird 162,
-		      get the quick fix from <a href="https://github.com/RealRaven2000/QuickFolders/issues/728">[issue 728]</a>
-		      while QuickFolders 6.19.1 is still pending publication on Thunderbird Add-ons.
-		    </p>
-		  </div>
+			<h4>
+				<a href="https://addons.thunderbird.net/en-US/thunderbird/addon/quickfolders-tabbed-folders/versions/#version-6.19.1">
+					Version 6.19.1 - 10/12/2026
+				</a>
+			</h4>
+			<ul>
+				<h4 id="6.19.2" class="inList">Maintenance Version 6.19.2 - WIP</h4>
+				<li>
+					Fixed the menu command <i>Download Folder</i> for IMAP folders. It downloads
+					missing message bodies for offline use in the folder whose menu you
+					opened.
+					<a href="https://github.com/RealRaven2000/QuickFolders/issues/729">
+						[issue 729]</a>
+				</li>
+				<li>
+					quickMove now uses an HTML dialog to create folders and lets you choose
+					a category when you also create a QuickFolders tab. It waits for
+					Thunderbird's MailExtension API to create the folder and verifies the
+					destination before moving or copying messages. If a folder and its
+					QuickFolders tab both match, quickMove shows one
+					<strong>Create subfolder</strong> suggestion.
+					<a href="https://github.com/RealRaven2000/QuickFolders/issues/731">
+						[issue 731]</a>
+				</li>
+			</ul>
+
 		  <ul>
 				<h4 class="inList">Maintenance Version 6.19.1</h4>
 				<li>
@@ -350,7 +367,7 @@
 				<h4 class="inList">Bug Fixes</h4>
 				<li>
 					Fixed Current Folder Toolbar visibility controls: the main-menu command 
-					now toggles show and hide, while the Advanced setting controls startup 
+					now toggles show and hide, while the Advanced setting  controls startup 
 					visibility and applies changes immediately. <a href="https://github.com/RealRaven2000/QuickFolders/issues/722">[issue 722]</a>
 				</li>
 				<li>
@@ -359,7 +376,6 @@
 		  </ul>
 		</li>
 
-		<a name="latest">&nbsp;</a>
 
     <a name="6.18">&nbsp;</a>
     <a name="6.18.1">&nbsp;</a>

@@ -4512,15 +4512,14 @@ QuickFolders.Interface = {
     }
   },
 
-  onDownloadAll: function onDwnloadAll(element) {
-    // IMAP / non-nntp folders only - forces a download of all messages (important for non-synced folders)
-    // we need to create a progress window and pass that in as the second parameter here.
-    let util = QuickFolders.Util,
-      folder = util.getPopupNode(element).folder,
-      // In Thunderbird the default message window is stored in the global variable msgWindow.
-      mw = msgWindow; // global
+  onDownloadAll: function (element) {
+    const folder = element.parentNode.folder;
+    const util = QuickFolders.Util;
+    const downloadWindow =
+      window.msgWindow ?? window.top?.msgWindow ?? util.getMail3PaneWindow()?.msgWindow ?? null;
     util.logDebugOptional("interface", "QuickFolders.Interface.onDownloadAll()");
-    folder.downloadAllForOffline(null, mw); // nsIUrlListener, nsIMsgWindow
+    // Let Thunderbird fetch eligible missing message bodies for offline use.
+    folder.downloadAllForOffline(null, downloadWindow); // nsIUrlListener, nsIMsgWindow
   },
 
   rebuildSummary: async function (folder) {
@@ -5321,7 +5320,8 @@ QuickFolders.Interface = {
       }
       if (id && !isTagHandler) {
         // include case: if both were given but tag handler didn't do it.
-        if (QI.checkIsDuplicateEvent({ id: id })) {
+        // Download Folder uses only the XUL command event, so it needs no click deduplication.
+        if (id !== "QF_folderPaneContext-downloadAll" && QI.checkIsDuplicateEvent({ id: id })) {
           return;
         }
         switch (id) {
@@ -5333,6 +5333,11 @@ QuickFolders.Interface = {
             break;
           case "QF_folderPaneContext-getMessages":
             QI.onGetMessages(menuitem);
+            break;
+          case "QF_folderPaneContext-downloadAll":
+            if (evt.type === "command") {
+              QI.onDownloadAll(menuitem);
+            }
             break;
           case "QF_folderPaneContext-emptyTrash":
             QI.onEmptyTrash(menuitem);

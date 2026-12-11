@@ -9,6 +9,12 @@
   --menuitem-icon: url("chrome://quickfolders/content/skin/ico/blank.svg");
 }
 
+#QF_folderPaneContext-downloadAll {
+  --menuitem-icon: url("chrome://messenger/skin/icons/getmsg.svg") !important;
+  -moz-context-properties: fill, fill-opacity;
+  fill: currentColor;
+}
+
 
 #QuickFolders-quickMoveMenu .msgUri,
 #QuickFolders-readingListMenu .msgUri {

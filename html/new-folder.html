@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title></title>
+    <link rel="stylesheet" href="new-folder.css">
+    <script type="module" src="new-folder.mjs"></script>
+  </head>
+  <body>
+    <form hidden>
+      <label id="folder-label" for="folder-name"></label>
+      <input id="folder-name" type="text" required autofocus>
+      <label class="checkbox">
+        <input id="create-tab" type="checkbox">
+        <span id="create-tab-label"></span>
+      </label>
+      <div id="category-picker" hidden>
+        <label id="category-label" for="category"></label>
+        <select id="category" disabled></select>
+      </div>
+      <div class="buttons">
+        <button id="cancel" type="button"></button>
+        <button id="accept" type="submit"></button>
+      </div>
+    </form>
+  </body>
+</html>

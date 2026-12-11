@@ -1,0 +1,79 @@
+QuickFolders 21:4:4.358  [9676 ms]   
+ findFolder (quick/issue 731) quickfolders-util.js:1442:13
+QuickFolders 21:4:4.727  [369 ms]   
+ findFolder (quick/issue 731x) quickfolders-util.js:1442:13
+QuickFolders 21:4:7.411  [2684 ms]   
+ selectFound - [object XULCommandEvent] quickfolders-util.js:1442:13
+onCreated() - Initial tab: 
+Object { id: 10, index: 0, windowId: 160, highlighted: true, active: true, status: "complete", width: 446, height: 262, groupId: -1, splitViewId: -1, … }
+qf-background.js:1068:17
+🔄 Tab URL changed: moz-extension://fcd86539-67bc-4c30-9ccc-4bb0f6f10b22/html/new-folder.html?request=6fca9fc7-f513-46bf-8dda-ca3b3f028990 qf-background.js:1037:21
+Key event not available on some keyboard layouts: key=“r” modifiers=“accel,alt” id=“” extensionPopup.xhtml
+QuickFolders 21:4:16.816  [9405 ms]   
+ util.touch(issue 731x)
+
+no date quickfolders-util.js:1442:13
+QuickFolders 21:4:16.817  [1 ms]   
+ setFolderUpdateTimer(item): issue 731x quickfolders-util.js:1442:13
+QuickFolders 21:4:16.818  [1 ms]   
+ Folder Tab Select Timer ID: 1808 quickfolders-util.js:1442:13
+QuickFolders 21:4:16.818  [0 ms]   
+ Setting Update Timer (after timer 0 expired), new Timer: 1808 quickfolders-util.js:1442:13
+QuickFolders 21:4:16.818  [0 ms]   
+ util.touch(issue 731x)
+
+no date quickfolders-util.js:1442:13
+QuickFolders 21:4:17.318  [500 ms]   
+ updateFolders(rebuildCategories: false, minimal: true) - Number of Folders = 19 quickfolders-util.js:1442:13
+QuickFolders 21:4:17.323  [5 ms]   
+ 19 of 19 tabs refreshed on toolbar [minimalUpdate]. quickfolders-util.js:1442:13
+QuickFolders 21:4:17.323  [0 ms]   
+ 1 invalid tabs where found!
+ Please check with 'Remove Invalid tabs' from the QuickFolders tools menu. quickfolders-util.js:1442:13
+QuickFolders 21:4:17.323  [0 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+Preferences updates: 
+Object { "quickMove.lastFolderName": "quickfilters/issue 731x", "quickMove.lastFolderURI": "imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/quickfilters/issue 731x" }
+preferences.mjs:518:17
+QuickFolders {DND,QUICKMOVE,MOVECOPY} 21:4:17.991  [668 ms]   
+ QuickFolders.Util.moveMessages: target = issue 731x, makeCopy=false quickfolders-util.js:1437:13
+QuickFolders 21:4:17.991  [0 ms]   
+ moveMessages  with readStatus = 0 quickfolders-util.js:1442:13
+quickFilters {EVENTS,MSGMOVE} 21:4:17.994  [37117 ms]   
+ FolderListener.onMessageAdded() [xpconnect wrapped nsIMsgDBHdr] qFilters-utils.js:1092:13
+Preferences updates: 
+Object { "quickMove.history": '["imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/quickfilters/issue 731x","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Social/medium","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/quickfilters/issue 405","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/FiltaQuilla/#141","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Archives/EmsiSoft","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/quickfilters","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/QF/AlphaSorting/Alan","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/quickfilters/atn","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/QF/AlphaSorting/Amanda","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/QF/test-move","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/SmartTemplates/test-st","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/SmartTemplates","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/FiltaQuilla","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Software/emsisoft","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/QF/etc","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Social/twitter","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Social/youtube","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters/issue 310/xx5","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters/issue 310/xx6","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters/issue 310/xx4","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters/issue 310/xx3","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters/issue 310/xx2","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters/issue 310/xx1","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters/issue 310","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Social/google"]' }
+preferences.mjs:518:17
+QuickFolders 21:4:17.997  [6 ms]   
+ util.touch(issue 731x)
+1797023057
+11/12 21:4:17 quickfolders-util.js:1442:13
+Empty string passed to getElementById(). tree-view.mjs:1894:7
+QuickFolders {DND,QUICKMOVE,DRAGTONEW} 21:4:18.134  [137 ms]   
+ QuickFolders.Util.moveMessages() calling copyMessages (
+sourceFolder = Inbox ,
+messages = [xpconnect wrapped nsIMsgDBHdr] ,
+destinationFolder = issue 731x ,
+isMove = true 
+listener = [object Object] ,
+copyContext = true ,
+allowUndo = true) quickfolders-util.js:1437:13
+QuickFolders 21:4:18.135  [1 ms]   
+ util.touch(issue 731x)
+1797023058
+11/12 21:4:18 quickfolders-util.js:1442:13
+QuickFolders 21:4:18.135  [0 ms]   
+ QuickFolders.quickMove.update()
+isActive = false quickfolders-util.js:1442:13
+QuickFolders 21:4:18.135  [0 ms]   
+ toggleMoveModeSearchBox(false) quickfolders-util.js:1442:13
+QuickFolders 21:4:18.143  [8 ms]   
+ QuickFolders.quickMove.update()
+isActive = false quickfolders-util.js:1442:13
+QuickFolders 21:4:18.144  [1 ms]   
+ toggleMoveModeSearchBox(false) quickfolders-util.js:1442:13
+Message displayed in tab 3: [SmartTemplate4] test - issue 54 (unwanted empty lines in plain-text) st-background.js:2123:15
+QuickFolders 21:4:18.945  [801 ms]   
+ util.touch(issue 731x)
+1797023058
+11/12 21:4:18 quickfolders-util.js:1442:13

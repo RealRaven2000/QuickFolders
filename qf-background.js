@@ -3,6 +3,7 @@ import * as util from "./scripts/qf-util.mjs.js";
 import { Licenser } from "./scripts/Licenser.mjs.js";
 import { openRegistrationTab } from "./html/registration/open-tab.mjs";
 import { resolveFeatureRequirement } from "./scripts/feature-licensing.mjs";
+import { createFolderFromDialog } from "./scripts/new-folder.mjs";
 // very nice config editor by John B:
 import * as webExtensionStorageEditor from "./scripts/webExtensionStorageEditor.mjs";
 
@@ -1445,6 +1446,13 @@ async function notificationHandler(data) {
       messenger.NotifyTools.notifyExperiment({ licenseInfo: currentLicense.info });
       messenger.NotifyTools.notifyExperiment({ event: "updateMainWindow", minimal: false });
       break;
+
+    case "createFolderFromDialog":
+      try {
+        return await createFolderFromDialog(data);
+      } catch (error) {
+        return { error: error?.message || String(error) };
+      }
 
     case "createSubfolder": // [issue 234]
       // if folderName is not given - create a popup window

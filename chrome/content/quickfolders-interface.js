@@ -4583,9 +4583,10 @@ QuickFolders.Interface = {
   // see http://mxr.mozilla.org/comm-central/source/mail/base/content/folderPane.js#2359
   onCreateInstantFolder: async function (parentFolder, folderName) {
     const util = QuickFolders.Util,
-      QI = QuickFolders.Interface;
+      QI = QuickFolders.Interface,
+      quickMove = QuickFolders.quickMove;
 
-    let isQuickMove = QuickFolders.quickMove.isActive,
+    let isQuickMove = quickMove.isActive,
       isFindFolder = true; // flag for coming from the quickMove / quickJump popup menu
 
     // replace onNewCurrentFolder for new folder toolbar button:
@@ -4596,59 +4597,60 @@ QuickFolders.Interface = {
       isFindFolder = false;
     }
 
-    util.logDebugOptional(
-      "interface",
-      `QuickFolders.Interface.onCreateInstantFolder(${parentFolder.prettyName || parentFolder.localizedName},${folderName})`
-    );
-    let title = util.getBundleString("qf.prompt.newFolder.title"),
-      text = util.getBundleString("qf.prompt.newFolder.newChildName") + ":",
-      checkBoxText = util.getBundleString("qf.prompt.newFolder.createQFtab"),
-      input = { value: folderName },
-      check = { value: false },
-      result = Services.prompt.prompt(
-        window,
-        title,
-        text.replace("{0}", parentFolder.prettyName || parentFolder.localizedName),
-        input,
-        checkBoxText,
-        check
-      );
-
-    if (!result) {
+    if (QI.instantFolderPending || !parentFolder?.canCreateSubfolders) {
       return;
     }
-    if (!parentFolder.canCreateSubfolders) {
-      throw (
-        "cannot create a subfolder for: " + (parentFolder.prettyName || parentFolder.localizedName)
-      );
-    }
-    let newFolderUri = parentFolder.URI + "/" + input.value; // [issue 512] spaces makes move fail. // encodeURI(input.value);
 
-    // this asynchronous function is in quickfolders-shim as Postbox doesn't support the new syntax
+    // The extension popup is asynchronous. Do not act on a different queue if
+    // the user changes it while the popup is open or Thunderbird creates the folder.
+    const queue = isQuickMove
+      ? ["Uris", "folders", "IsCopy", "Origins"].map((key) => [key, [...quickMove[key]]])
+      : [];
+    const tabmail = document.getElementById("tabmail");
+    const sourceTab = tabmail?.selectedTab;
+    QI.instantFolderPending = true;
     try {
-      let folder = await util.getOrCreateFolder(
-        newFolderUri,
-        util.FolderFlags.MSG_FOLDER_FLAG_MAIL,
-        parentFolder
-      );
+      const { FolderCategory, Model } = QuickFolders;
+      const result = await util.notifyTools.notifyBackground({
+        func: "createFolderFromDialog",
+        parentUri: parentFolder.URI,
+        parentName: parentFolder.prettyName || parentFolder.localizedName,
+        folderName: folderName ?? "",
+        categories: Model.Categories.filter(
+          (category) => FolderCategory.isSelectableUI(category) && category !== FolderCategory.ALL
+        ),
+        currentCategory: QI.CurrentlySelectedCategories,
+      });
+      if (result?.cancelled || window.closed) {
+        return;
+      }
+      if (!result?.uri) {
+        throw new Error(result?.error || "Thunderbird did not confirm the requested child folder.");
+      }
 
-      // resulting URI could be different for various reasons?
-      QuickFolders.Util.logDebug(
-        `URI after getOrCreateFolder():\n in:${newFolderUri}\nout:${folder.URI}`
-      );
-      newFolderUri = folder.URI;
+      // The background verified the MailFolder ID against this parent's native children.
+      const folder = Array.from(parentFolder.subFolders).find((child) => child.URI === result.uri);
+      if (!folder) {
+        throw new Error("The confirmed folder is no longer under the requested parent.");
+      }
 
-      // create QuickFolders Tab?
-      if (check.value) {
-        let cat = QI.CurrentlySelectedCategories;
-        QuickFolders.Model.addFolder(newFolderUri, cat);
+      const queueChanged = queue.some(
+        ([key, items]) => quickMove[key].length !== items.length ||
+          items.some((item, index) => quickMove[key][index] !== item)
+      );
+      if (isQuickMove && (!quickMove.isActive || queueChanged || tabmail?.selectedTab !== sourceTab)) {
+        throw new Error("The quickMove source changed before the folder was ready.");
+      }
+      if (result.createTab) {
+        Model.addFolder(folder, result.category, false);
       }
       // move emails or jump to folder after creation
       if (isQuickMove) {
-        QuickFolders.quickMove.execute(newFolderUri, parentFolder.name, folder);
+        util.logDebugOptional("quickMove", `New folder confirmed, moving to ${folder.URI}`);
+        await quickMove.execute(folder.URI, parentFolder.name, folder);
       } else if (isFindFolder) {
         // quickJump (we do not jump into folder when "New Subfolder" button is clicked)
-        QuickFolders_MySelectFolder(newFolderUri, true);
+        QuickFolders_MySelectFolder(folder.URI, true);
       }
       if (isFindFolder) {
         // tidy up quickMove menu
@@ -4656,10 +4658,16 @@ QuickFolders.Interface = {
         QI.hideFindPopup();
       }
     } catch (ex) {
-      util.logException(
-        `Exception in onCreateInstantFolder(${newFolderUri}, ${util.FolderFlags.MSG_FOLDER_FLAG_MAIL}) `,
-        ex
-      );
+      util.logException("onCreateInstantFolder()", ex);
+      if (!window.closed) {
+        Services.prompt.alert(
+          window,
+          util.getBundleString("qf.prompt.newFolder.title"),
+          ex?.message || String(ex)
+        );
+      }
+    } finally {
+      QI.instantFolderPending = false;
     }
   },
 
@@ -7189,10 +7197,17 @@ QuickFolders.Interface = {
       }
 
       if (menupopup.state == "open" && forceFind) {
-        const targets = menupopup.querySelectorAll(":scope > menuitem"); // [issue 532]
-        if (targets.length) {
-          let finalURI = targets[0].value;
-          return payLoad(finalURI, options);
+        const target = menupopup.querySelector(":scope > menuitem"); // [issue 532]
+        if (target?.classList.contains("deferred")) {
+          // A Create subfolder row has no URI until its command creates the folder.
+          target.dispatchEvent(new Event("command", { bubbles: true }));
+          return;
+        }
+        if (target?.value) {
+          return payLoad(target.value, options);
+        }
+        if (target) {
+          return;
         }
       }
 
@@ -7354,6 +7369,9 @@ QuickFolders.Interface = {
       // special commands: if slash was entered, allow creating subfolders.
       if (parentPos > 0) {
         util.logDebugOptional("interface.findFolder", "/ entered, build create subfolder entries.");
+        const parentMatches = new Map(
+          parents.map((folder) => [folder.URI, { folder, isQuickFolder: false }])
+        );
         // [Bug 26283] add matches from quickfolders (if named differently)
         for (let i = 0; i < model.selectedFolders.length; i++) {
           let folderEntry = model.selectedFolders[i],
@@ -7369,24 +7387,23 @@ QuickFolders.Interface = {
             continue;
           }
 
-          if (matchPos == 0 && !parents.some((p) => p.uri == folderEntry.uri)) {
-            let nsIfolder = model.getMsgFolderFromUri(folderEntry.uri, false); // determine the real folder name
-            // this folder does not exist (under its real name) - add it!
-            nsIfolder.setStringProperty("isQuickFolder", true); // add this flag
-            parents.push(nsIfolder);
+          if (matchPos === 0) {
+            const folder = model.getMsgFolderFromUri(folderEntry.uri, false);
+            if (folder) {
+              // The tab and folder can both match the same native destination.
+              parentMatches.set(folder.URI, { folder, isQuickFolder: true });
+            }
           }
         }
 
         let isInsertNewFolderTop = prefs.getBoolPref("quickMove.createFolderOnTop");
-        if (parents.length) {
+        if (parentMatches.size) {
           util.logDebugOptional("interface.findFolder", "/ create subfolder entries ");
         }
 
         // create new subfolder case - let's omit for ">" case for now
         if (!searchString.includes(">")) {
-          while (parents.length) {
-            let f = parents.pop();
-
+          for (const { folder: f, isQuickFolder } of [...parentMatches.values()].reverse()) {
             // [Bug 26565] if (1) fully matching name entered do not offer creating a folder. Case Sensitive!
             if (util.doesMailUriExist(f.URI + "/" + enteredSearch.replace(">", "/"))) {
               continue;
@@ -7433,20 +7450,15 @@ QuickFolders.Interface = {
             menuitem.setAttribute("parentString", parentString); // remember parent string in menu item (easiest)
             menuitem.addEventListener(
               "command",
-              async (_event) => {
-                // eslint-disable-next-line no-unused-vars
-                const fld = await QuickFolders.Interface.onCreateInstantFolder(f, enteredSearch);
-                return false;
+              () => {
+                QuickFolders.Interface.onCreateInstantFolder(f, enteredSearch);
               },
               false
             );
             menuitem.className = "menuitem-iconic deferred"; // use "deferred" to avoid selectFound handler
-            try {
-              if (f.getStringProperty("isQuickFolder")) {
-                f.setStringProperty("isQuickFolder", ""); // remove this temporary property
-                menuitem.classList.add("quickFolder");
-              }
-            } catch {;}
+            if (isQuickFolder) {
+              menuitem.classList.add("quickFolder");
+            }
 
             if (menupopup.firstChild && isInsertNewFolderTop) {
               menupopup.insertBefore(menuitem, menupopup.firstChild);
@@ -7577,7 +7589,7 @@ QuickFolders.Interface = {
       /**************  New quickMove Functionality  **************/
       isQuickMove = QuickFolders.quickMove.isActive;
     // this was a separate command which is handled elsewhere
-    if (el.classList.contains("deferred")) {
+    if (el.classList.contains("deferred") || !URI) {
       return;
     }
     element.setAttribute("ignorekeys", "true");

@@ -1,0 +1,63 @@
+:root {
+  color-scheme: light dark;
+  font: message-box;
+}
+
+body {
+  background-color: Canvas;
+  color: CanvasText;
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+  min-block-size: calc(100vh - 40px);
+}
+
+form:not([hidden]) {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+label {
+  display: block;
+}
+
+input[type="text"],
+select {
+  box-sizing: border-box;
+  font: inherit;
+  margin-block: 4px 12px;
+  padding: 4px;
+  width: 100%;
+}
+
+.checkbox {
+  align-items: center;
+  display: flex;
+  gap: 6px;
+}
+
+#category-picker {
+  margin-block-start: 12px;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: end;
+  margin-block-start: auto;
+  padding-block-start: 16px;
+}
+
+button {
+  font: inherit;
+  min-inline-size: 80px;
+  padding: 4px 12px;
+}
+
+#accept:enabled {
+  background-color: AccentColor;
+  border: 1px solid AccentColor;
+  border-radius: 4px;
+  color: AccentColorText;
+}

@@ -1,0 +1,189 @@
+QuickFolders 21:18:17.956  [4329 ms]   
+ findFolder (quickfilters/issue 73) quickfolders-util.js:1442:13
+QuickFolders 21:18:18.790  [834 ms]   
+ findFolder (quickfilters/issue 731) quickfolders-util.js:1442:13
+QuickFolders 21:18:19.313  [523 ms]   
+ selectFound - [object XULCommandEvent] quickfolders-util.js:1442:13
+onCreated() - Initial tab: 
+Object { id: 12, index: 0, windowId: 208, highlighted: true, active: true, status: "complete", width: 446, height: 193, groupId: -1, splitViewId: -1, … }
+qf-background.js:1068:17
+🔄 Tab URL changed: moz-extension://fcd86539-67bc-4c30-9ccc-4bb0f6f10b22/html/new-folder.html?request=6b865cc3-7ee4-47f0-b31d-d150440176f6 qf-background.js:1037:21
+Key event not available on some keyboard layouts: key=“r” modifiers=“accel,alt” id=“” extensionPopup.xhtml
+QuickFolders 21:18:34.555  [15242 ms]   
+ findFolder (quickfilters/issue 73) quickfolders-util.js:1442:13
+QuickFolders 21:18:34.687  [132 ms]   
+ findFolder (quickfilters/issue 731) quickfolders-util.js:1442:13
+QuickFolders 21:18:36.285  [1598 ms]   
+ selectFound - [object XULCommandEvent] quickfolders-util.js:1442:13
+onCreated() - Initial tab: 
+Object { id: 13, index: 0, windowId: 216, highlighted: true, active: true, status: "complete", width: 446, height: 193, groupId: -1, splitViewId: -1, … }
+qf-background.js:1068:17
+🔄 Tab URL changed: moz-extension://fcd86539-67bc-4c30-9ccc-4bb0f6f10b22/html/new-folder.html?request=8a6b5749-30a2-4c9b-8087-7449590790c8 qf-background.js:1037:21
+Element.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help https://developer.mozilla.org/docs/Web/API/Element/releasePointerCapture menupopup.js:175:14
+Key event not available on some keyboard layouts: key=“r” modifiers=“accel,alt” id=“” extensionPopup.xhtml
+Empty string passed to getElementById(). tree-view.mjs:1894:7
+QuickFolders 21:22:18.688  [222403 ms]   
+ util.touch(issue 731)
+
+no date quickfolders-util.js:1442:13
+QuickFolders 21:22:18.689  [1 ms]   
+ setFolderUpdateTimer(item): issue 731 quickfolders-util.js:1442:13
+QuickFolders 21:22:18.689  [0 ms]   
+ Folder Tab Select Timer ID: 3135 quickfolders-util.js:1442:13
+QuickFolders 21:22:18.689  [0 ms]   
+ Setting Update Timer (after timer 0 expired), new Timer: 3135 quickfolders-util.js:1442:13
+QuickFolders 21:22:18.689  [0 ms]   
+ util.touch(issue 731)
+
+no date quickfolders-util.js:1442:13
+QuickFolders 21:22:18.790  [101 ms]   
+ model.addFolder quickfolders-util.js:1442:13
+QuickFolders 21:22:18.791  [1 ms]   
+ model.update quickfolders-util.js:1442:13
+QuickFolders 21:22:18.792  [1 ms]   
+ 
+QuickFolders: added Folder URI imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/quickfilters/issue 731
+to Categories: Test quickfolders-util.js:1442:13
+QuickFolders 21:22:18.807  [15 ms]   
+ initTabsFromEntries() quickfolders-util.js:1442:13
+QuickFolders 21:22:18.899  [92 ms]   
+ init: setting categories to Daily quickfolders-util.js:1442:13
+QuickFolders 21:22:18.901  [2 ms]   
+ updateFolders(rebuildCategories: false, minimal: false) - Number of Folders = 20 quickfolders-util.js:1442:13
+QuickFolders 21:22:18.903  [2 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+QuickFolders 21:22:18.909  [6 ms]   
+ 9 of 20 tabs rebuilt [minimalUpdate=false]. quickfolders-util.js:1442:13
+QuickFolders 21:22:18.910  [1 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+QuickFolders 21:22:18.980  [70 ms]   
+ updateFolders(rebuildCategories: true, minimal: false) - Number of Folders = 20 quickfolders-util.js:1442:13
+QuickFolders 21:22:18.982  [2 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+QuickFolders 21:22:18.983  [1 ms]   
+ updateCategories() - [2 Categories] quickfolders-util.js:1442:13
+QuickFolders 21:22:18.991  [8 ms]   
+ 9 of 20 tabs rebuilt [minimalUpdate=false]. quickfolders-util.js:1442:13
+QuickFolders 21:22:18.992  [1 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+QuickFolders 21:22:19.73  [81 ms]   
+ updateMainWindow()... Theme: flatTabs quickfolders-util.js:1442:13
+QuickFolders 21:22:19.74  [1 ms]   
+ bookmarks.load… quickfolders-util.js:1442:13
+QuickFolders 21:22:19.74  [0 ms]   
+ bookmarks.load complete. quickfolders-util.js:1442:13
+QuickFolders 21:22:19.93  [19 ms]   
+ updateFoldersUI()... quickfolders-util.js:1442:13
+QuickFolders 21:22:19.93  [0 ms]   
+ updateFolders(rebuildCategories: true, minimal: false) - Number of Folders = 20 quickfolders-util.js:1442:13
+QuickFolders 21:22:19.94  [1 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+QuickFolders 21:22:19.95  [1 ms]   
+ updateCategories() - [2 Categories] quickfolders-util.js:1442:13
+QuickFolders 21:22:19.100  [5 ms]   
+ 9 of 20 tabs rebuilt [minimalUpdate=false]. quickfolders-util.js:1442:13
+QuickFolders 21:22:19.100  [0 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+QuickFolders 21:22:19.243  [143 ms]   
+ readStringFile() - Success quickfolders-util.js:1442:13
+QuickFolders 21:22:19.243  [0 ms]   
+ parsed 5 entries quickfolders-util.js:1442:13
+QuickFolders 21:22:19.243  [0 ms]   
+ bookmarks.resetList() quickfolders-util.js:1442:13
+QuickFolders 21:22:19.243  [0 ms]   
+ QuickFolders.bookmarks.update()
+isActive = false quickfolders-util.js:1442:13
+QuickFolders 21:22:19.244  [1 ms]   
+ QuickFolders.bookmarks.update()
+isActive = true quickfolders-util.js:1442:13
+QuickFolders 21:22:19.740  [496 ms]   
+ updateFolders(rebuildCategories: false, minimal: true) - Number of Folders = 20 quickfolders-util.js:1442:13
+QuickFolders 21:22:19.741  [1 ms]   
+ 9 of 20 tabs refreshed on toolbar [minimalUpdate]. quickfolders-util.js:1442:13
+QuickFolders 21:22:19.742  [1 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+Preferences updates: 
+Object { "quickMove.lastFolderName": "quickfilters/issue 731", "quickMove.lastFolderURI": "imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/quickfilters/issue 731" }
+preferences.mjs:518:17
+QuickFolders {DND,QUICKMOVE,MOVECOPY} 21:22:19.891  [149 ms]   
+ QuickFolders.Util.moveMessages: target = issue 731, makeCopy=false quickfolders-util.js:1437:13
+QuickFolders 21:22:19.891  [0 ms]   
+ moveMessages  with readStatus = 0 quickfolders-util.js:1442:13
+Preferences updates: 
+Object { "quickMove.history": '["imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/quickfilters/issue 731","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/quickfilters/issue 731x","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Social/medium","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/quickfilters/issue 405","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/FiltaQuilla/#141","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Archives/EmsiSoft","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/quickfilters","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/QF/AlphaSorting/Alan","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/quickfilters/atn","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/QF/AlphaSorting/Amanda","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/QF/test-move","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/SmartTemplates/test-st","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Addons/SmartTemplates","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/FiltaQuilla","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Software/emsisoft","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/QF/etc","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Social/twitter","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/Social/youtube","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters/issue 310/xx5","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters/issue 310/xx6","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters/issue 310/xx4","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters/issue 310/xx3","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters/issue 310/xx2","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters/issue 310/xx1","imap://thunderbirddaily67%40gmail.com@imap.gmail.com/addons/quickfilters/issue 310"]' }
+preferences.mjs:518:17
+quickFilters {EVENTS,MSGMOVE} 21:22:19.893  [248397 ms]   
+ FolderListener.onMessageAdded() [xpconnect wrapped nsIMsgDBHdr] qFilters-utils.js:1092:13
+QuickFolders 21:22:19.896  [5 ms]   
+ util.touch(issue 731)
+1797024139
+11/12 21:22:19 quickfolders-util.js:1442:13
+Empty string passed to getElementById(). tree-view.mjs:1894:7
+QuickFolders {DND,QUICKMOVE,DRAGTONEW} 21:22:19.987  [91 ms]   
+ QuickFolders.Util.moveMessages() calling copyMessages (
+sourceFolder = Inbox ,
+messages = [xpconnect wrapped nsIMsgDBHdr] ,
+destinationFolder = issue 731 ,
+isMove = true 
+listener = [object Object] ,
+copyContext = true ,
+allowUndo = true) quickfolders-util.js:1437:13
+QuickFolders 21:22:19.988  [1 ms]   
+ util.touch(issue 731)
+1797024139
+11/12 21:22:19 quickfolders-util.js:1442:13
+QuickFolders 21:22:19.988  [0 ms]   
+ QuickFolders.quickMove.update()
+isActive = false quickfolders-util.js:1442:13
+QuickFolders 21:22:19.988  [0 ms]   
+ toggleMoveModeSearchBox(false) quickfolders-util.js:1442:13
+QuickFolders 21:22:19.995  [7 ms]   
+ QuickFolders.quickMove.update()
+isActive = false quickfolders-util.js:1442:13
+QuickFolders 21:22:19.995  [0 ms]   
+ toggleMoveModeSearchBox(false) quickfolders-util.js:1442:13
+Message displayed in tab 3: [SmartTemplate4] test - issue 54 (unwanted empty lines in plain-text) st-background.js:2123:15
+QuickFolders 21:22:20.843  [848 ms]   
+ util.touch(issue 731)
+1797024140
+11/12 21:22:20 quickfolders-util.js:1442:13
+QuickFolders 21:22:22.274  [1431 ms]   
+ updateFolders(rebuildCategories: false, minimal: false) - Number of Folders = 20 quickfolders-util.js:1442:13
+QuickFolders 21:22:22.276  [2 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+QuickFolders 21:22:22.278  [2 ms]   
+ 2 of 20 tabs rebuilt [minimalUpdate=false]. quickfolders-util.js:1442:13
+QuickFolders 21:22:22.278  [0 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+Preferences updates: 
+Object { lastActiveCategories: "Test" }
+preferences.mjs:518:17
+Empty string passed to getElementById(). tree-view.mjs:1894:7
+quickFilters {EVENTS,MSGMOVE} 21:22:24.6  [4113 ms]   
+ FolderListener.onMessageAdded() [xpconnect wrapped nsIMsgDBHdr] qFilters-utils.js:1092:13
+QuickFolders 21:22:24.8  [1730 ms]   
+ util.touch(Inbox)
+1797024144
+11/12 21:22:24 quickfolders-util.js:1442:13
+QuickFolders 21:22:24.526  [518 ms]   
+ util.touch(AI-search)
+1797024144
+11/12 21:22:24 quickfolders-util.js:1442:13
+QuickFolders 21:22:24.527  [1 ms]   
+ util.touch(Inbox)
+1797024144
+11/12 21:22:24 quickfolders-util.js:1442:13
+QuickFolders 21:22:34.951  [10424 ms]   
+ util.touch(issue 731)
+1797024154
+11/12 21:22:34 quickfolders-util.js:1442:13
+QuickFolders 21:22:40.17  [5066 ms]   
+ command event from popup - QI.clickHandler()
+ label=Download Folder quickfolders-util.js:1442:13
+QuickFolders 21:22:40.19  [2 ms]   
+ ..handled command from click event. quickfolders-util.js:1442:13
+QuickFolders 21:22:42.510  [2491 ms]   
+ command event from popup - QI.clickHandler()
+ label=Download Folder quickfolders-util.js:1442:13
+QuickFolders 21:22:42.512  [2 ms]   
+ ..handled command from click event. quickfolders-util.js:1442:13

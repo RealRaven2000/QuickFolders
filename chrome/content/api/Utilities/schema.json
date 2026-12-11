@@ -152,6 +152,25 @@
       },
 
       {
+        "name": "getMailFolderFromUri",
+        "type": "function",
+        "async": true,
+        "description": "Converts an existing legacy folder URI to a MailFolder.",
+        "parameters": [
+          { "name": "uri", "type": "string" }
+        ]
+      },
+      {
+        "name": "getChildFolderUri",
+        "type": "function",
+        "async": true,
+        "description": "Returns the native URI of a direct child with the given MailFolder ID.",
+        "parameters": [
+          { "name": "parentUri", "type": "string" },
+          { "name": "childId", "type": "string" }
+        ]
+      },
+      {
         "name": "getFolderIcon",
         "type": "function",
         "async": true,

@@ -508,6 +508,32 @@ var Utilities = class extends ExtensionCommon.ExtensionAPI {
           });
         },
 
+        getMailFolderFromUri(uri) {
+          const { MailUtils } = ChromeUtils.importESModule("resource:///modules/MailUtils.sys.mjs");
+          const folder = MailUtils.getExistingFolder(uri, true);
+          if (!folder) {
+            return null;
+          }
+          if (folder.isServer) {
+            const findAccount = MailServices.accounts.findAccountForServer
+              || MailServices.accounts.FindAccountForServer;
+            const account = findAccount.call(MailServices.accounts, folder.server);
+            return account ? { accountId: account.key, path: "/" } : null;
+          }
+          return context.extension.folderManager.convert(folder);
+        },
+
+        getChildFolderUri(parentUri, childId) {
+          const { MailUtils } = ChromeUtils.importESModule("resource:///modules/MailUtils.sys.mjs");
+          const parent = MailUtils.getExistingFolder(parentUri);
+          for (const child of parent?.subFolders ?? []) {
+            if (context.extension.folderManager.convert(child).id === childId) {
+              return child.URI;
+            }
+          }
+          return null;
+        },
+
         getFolderIcon: async function (accountId, path = null) {
           const win = Services.wm.getMostRecentWindow("mail:3pane");
           try {

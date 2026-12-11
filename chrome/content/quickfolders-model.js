@@ -20,7 +20,7 @@ QuickFolders.Model = {
   paletteUpdated: false,
   paletteUpgraded: false,
 
-  addFolder: function (uri, categories) {
+  addFolder: function (folderOrUri, categories, selectExisting = true) {
     function unpackURI(URL) {
       if (!URL) {return URL;}
       // remove url(...) from Icon file name for storing in model.entry.icon
@@ -28,13 +28,17 @@ QuickFolders.Model = {
     }
     const util = QuickFolders.Util,
 		      QI = QuickFolders.Interface;
+    const uri = typeof folderOrUri === "string" ? folderOrUri : folderOrUri.URI;
     util.logDebug("model.addFolder");
     let entry = this.getFolderEntry(uri);
     if (entry) {
+      if (!selectExisting && !categories) {
+        return false;
+      }
       // adding existing folder ...
 			// avoid current currentCategoryList is null
       let category = entry.category || '',
-          currentCategoryList = QI.CurrentlySelectedCategories || '',
+          currentCategoryList = (selectExisting ? QI.CurrentlySelectedCategories : categories) || '',
 					newCats = currentCategoryList.split('|'),
 					oldCats = category.split('|'),
 					addCats = [],
@@ -54,8 +58,13 @@ QuickFolders.Model = {
         category = (oldCats.concat(addCats)).join('|');
         entry.category = category;
         this.update();
-				QuickFolders_MySelectFolder(entry.uri); // select folder to make more obvious
+        if (selectExisting) {
+          QuickFolders_MySelectFolder(entry.uri); // select folder to make more obvious
+        }
         return true;
+      }
+      if (!selectExisting) {
+        return false;
       }
 			// the entry exists in all categories
 			try {
@@ -69,7 +78,9 @@ QuickFolders.Model = {
 			}
     } else {
       // Create entirely new QF Tab
-      let folder = this.getMsgFolderFromUri(uri, false),
+      let folder = typeof folderOrUri === "string"
+          ? this.getMsgFolderFromUri(uri, false)
+          : folderOrUri,
         iconURI = null;
       if (folder && folder.getStringProperty) {
         try {

@@ -1,0 +1,73 @@
+QuickFolders 20:47:41.347  [8132 ms]   
+ findFolder (quickfilters/issue 73) quickfolders-util.js:1442:13
+QuickFolders 20:47:41.444  [97 ms]   
+ findFolder (quickfilters/issue 731) quickfolders-util.js:1442:13
+QuickFolders 20:47:57.230  [15786 ms]   
+ find folder box - ìnput event without data: insertReplacementText, not calling findFolderName() 
+input { target: input#QuickFolders-FindFolder.searchBox.input-sizer.quickMove, isTrusted: true, isComposing: false, inputType: "insertReplacementText", data: "", view: ChromeWindow chrome://messenger/content/messenger.xhtml, detail: 0, layerX: 0, layerY: 0, which: 0, … }
+quickfolders-util.js:1442:13
+QuickFolders 20:48:0.874  [3644 ms]   
+ findFolder (q) quickfolders-util.js:1442:13
+QuickFolders 20:48:0.993  [119 ms]   
+ findFolder (qu) quickfolders-util.js:1442:13
+QuickFolders 20:48:1.81  [88 ms]   
+ findFolder (qui) quickfolders-util.js:1442:13
+QuickFolders 20:48:1.226  [145 ms]   
+ findFolder (quic) quickfolders-util.js:1442:13
+QuickFolders 20:48:1.343  [117 ms]   
+ findFolder (quick) quickfolders-util.js:1442:13
+QuickFolders 20:48:2.609  [1266 ms]   
+ findFolder (quick/) quickfolders-util.js:1442:13
+QuickFolders 20:48:3.106  [497 ms]   
+ findFolder (quick/i) quickfolders-util.js:1442:13
+QuickFolders 20:48:3.244  [138 ms]   
+ findFolder (quick/is) quickfolders-util.js:1442:13
+QuickFolders 20:48:3.409  [165 ms]   
+ findFolder (quick/iss) quickfolders-util.js:1442:13
+QuickFolders 20:48:3.513  [104 ms]   
+ findFolder (quick/issu) quickfolders-util.js:1442:13
+QuickFolders 20:48:3.629  [116 ms]   
+ findFolder (quick/issue) quickfolders-util.js:1442:13
+QuickFolders 20:48:3.756  [127 ms]   
+ findFolder (quick/issue) quickfolders-util.js:1442:13
+QuickFolders 20:48:5.99  [1343 ms]   
+ findFolder (quick/issue 7) quickfolders-util.js:1442:13
+QuickFolders 20:48:5.511  [412 ms]   
+ findFolder (quick/issue 73) quickfolders-util.js:1442:13
+QuickFolders 20:48:5.623  [112 ms]   
+ findFolder (quick/issue 731) quickfolders-util.js:1442:13
+QuickFolders 20:48:12.348  [6725 ms]   
+ selectFound - [object XULCommandEvent] quickfolders-util.js:1442:13
+onCreated() - Initial tab: 
+Object { id: 9, index: 0, windowId: 139, highlighted: true, active: true, status: "complete", width: 446, height: 262, groupId: -1, splitViewId: -1, … }
+qf-background.js:1068:17
+🔄 Tab URL changed: moz-extension://fcd86539-67bc-4c30-9ccc-4bb0f6f10b22/html/new-folder.html?request=9df76e61-7542-4428-b3dd-4a42b8147e4e qf-background.js:1037:21
+Key event not available on some keyboard layouts: key=“r” modifiers=“accel,alt” id=“” extensionPopup.xhtml
+QuickFolders 20:48:47.53  [34705 ms]   
+ util.touch(issue 731)
+
+no date quickfolders-util.js:1442:13
+QuickFolders 20:48:47.54  [1 ms]   
+ setFolderUpdateTimer(item): issue 731 quickfolders-util.js:1442:13
+QuickFolders 20:48:47.54  [0 ms]   
+ Folder Tab Select Timer ID: 1569 quickfolders-util.js:1442:13
+QuickFolders 20:48:47.54  [0 ms]   
+ Setting Update Timer (after timer 1497 expired), new Timer: 1569 quickfolders-util.js:1442:13
+QuickFolders 20:48:47.54  [0 ms]   
+ util.touch(issue 731)
+
+no date quickfolders-util.js:1442:13
+QuickFolders 20:48:47.679  [625 ms]   
+ updateFolders(rebuildCategories: false, minimal: true) - Number of Folders = 19 quickfolders-util.js:1442:13
+QuickFolders 20:48:47.685  [6 ms]   
+ 19 of 19 tabs refreshed on toolbar [minimalUpdate]. quickfolders-util.js:1442:13
+QuickFolders 20:48:47.685  [0 ms]   
+ 1 invalid tabs where found!
+ Please check with 'Remove Invalid tabs' from the QuickFolders tools menu. quickfolders-util.js:1442:13
+QuickFolders 20:48:47.686  [1 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+onCreateInstantFolder()
+The confirmed folder is not available to quickMove.
+ aSourceName: chrome://quickfolders/content/quickfolders-interface.js, line: 4633, copl: 0, flg: 1 onCreateInstantFolder
+  chrome://quickfolders/content/quickfolders-interface.js:4633:15
+quickfolders-util.js:1486:15

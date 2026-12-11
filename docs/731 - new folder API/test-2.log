@@ -1,0 +1,392 @@
+NotFoundError: No such JSProcessActor 'BrowserToolboxDevToolsProcess'
+NotFoundError: No such JSProcessActor 'BrowserToolboxDevToolsProcess'
+NotFoundError: No such JSProcessActor 'BrowserToolboxDevToolsProcess'
+QuickFolders {LISTENERS.TABMAIL,CATEGORIES} 20:53:35.190  [148621 ms]   
+ TabListener.select() quickfolders-util.js:1437:13
+QuickFolders {LISTENERS.TABMAIL} 20:53:35.190  [0 ms]   
+ tabMode = contentTab 
+Object { first: false, mode: {…}, busy: false, canClose: true, thinking: false, favIconUrl: "chrome://mozapps/skin/extensions/extension.svg", _ext: {…}, selected: Getter, tabId: 2, tabNode: tab.tabmail-tab, … }
+quickfolders-util.js:1437:13
+QuickFolders {LISTENERS.TABMAIL,CATEGORIES} 20:53:35.190  [0 ms]   
+ tab info - setting QuickFolders category: __ALL quickfolders-util.js:1437:13
+QuickFolders {LISTENERS.TABMAIL} 20:53:35.190  [0 ms]   
+ After selectCategory(__ALL) - isFolderUpdated =false quickfolders-util.js:1437:13
+QuickFolders 20:53:35.191  [1 ms]   
+ Folder Select Timer prepared - ID: 1609 quickfolders-util.js:1442:13
+QuickFolders 20:53:35.292  [101 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+1797022416828	addons.webextension.quickfolders@curious.be	WARN	Loading extension 'quickfolders@curious.be': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+1797022417335	addons.webextension.quickfolders@curious.be	WARN	Loading extension 'quickfolders@curious.be': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+1797022417341	addons.webextension.quickfolders@curious.be	WARN	Loading extension 'quickfolders@curious.be': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+QuickFolders Removing shortcut key listener. quickfolders-util.js:1465:15
+QuickFolders onUnload executed without throwing errors quickfolders-util.js:1465:15
+Empty string passed to getElementById(). addons
+AbortError: Actor 'Conduits' destroyed before query 'RunListener' was resolved
+AbortError: Actor 'Conduits' destroyed before query 'RunListener' was resolved
+1797022418249	addons.webextension.{a300a000-5e21-4ee0-a115-9ec8f4eaa92b}	WARN	Loading extension '{a300a000-5e21-4ee0-a115-9ec8f4eaa92b}': Reading manifest: Warning processing locales: An unexpected property was found in the WebExtension manifest.
+1797022418249	addons.webextension.{a300a000-5e21-4ee0-a115-9ec8f4eaa92b}	WARN	Loading extension '{a300a000-5e21-4ee0-a115-9ec8f4eaa92b}': Reading manifest: Warning processing chrome_injectors: An unexpected property was found in the WebExtension manifest.
+1797022418261	addons.webextension.quickfolders@curious.be	WARN	Loading extension 'quickfolders@curious.be': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+1797022418269	addons.webextension.quickfolders@curious.be	WARN	Loading extension 'quickfolders@curious.be': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+1797022418275	addons.webextension.quickfolders@curious.be	WARN	Loading extension 'quickfolders@curious.be': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+1797022418282	addons.webextension.quickfolders@curious.be	WARN	Loading extension 'quickfolders@curious.be': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+1797022418288	addons.webextension.quickfolders@curious.be	WARN	Loading extension 'quickfolders@curious.be': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+1797022418295	addons.webextension.quickfolders@curious.be	WARN	Loading extension 'quickfolders@curious.be': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+1797022418305	addons.webextension.{61A64500-335C-418D-8FCB-E072A9ABF3DA}	WARN	Loading extension '{61A64500-335C-418D-8FCB-E072A9ABF3DA}': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+1797022418512	addons.webextension.filtaquilla@mesquilla.com	WARN	Loading extension 'filtaquilla@mesquilla.com': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+1797022418528	addons.webextension.smarttemplate4@thunderbird.extension	WARN	Loading extension 'smarttemplate4@thunderbird.extension': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+1797022418532	addons.webextension.quickFilters@axelg.com	WARN	Loading extension 'quickFilters@axelg.com': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+1797022418535	addons.webextension.quickfolders@curious.be	WARN	Loading extension 'quickfolders@curious.be': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+1797022418538	addons.webextension.quickfolders@curious.be	WARN	Loading extension 'quickfolders@curious.be': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+1797022418586	addons.webextension.quickfolders@curious.be	WARN	Loading extension 'quickfolders@curious.be': Reading manifest: Warning processing version: version must be a version string consisting of at most 4 integers of at most 9 digits without leading zeros, and separated with dots
+Finished setting up license startup code qf-background.js:913:13
+QuickFolders: Waiting 5000ms for mailTabs to be ready... qf-background.js:935:15
+QuickFolders onInstalled: 
+Object { reason: "update", previousVersion: "6.19.2pre4", temporary: false, installed_ver: "6.19.2pre5" }
+qf-background.js:376:13
+Startup has finished qf-background.js:385:13
+QuickFolders - currentLicense 
+Object { ValidationStatus: 1, RealLicense: "QF-thunderbirddaily67@gmail.com:2027-11-14", ExpiredDays: 0, LicensedDaysLeft: 338, decryptedDate: "2027-11-14", decryptedMail: "thunderbirddaily67@gmail.com", lastTime: 1797022418884, ForceSecondaryIdentity: true, debug: false, LicenseKey: "QF-thunderbirddaily67@gmail.com:2027-11-14;23e79f67c597220477730cbb74dd1cb323cb63813ef666b44eccd5ca3a0e7590 2baf6cbc73ae123fa95cb7f59011bbac64d1e173365783fd8dd80f00662eb6d2", … }
+qf-background.js:386:13
+QuickFolders License - 338 Days left. qf-background.js:407:23
+QF displayUpdateMessage()
+ Last update message version: 6.18 qf-background.js:1756:13
+QF displayUpdateMessage()
+ Message already shown for 6.16.1 – skipping. qf-background.js:1756:13
+QuickFolders: messenger.runtime.onInstalled finished! qf-background.js:480:13
+QuickFolders: ready to start WindowListener. qf-background.js:854:13
+QuickFolders: add toggle-foldertree command... qf-background.js:1093:13
+QuickFolders There is still a reference to QuickFolders! Removing old key listener… quickfolders.js:479:11
+[#697] About to call cache.init() at 2026-12-11T20:53:38.926Z quickfolders-preferences.js:655:9
+[#697] Cache init starting at 2026-12-11T20:53:38.926Z quickfolders-preferences.js:588:15
+[#697] Cache init completed at 2026-12-11T20:53:39.208Z quickfolders-preferences.js:633:15
+QuickFolders [logTime init]
+ Adding QuickFolders Search Panel ... quickfolders-util.js:1442:13
+QuickFolders 20:53:39.322  [30 ms]   
+ Adding Folder Listener... quickfolders-util.js:1442:13
+QuickFolders 20:53:39.323  [1 ms]   
+ restore categories from tab session quickfolders-util.js:1442:13
+QuickFolders readTabCategorySession() quickfolders-util.js:1465:15
+QuickFolders 20:53:39.324  [1 ms]   
+ QuickFolders UI patching in window: chrome://messenger/content/messenger.xhtml quickfolders-util.js:1442:13
+QuickFolders 20:53:39.324  [0 ms]   
+ injecting quickfolders-143.css ... quickfolders-util.js:1442:13
+QuickFolders Update - from 6.19.2pre4 to 6.19.2
+ 
+Object { upgraded: true, silenced: false }
+qf-background.js:451:23
+QuickFolders 20:53:39.337  [13 ms]   
+ readTabCategorySession - for tabId[3] returned __ALL quickfolders-util.js:1442:13
+QuickFolders readTabToolbarSession() quickfolders-util.js:1465:15
+QuickFolders 20:53:39.338  [1 ms]   
+ readTabToolbarSession - for tabId[3] returned {"mainVisibleState":true} quickfolders-util.js:1442:13
+QuickFolders 20:53:39.338  [0 ms]   
+ initDocAndWindow()
+QuickFolders_globalDoc = chrome://messenger/content/messenger.xhtml quickfolders-util.js:1442:13
+QuickFolders 20:53:39.338  [0 ms]   
+ initDelayed ==== correct window: chrome://messenger/content/messenger.xhtml - Add-ons Manager - Mozilla Thunderbird Beta
+wait 250 msec until init()… quickfolders-util.js:1442:13
+QuickFolders 20:53:39.339  [1 ms]   
+ Adding Search Input event handler… quickfolders-util.js:1442:13
+QF notifying experiment: firstRun qf-background.js:463:23
+QuickFolders 20:53:39.402  [63 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+Preferences updates: 
+Object { hasNews: true }
+preferences.mjs:518:17
+QuickFolders 20:53:39.404  [2 ms]   
+ Version() getter. addonInfo: 
+Object { id: "quickfolders@curious.be", name: "QuickFolders", description: "Bookmark your favorite mail folders in Thunderbird.", version: "6.19.2pre5", mayDisable: true, enabled: true, optionsUrl: "moz-extension://fcd86539-67bc-4c30-9ccc-4bb0f6f10b22/html/options.html", installType: "normal", type: "extension", permissions: (11) […], … }
+quickfolders-util.js:1442:13
+QuickFolders 20:53:39.404  [0 ms]   
+ Current QuickFolders Version: 6.19.2pre5 quickfolders-util.js:1442:13
+QuickFolders 20:53:39.404  [0 ms]   
+ Version() getter. addonInfo: 
+Object { id: "quickfolders@curious.be", name: "QuickFolders", description: "Bookmark your favorite mail folders in Thunderbird.", version: "6.19.2pre5", mayDisable: true, enabled: true, optionsUrl: "moz-extension://fcd86539-67bc-4c30-9ccc-4bb0f6f10b22/html/options.html", installType: "normal", type: "extension", permissions: (11) […], … }
+quickfolders-util.js:1442:13
+QuickFolders qf-3pane.js - injectCurrentFolderBar() 
+ activatedWhileWindowOpen = true
+ isManual=false quickfolders-util.js:1465:15
+WebExtensions: injectCurrentFolderBar() early exit, parent document URL==about:3pane qf-3pane.js:515
+Preferences updates: 
+Object { lastActiveCategories: "" }
+preferences.mjs:518:17
+QuickFolders 20:53:39.589  [185 ms]   
+ Version() getter. addonInfo: 
+Object { id: "quickfolders@curious.be", name: "QuickFolders", description: "Bookmark your favorite mail folders in Thunderbird.", version: "6.19.2pre5", mayDisable: true, enabled: true, optionsUrl: "moz-extension://fcd86539-67bc-4c30-9ccc-4bb0f6f10b22/html/options.html", installType: "normal", type: "extension", permissions: (11) […], … }
+quickfolders-util.js:1442:13
+QuickFolders: QuickFolders.init() - QuickFolders Version 6.19.2pre5
+Running on Thunderbird Version 163.0
+QuickFolders Adding shortcut key listener. quickfolders-util.js:1465:15
+QuickFolders
+Reconstructed URL imap://thunderbirddaily67%40gmail.com@imap.gmail.com/INBOX/Important for imap://thunderbirddaily67%40gmail.com@imap.gmail.com/INBOX/Important of account account1 is invalid quickfolders-model.js:539:19
+QuickFolders 20:53:39.590  [1 ms]   
+ initTabsFromEntries() quickfolders-util.js:1442:13
+QuickFolders 20:53:39.649  [59 ms]   
+ init: setting categories to __ALL quickfolders-util.js:1442:13
+QuickFolders 20:53:39.649  [0 ms]   
+ QuickFolders.init() ends. quickfolders-util.js:1442:13
+QuickFolders 20:53:39.649  [0 ms]   
+ bookmarks.load… quickfolders-util.js:1442:13
+QuickFolders 20:53:39.649  [0 ms]   
+ initLicensedUI - hasLicense = true
+ licenseInfo: 
+Object { status: "Valid", description: "Valid", licensedDaysLeft: 338, expiredDays: 0, expiryDate: "2027-11-14", email: "thunderbirddaily67@gmail.com", licenseKey: "QF-thunderbirddaily67@gmail.com:2027-11-14;23e79f67c597220477730cbb74dd1cb323cb63813ef666b44eccd5ca3a0e7590 2baf6cbc73ae123fa95cb7f59011bbac64d1e173365783fd8dd80f00662eb6d2", decryptedPart: "QF-thunderbirddaily67@gmail.com:2027-11-14", keyType: 0, isValid: true, … }
+quickfolders-util.js:1442:13
+QuickFolders 20:53:39.649  [0 ms]   
+ License found - removing Animations()… quickfolders-util.js:1442:13
+QuickFolders 20:53:39.654  [5 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+QuickFolders 20:53:39.655  [1 ms]   
+ updateMainWindow()... Theme: flatTabs quickfolders-util.js:1442:13
+QuickFolders 20:53:39.655  [0 ms]   
+ bookmarks.load… quickfolders-util.js:1442:13
+QuickFolders 20:53:39.655  [0 ms]   
+ bookmarks.load complete. quickfolders-util.js:1442:13
+QuickFolders 20:53:39.707  [52 ms]   
+ updateMainWindow()... Theme: flatTabs quickfolders-util.js:1442:13
+QuickFolders 20:53:39.707  [0 ms]   
+ bookmarks.load… quickfolders-util.js:1442:13
+QuickFolders 20:53:39.707  [0 ms]   
+ bookmarks.load complete. quickfolders-util.js:1442:13
+QuickFolders 20:53:39.708  [1 ms]   
+ updateFoldersUI()... quickfolders-util.js:1442:13
+QuickFolders 20:53:39.708  [0 ms]   
+ updateFolders(rebuildCategories: true, minimal: false) - Number of Folders = 19 quickfolders-util.js:1442:13
+QuickFolders 20:53:39.708  [0 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+QuickFolders 20:53:39.709  [1 ms]   
+ updateCategories() - [0 Categories] quickfolders-util.js:1442:13
+QuickFolders 20:53:39.709  [0 ms]   
+ No Categories defined, hiding Categories box. quickfolders-util.js:1442:13
+QuickFolders 20:53:39.709  [0 ms]   
+ Set category for tab [1] to __ALL quickfolders-util.js:1442:13
+QuickFolders 20:53:39.711  [2 ms]   
+ Error in addFolderButton: folder parameter is empty!
+Entry: Important quickfolders-util.js:1442:13
+QuickFolders 20:53:39.718  [7 ms]   
+ 19 of 19 tabs rebuilt [minimalUpdate=false]. quickfolders-util.js:1442:13
+QuickFolders 20:53:39.718  [0 ms]   
+ 1 invalid tabs where found!
+ Please check with 'Remove Invalid tabs' from the QuickFolders tools menu. quickfolders-util.js:1442:13
+QuickFolders 20:53:39.718  [0 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+QuickFolders 20:53:39.810  [92 ms]   
+ updateFoldersUI()... quickfolders-util.js:1442:13
+QuickFolders 20:53:39.811  [1 ms]   
+ updateFolders(rebuildCategories: true, minimal: false) - Number of Folders = 19 quickfolders-util.js:1442:13
+QuickFolders 20:53:39.812  [1 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+QuickFolders 20:53:39.812  [0 ms]   
+ updateCategories() - [0 Categories] quickfolders-util.js:1442:13
+QuickFolders 20:53:39.812  [0 ms]   
+ No Categories defined, hiding Categories box. quickfolders-util.js:1442:13
+QuickFolders 20:53:39.812  [0 ms]   
+ Set category for tab [1] to __ALL quickfolders-util.js:1442:13
+QuickFolders 20:53:39.814  [2 ms]   
+ Error in addFolderButton: folder parameter is empty!
+Entry: Important quickfolders-util.js:1442:13
+QuickFolders 20:53:39.818  [4 ms]   
+ 19 of 19 tabs rebuilt [minimalUpdate=false]. quickfolders-util.js:1442:13
+QuickFolders 20:53:39.818  [0 ms]   
+ 1 invalid tabs where found!
+ Please check with 'Remove Invalid tabs' from the QuickFolders tools menu. quickfolders-util.js:1442:13
+QuickFolders 20:53:39.818  [0 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+QuickFolders 20:53:39.902  [84 ms]   
+ readStringFile() - Success quickfolders-util.js:1442:13
+QuickFolders 20:53:39.902  [0 ms]   
+ parsed 5 entries quickfolders-util.js:1442:13
+QuickFolders 20:53:39.902  [0 ms]   
+ bookmarks.resetList() quickfolders-util.js:1442:13
+QuickFolders 20:53:39.902  [0 ms]   
+ QuickFolders.bookmarks.update()
+isActive = false quickfolders-util.js:1442:13
+QuickFolders 20:53:39.903  [1 ms]   
+ QuickFolders.bookmarks.update()
+isActive = true quickfolders-util.js:1442:13
+QuickFolders 20:53:39.904  [1 ms]   
+ readStringFile() - Success quickfolders-util.js:1442:13
+QuickFolders 20:53:39.904  [0 ms]   
+ parsed 5 entries quickfolders-util.js:1442:13
+QuickFolders 20:53:39.904  [0 ms]   
+ bookmarks.resetList() quickfolders-util.js:1442:13
+QuickFolders 20:53:39.904  [0 ms]   
+ QuickFolders.bookmarks.update()
+isActive = false quickfolders-util.js:1442:13
+QuickFolders 20:53:39.905  [1 ms]   
+ QuickFolders.bookmarks.update()
+isActive = true quickfolders-util.js:1442:13
+QuickFolders 20:53:39.919  [14 ms]   
+ readStringFile() - Success quickfolders-util.js:1442:13
+QuickFolders 20:53:39.919  [0 ms]   
+ parsed 5 entries quickfolders-util.js:1442:13
+QuickFolders 20:53:39.919  [0 ms]   
+ bookmarks.resetList() quickfolders-util.js:1442:13
+QuickFolders 20:53:39.919  [0 ms]   
+ QuickFolders.bookmarks.update()
+isActive = false quickfolders-util.js:1442:13
+QuickFolders 20:53:39.919  [0 ms]   
+ QuickFolders.bookmarks.update()
+isActive = true quickfolders-util.js:1442:13
+Preferences updates: 
+Object { lastActiveCategories: "__ALL" }
+preferences.mjs:518:17
+patchMailPane()... qFilters-utils.js:1065:13
+QuickFolders {LISTENERS.TABMAIL,CATEGORIES} 20:53:40.198  [279 ms]   
+ TabListener.select() quickfolders-util.js:1437:13
+QuickFolders {LISTENERS.TABMAIL} 20:53:40.198  [0 ms]   
+ tabMode = mail3PaneTab 
+Object { first: true, mode: {…}, busy: false, canClose: false, thinking: false, favIconUrl: "chrome://messenger/skin/icons/new/compact/inbox.svg", _ext: {…}, selected: Getter, tabId: 0, tabNode: tab.tabmail-tab, … }
+quickfolders-util.js:1437:13
+QuickFolders {LISTENERS.TABMAIL,CATEGORIES} 20:53:40.198  [0 ms]   
+ tab info - setting QuickFolders category: __ALL quickfolders-util.js:1437:13
+QuickFolders {LISTENERS.TABMAIL} 20:53:40.198  [0 ms]   
+ After selectCategory(__ALL) - isFolderUpdated =false quickfolders-util.js:1437:13
+QuickFolders 20:53:40.198  [0 ms]   
+ Folder Select Timer prepared - ID: 1656 quickfolders-util.js:1442:13
+=========================
+BACKGROUND LISTENER received: updatequickFiltersLabel
+========================= qFi-background.js:1027:15
+Object { tabId: 3, windowId: 1, previousTabId: 4 }
+qf-background.js:1005:15
+quickFilters {NOTIFICATIONS} 20:53:40.238  [424450 ms]   
+ onBackgroundUpdates - dispatching custom event quickFilters.BackgroundUpdate.updatequickFiltersLabel
+into chrome://messenger/content/messenger.xhtml qFilters-utils.js:1092:13
+quickFilters {NOTIFICATIONS} 20:53:40.239  [1 ms]   
+ onBackgroundUpdates - dispatching custom event quickFilters.BackgroundUpdate.updatequickFiltersLabel
+into chrome://messenger/content/messenger.xhtml qFilters-utils.js:1092:13
+=========================
+BACKGROUND LISTENER received: setActionTip
+========================= qFi-background.js:1027:15
+=========================
+BACKGROUND LISTENER received: setActionLabel
+========================= qFi-background.js:1027:15
+=========================
+BACKGROUND LISTENER received: setActionTip
+========================= qFi-background.js:1027:15
+=========================
+BACKGROUND LISTENER received: setActionLabel
+========================= qFi-background.js:1027:15
+QuickFolders 20:53:40.274  [76 ms]   
+ QuickFolders: injecting current folder quickfolders-util.js:1442:13
+QuickFolders 20:53:40.274  [0 ms]   
+ ============INJECT==========
+qf-3pane.js onLoad(true) quickfolders-util.js:1442:13
+SmartTemplates 20:53:40.276  [424479 ms]	 
+ fileTemplates.initMenus(reset=true) ...
+ 
+Object { toolbarType: "unified" }
+smartTemplate-util.js:864:13
+SmartTemplates 20:53:40.276  [0 ms]	 
+ loadCustomMenu()... smartTemplate-util.js:864:13
+SmartTemplates 20:53:40.279  [3 ms]	 
+ loadCustomMenu() - data read smartTemplate-util.js:864:13
+WebExtensions: Using WindowListener:injectElements qf-3pane.js:178
+WebExtensions: Injecting into root document: implementation.js:769
+WebExtensions: 
+Array [ div#threadPane ]
+implementation.js:649
+WebExtensions: div#threadPane is an existing container, injecting into threadPane implementation.js:720
+WebExtensions: 
+Array [ hbox#QuickFolders-PreviewToolbarPanel.QuickFolders-NavigationPanel.quickFoldersToolbar ]
+implementation.js:649
+WebExtensions: hbox#QuickFolders-PreviewToolbarPanel: append to threadPane implementation.js:760
+QuickFolders 20:53:40.300  [26 ms]   
+ liftNavigationbar() quickfolders-util.js:1442:13
+[QF liftNavBar] after move — panel parent: #threadPane, panel===in threadPane: true quickfolders-interface.js:1552:21
+WebExtensions: [QuickFolders 3pane] displayNavigationToolbar: isShowCurrentFolderToolbar(windowMode="") = true — bar will be SHOWN qf-3pane.js:868
+QuickFolders 20:53:40.387  [87 ms]   
+ updateQuickFoldersLabel() quickfolders-util.js:1442:13
+[QF background] updateQuickFilters received — sending injectButtonsQFNavigationBar to quickFilters 
+Object { licenseStatus: "Valid", licenseType: 0 }
+qf-background.js:1498:19
+quickFilters received external message 'injectButtonsQFNavigationBar' 
+Object { command: "injectButtonsQFNavigationBar", license: {…} }
+ 
+Object { status: "Valid", keyType: 0 }
+qi-util.mjs.js:41:10
+quickFilters 20:53:41.107  [868 ms]   
+ toggleCurrentFolderButtons(retries=0) qFilters-utils.js:970:13
+[QF background] injectButtonsQFNavigationBar response: 
+Object { ok: true, initializedTabs: 1, integratedTabs: 1 }
+qf-background.js:1509:23
+Empty string passed to getElementById(). tree-view.mjs:1894:7
+Message displayed in tab 3: sent from 67 but switching to tbdaily st-background.js:2123:15
+QuickFolders 20:53:47.991  [7604 ms]   
+ toggleMoveModeSearchBox(true) quickfolders-util.js:1442:13
+QuickFolders 20:53:47.992  [1 ms]   
+ QuickFolders.quickMove.update()
+isActive = true quickfolders-util.js:1442:13
+QuickFolders 20:53:47.992  [0 ms]   
+ toggleMoveModeSearchBox(true) quickfolders-util.js:1442:13
+QuickFolders 20:53:47.992  [0 ms]   
+ toggleMoveModeSearchBox(true) quickfolders-util.js:1442:13
+QuickFolders 20:53:49.950  [1958 ms]   
+ findFolder (q) quickfolders-util.js:1442:13
+QuickFolders 20:53:50.114  [164 ms]   
+ findFolder (qu) quickfolders-util.js:1442:13
+QuickFolders 20:53:50.167  [53 ms]   
+ findFolder (qui) quickfolders-util.js:1442:13
+QuickFolders 20:53:51.884  [1717 ms]   
+ findFolder (quic) quickfolders-util.js:1442:13
+QuickFolders 20:53:52.151  [267 ms]   
+ findFolder (quick) quickfolders-util.js:1442:13
+QuickFolders 20:53:52.406  [255 ms]   
+ findFolder (quickf) quickfolders-util.js:1442:13
+QuickFolders 20:53:53.973  [1567 ms]   
+ findFolder (quickf/) quickfolders-util.js:1442:13
+QuickFolders 20:53:54.971  [998 ms]   
+ findFolder (quickf/i) quickfolders-util.js:1442:13
+QuickFolders 20:53:55.108  [137 ms]   
+ findFolder (quickf/ie) quickfolders-util.js:1442:13
+QuickFolders 20:53:55.304  [196 ms]   
+ findFolder (quickf/ies) quickfolders-util.js:1442:13
+QuickFolders 20:53:55.930  [626 ms]   
+ findFolder (quickf/iess) quickfolders-util.js:1442:13
+QuickFolders 20:53:56.88  [158 ms]   
+ findFolder (quickf/iessu) quickfolders-util.js:1442:13
+QuickFolders 20:53:56.644  [556 ms]   
+ findFolder (quickf/iess) quickfolders-util.js:1442:13
+QuickFolders 20:53:56.806  [162 ms]   
+ findFolder (quickf/ies) quickfolders-util.js:1442:13
+QuickFolders 20:53:57.44  [238 ms]   
+ findFolder (quickf/ie) quickfolders-util.js:1442:13
+QuickFolders 20:53:57.841  [797 ms]   
+ findFolder (quickf/i) quickfolders-util.js:1442:13
+QuickFolders 20:53:57.963  [122 ms]   
+ findFolder (quickf/is) quickfolders-util.js:1442:13
+QuickFolders 20:53:58.188  [225 ms]   
+ findFolder (quickf/iss) quickfolders-util.js:1442:13
+QuickFolders 20:53:58.347  [159 ms]   
+ findFolder (quickf/issu) quickfolders-util.js:1442:13
+QuickFolders 20:53:58.475  [128 ms]   
+ findFolder (quickf/issue) quickfolders-util.js:1442:13
+QuickFolders 20:53:58.662  [187 ms]   
+ findFolder (quickf/issue) quickfolders-util.js:1442:13
+QuickFolders 20:54:0.68  [1406 ms]   
+ findFolder (quickf/issue 7) quickfolders-util.js:1442:13
+QuickFolders 20:54:0.748  [680 ms]   
+ findFolder (quickf/issue 73) quickfolders-util.js:1442:13
+QuickFolders 20:54:0.823  [75 ms]   
+ findFolder (quickf/issue 731) quickfolders-util.js:1442:13
+QuickFolders 20:54:1.293  [470 ms]   
+ findFolder (quickf/issue 731_) quickfolders-util.js:1442:13
+QuickFolders 20:54:2.586  [1293 ms]   
+ findFolder (quickf/issue 731_) quickfolders-util.js:1442:13
+console.trace() QuickFolders.quickMove.execute() - no folder found for URI: quickfolders-quickMove.js:205:15
+    execute chrome://quickfolders/content/quickfolders-quickMove.js:205
+    payLoad chrome://quickfolders/content/quickfolders-interface.js:7041
+QuickFolders 20:54:2.596  [10 ms]   
+ toggleMoveModeSearchBox(false) quickfolders-util.js:1442:13
+Empty string passed to getElementById(). tree-view.mjs:1894:7
+Missing resource in locale de: devtools/client/toolbox.ftl
+Missing resource in locale fr: devtools/client/toolbox.ftl
+Missing resource in locale pl: devtools/client/toolbox.ftl
+Missing resource in locale sv-SE: devtools/client/toolbox.ftl
+Missing resource in locale pt-BR: devtools/client/toolbox.ftl
+Missing resource in locale ja: devtools/client/toolbox.ftl
+Missing resource in locale el: devtools/client/toolbox.ftl
+Missing resource in locale nl: devtools/client/toolbox.ftl
+Missing resource in locale it: devtools/client/toolbox.ftl
+Missing resource in locale nb-NO: devtools/client/toolbox.ftl
+Empty string passed to getElementById(). index.html

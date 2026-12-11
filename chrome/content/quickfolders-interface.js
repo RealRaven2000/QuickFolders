@@ -4837,8 +4837,8 @@ QuickFolders.Interface = {
             type !== "none" && // local folders
             !(folder.flags & util.FolderFlags.MSG_FOLDER_FLAG_INBOX)
           ) {
-            let downloadLabel = `${this.getUIstring("qfDownloadAll")} [${type}]`;
-            // call nsIMsgFolder.downloadAllForOffline ?
+            const label = this.getUIstring("qfDownloadAll");
+            const downloadLabel = type === "imap" ? label : `${label} [${type}]`;
             menuitem = createMailCmdMenuItem("QF_folderPaneContext-downloadAll", downloadLabel);
             menupopup.appendChild(menuitem);
             topShortCuts++;

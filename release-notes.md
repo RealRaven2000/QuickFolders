@@ -1,15 +1,14 @@
-Thunderbird 162.0 broke all message drops onto QuickFolders tabs. The regression went undetected in 162.0b4 and was reported by an early adopter of the 162.0 release. QuickFolders 6.19.1 restores message drag-and-drop. #728
+## QuickFolders 6.20
 
-Read the full [version history](https://quickfolders.org/version.html#6.19.1).
+**QuickFolders 6.20 fixes regressions caused by recent Thunderbird changes.** Its main focus is restoring the layout of the QuickFolders Settings tab in Thunderbird 162 and 163. This update improves responsiveness for smaller screens and adds new search options and interactive help to *Find related mails*.
 
-**Maintenance release 6.19.1**
+- QuickFolders is now compatible with Thunderbird 163. In Thunderbird 162, Gecko tightened its allowlist for built-in UI resources. This blocked Settings from loading shared `chrome://` stylesheets such as `in-content/common.css` and `preferences.css`. QuickFolders now supplies its own theme-aware styles for fonts, controls, buttons, and spacing. Narrow windows use smaller text and tighter controls, and the license key box resizes in both directions with its action buttons aligned to its edge. The toolbar preview can be hidden from the Settings tab to free up space. #734
+- Fixed the menu command **Download Folder** for IMAP folders. The menu item previously had no command handler. It now asks Thunderbird to download missing message bodies for offline use in the folder whose menu you opened. #729
+- When you create a folder with quickMove and add it as a QuickFolders tab, you can choose the tab's category. You can also keep your current category selected. #731
+- quickMove now shows one **Create subfolder** suggestion per destination when both a QuickFolders tab and its underlying folder match. The suggestion keeps the QuickFolders icon. #731
 
-- Compatibility with Tb 163 (To do: fix layout regressions caused by missing system styles in Tb162)
-- Fixed dragging messages onto QuickFolders tabs in Thunderbird 162. The message move could fail when `msgWindow` was unavailable; Thunderbird 162 also changed the copy service to take an `isUserAction` flag instead of a message window. QuickFolders now supplies the appropriate argument for each Thunderbird version and passes the window when retrieving a drag session. #728
+### Improvements: *Find related mails*
 
-**Release 6.19**
-
-- Replaced the legacy registration dialog with a new HTML license tab. #723
-- Fixed the Search Messages folder command opening an empty window in Thunderbird 160. #724
-- Fixed Current Folder Toolbar visibility controls: the main-menu command now toggles show/hide, and the Advanced setting clearly controls startup visibility while applying changes immediately. #722
-- Removed outdated Thunderbird-logo based images to address branding requirements.
+- Added interactive help that explains how a pattern extracts a search term from the selected message and passes it to Thunderbird's Quick Filter. Hover over a help item or a linked form label, or reach it with the keyboard, to highlight both. The help shows the toolbar icon and includes tips on testing regular expressions and choosing capture groups. #732
+- The global **Remove punctuation and symbols from extracted search terms** option replaces punctuation and symbols in the selected regex capture with spaces before passing it to Thunderbird's Quick Filter. For example, `Kent Kent (Mary)` becomes `Kent Kent Mary`. Enable **Preserve punctuation in capture groups** in an individual pattern to keep literal punctuation escaped in the selected capture, such as the brackets in `[Honeybadgers]`. The checkbox saves as soon as you change it and applies immediately if the pattern is active in the toolbar. #733
+- **Preserve manually edited Quick Filter text** is enabled by default. If you edit the Quick Filter text, clear it before starting another related-mail search. Turn the option off under **Find related mails → Global options** to let a new related-mail search replace your edits.

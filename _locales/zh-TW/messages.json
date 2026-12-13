@@ -482,7 +482,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}對Release頻道使用者很重要（{emph}154及更高版本{/emph}）：隨著Thunderbird新的2週發布週期，出現如[issue 690]等意外故障的風險增加。雖然我定期使用每日建置測試{+extensionName}，但及時修復取決於Release使用者的{b}早期回報{/b}。請關注{a href='https://github.com/RealRaven2000/QuickFolders/issues'}問題追蹤器{/a}並迅速回報任何錯誤以維持相容性。{/P}"
+    "message": "{P}{b}{+extensionName} 6.20 修正了 Thunderbird 近期變更所造成的問題。{/b} 此版本主要恢復 QuickFolders 設定分頁在 Thunderbird 162 和 163 中的版面配置。設定介面能更好地適應較小的螢幕，{i}{+qf.tab.findRelated}{/i} 也新增了搜尋選項和互動式說明。{/P}"
   },
   "newsSection.intro": {
     "message": "{P}我們持續配合 Thunderbird 的每月發行週期，以確保相容性與穩定性。如同以往，這項工作完全由授權銷售所得資助。{/P}"
@@ -2508,7 +2508,7 @@
   },
   "whats-new-list": {
     "description": "🇹🇼 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} 修正 Thunderbird 162 中將郵件拖放至 QuickFolders 分頁的問題。 [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} 現已相容於 Thunderbird 162。{/L}{L} 我們以新的 HTML 授權分頁取代舊的註冊對話方塊。新介面版面更清楚、易於使用，且在不同 Thunderbird 版本中運作更可靠。 [issue 723]{/L}{L} 修正了目前資料夾工具列的顯示控制：主選單命令現在可切換顯示與隱藏，進階設定可控制啟動時是否顯示，並會立即套用變更。 [issue 722]{/L}{L} 修正了「搜尋郵件」資料夾命令在 Thunderbird 160 中開啟空白視窗的問題。 [issue 724]{/L}"
+    "message": "{L} {b}{+extensionName}{/b} 現已相容於 Thunderbird 163。{/L}{L} 恢復了 {+extensionName} 設定介面在 Thunderbird 162 中的樣式，並改善較小螢幕上的顯示效果。 [issue 734]{/L}{L} 建立資料夾並將它新增為 QuickFolders 分頁時，現在可以透過 {b}quickMove{/b} 選擇該分頁的類別。 [issue 731]{/L}{L} 修正 IMAP 資料夾的「{+qfDownloadAll}」指令。 [issue 729]{/L}{sect}改進：{i}{+qf.tab.findRelated}{/i}{/sect}{L} 新增互動式說明，提供搜尋模式和擷取群組的提示。 [issue 732]{/L}{L} 新增移除搜尋字詞中標點符號的選項。 [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} 預設會保留在快速篩選器中手動編輯的文字。您可以在「{+findRelated.options.title}」中關閉這項功能。{/L}"
   },
   "whats-new-maintenance": {
     "message": "維護更新 $ver$。此版本修正了上一版本引入、需要緊急處理的回歸問題。",

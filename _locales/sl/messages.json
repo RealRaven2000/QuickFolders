@@ -470,7 +470,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}Pomembno za uporabnike Release kanala ({emph}154 in pozneje{/emph}): Z novim 2-tedenske ciklom izdaj Thunderbirda obstaja povečano tveganje nepričakovanih napak, kot je [issue 690]. Čeprav redno testiram {+extensionName} z dnevnimi gradnjami, pravočasne popravke so odvisni od {b}zgodnjega poročanja{/b} uporabnikov Release kanala. Prosimo, spremljajte {a href='https://github.com/RealRaven2000/QuickFolders/issues'}sledilnik težav{/a} in hitro poročajte o napakah za vzdrževanje združljivosti.{/P}"
+    "message": "{P}{b}{+extensionName} 6.20 odpravlja težave, ki so jih povzročile nedavne spremembe v Thunderbirdu.{/b} Glavni cilj je obnoviti postavitev zavihka z nastavitvami QuickFolders v Thunderbirdu 162 in 163. Nastavitve se bolje prilagodijo manjšim zaslonom, funkcija {i}{+qf.tab.findRelated}{/i} pa ima nove možnosti iskanja in interaktivno pomoč.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Še naprej sledimo mesečnemu ciklu izdaje Thunderbirda, da zagotovimo združljivost in stabilnost. Kot vedno je to delo v celoti financirano s prodajo licenc.{/P}"
@@ -2499,7 +2499,7 @@
   },
   "whats-new-list": {
     "description": "🇸🇮 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} Popravljeno vlečenje sporočil na zavihke QuickFolders v Thunderbirdu 162. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} je zdaj združljiv s Thunderbirdom 162.{/L}{L} Staro pogovorno okno za registracijo smo zamenjali z novim zavihkom HTML za licenco. Ponuja preglednejšo in dostopnejšo postavitev ter zanesljiveje deluje v različnih različicah Thunderbirda. [issue 723]{/L}{L} Popravili smo upravljanje vidnosti orodne vrstice trenutne mape: ukaz v glavnem meniju zdaj preklaplja njen prikaz, napredna nastavitev pa določa vidnost ob zagonu in spremembe uveljavi takoj. [issue 722]{/L}{L} Popravili smo ukaz mape Iskanje sporočil, ki je v Thunderbirdu 160 odprl prazno okno. [issue 724]{/L}"
+    "message": "{L} {b}{+extensionName}{/b} je zdaj združljiv s Thunderbirdom 163.{/L}{L} Obnovljen je videz nastavitev {+extensionName} v Thunderbirdu 162, postavitev pa se bolje prilagaja manjšim zaslonom. [issue 734]{/L}{L} Ko ustvarite mapo in jo dodate kot zavihek QuickFolders, lahko v {b}quickMove{/b} zdaj izberete kategorijo zavihka. [issue 731]{/L}{L} Popravljen je ukaz »{+qfDownloadAll}« za mape IMAP. [issue 729]{/L}{sect}Izboljšave: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Dodana je interaktivna pomoč z nasveti za iskalne vzorce in zajemne skupine. [issue 732]{/L}{L} Dodane so možnosti za odstranjevanje ločil iz iskalnih izrazov. [issue 733]{/L}{L} Funkcija {i}{+qf.tab.findRelated}{/i} privzeto ohrani ročno urejeno besedilo v hitrem filtru. To lahko izklopite v razdelku »{+findRelated.options.title}«.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Vzdrževalna posodobitev $ver$. Ta izdaja odpravlja nujne regresijske napake iz prejšnje izdaje.",

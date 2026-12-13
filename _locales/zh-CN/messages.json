@@ -486,7 +486,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}对Release频道用户很重要（{emph}154及更高版本{/emph}）：随着Thunderbird新的2周发布周期，出现如[issue 690]等意外故障的风险增加。尽管我定期使用每日构建测试{+extensionName}，但及时修复取决于Release用户的{b}早期报告{/b}。请关注{a href='https://github.com/RealRaven2000/QuickFolders/issues'}问题跟踪器{/a}并迅速报告任何错误以维持兼容性。{/P}"
+    "message": "{P}{b}{+extensionName} 6.20 修复了 Thunderbird 近期更改引发的问题。{/b} 此版本主要恢复 QuickFolders 设置标签页在 Thunderbird 162 和 163 中的布局。设置界面能够更好地适配较小的屏幕，{i}{+qf.tab.findRelated}{/i} 也新增了搜索选项和交互式帮助。{/P}"
   },
   "newsSection.intro": {
     "message": "{P}我们持续跟进 Thunderbird 的每月更新周期，以确保兼容性和稳定性。与往常一样，这项工作完全依赖于许可证销售资助。{/P}"
@@ -2497,7 +2497,7 @@
   },
   "whats-new-list": {
     "description": "🇨🇳 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} 修复了 Thunderbird 162 中将邮件拖放到 QuickFolders 标签页的问题。 [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} 现已兼容 Thunderbird 162。{/L}{L} 我们用新的 HTML 许可证标签页替换了旧的注册对话框。新界面布局更清晰、易于访问，并且在不同 Thunderbird 版本中运行更可靠。 [issue 723]{/L}{L} 修复了当前文件夹工具栏的显示控制：主菜单命令现在可切换显示与隐藏，高级设置可控制启动时是否显示，并会立即应用更改。 [issue 722]{/L}{L} 修复了“搜索邮件”文件夹命令在 Thunderbird 160 中打开空窗口的问题。 [issue 724]{/L}"
+    "message": "{L} {b}{+extensionName}{/b} 现已兼容 Thunderbird 163。{/L}{L} 恢复了 {+extensionName} 设置界面在 Thunderbird 162 中的样式，并改善了在较小屏幕上的显示效果。 [issue 734]{/L}{L} 创建文件夹并将其添加为 QuickFolders 标签页时，现在可以通过 {b}quickMove{/b} 选择该标签页的类别。 [issue 731]{/L}{L} 修复了 IMAP 文件夹的“{+qfDownloadAll}”命令。 [issue 729]{/L}{sect}改进：{i}{+qf.tab.findRelated}{/i}{/sect}{L} 新增交互式帮助，提供有关搜索模式和捕获组的提示。 [issue 732]{/L}{L} 新增从搜索词中移除标点符号的选项。 [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} 默认保留在快速筛选器中手动编辑的文本。您可以在“{+findRelated.options.title}”中关闭此行为。{/L}"
   },
   "whats-new-maintenance": {
     "message": "维护更新 $ver$。此版本修复了上一版本引入、需要紧急处理的回归问题。",

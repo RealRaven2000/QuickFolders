@@ -443,7 +443,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}Важно за кориснике Release канала ({emph}154 и касније{/emph}): Са новим 2-недељним циклусом издавања Thunderbird-а, постоји повећан ризик од неочекиваних грешака као што је [issue 690]. Иако редовно тестирам {+extensionName} са дневним верзијама, правовремене исправке зависе од {b}раног пријављивања{/b} корисника Release канала. Молимо вас, пратите {a href='https://github.com/RealRaven2000/QuickFolders/issues'}пратилац проблема{/a} и брзо пријавите грешке како бисте помогли одржавању компатибилности.{/P}"
+    "message": "{P}{b}{+extensionName} 6.20 исправља грешке настале услед недавних промена у програму Thunderbird.{/b} Главни циљ је обнављање распореда картице са подешавањима додатка QuickFolders у верзијама Thunderbird 162 и 163. Подешавања се боље прилагођавају мањим екранима, а функција {i}{+qf.tab.findRelated}{/i} добила је нове опције претраге и интерактивну помоћ.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Настављамо да пратимо месечни циклус издавања Thunderbird-а како бисмо осигурали компатибилност и стабилност. Као и увек, овај рад је у потпуности финансиран од продаје лиценци.{/P}"
@@ -2377,7 +2377,7 @@
   },
   "whats-new-list": {
     "description": "🇷🇸 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} Исправљено превлачење порука на картице QuickFolders у Thunderbird-у 162. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} je sada kompatibilan sa Thunderbirdom 162.{/L}{L} Zamenili smo stari dijalog za registraciju novom HTML karticom za licencu. Nudi pregledniji i pristupačniji raspored i pouzdanije radi u različitim verzijama Thunderbirda. [issue 723]{/L}{L} Ispravili smo kontrole vidljivosti trake sa alatkama za trenutnu fasciklu: komanda u glavnom meniju sada uključuje i isključuje prikaz, a napredno podešavanje određuje vidljivost pri pokretanju i odmah primenjuje izmene. [issue 722]{/L}{L} Ispravili smo komandu fascikle „Pretraži poruke“, koja je otvarala prazan prozor u Thunderbirdu 160. [issue 724]{/L}"
+    "message": "{L} {b}{+extensionName}{/b} је сада компатибилан са програмом Thunderbird 163.{/L}{L} Обновљен је изглед подешавања додатка {+extensionName} у програму Thunderbird 162 и побољшано је прилагођавање мањим екранима. [issue 734]{/L}{L} Када направите фасциклу и додате је као QuickFolders картицу, помоћу функције {b}quickMove{/b} сада можете да изаберете категорију картице. [issue 731]{/L}{L} Исправљена је наредба „{+qfDownloadAll}“ за IMAP фасцикле. [issue 729]{/L}{sect}Побољшања: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Додата је интерактивна помоћ са саветима за обрасце претраге и групе за издвајање текста. [issue 732]{/L}{L} Додате су опције за уклањање знакова интерпункције из појмова за претрагу. [issue 733]{/L}{L} Функција {i}{+qf.tab.findRelated}{/i} подразумевано задржава текст који сте ручно изменили у брзом филтеру. То можете да искључите у одељку „{+findRelated.options.title}“.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Ажурирање за одржавање $ver$. Ово издање доноси хитне исправке регресија из претходног издања.",

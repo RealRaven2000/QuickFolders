@@ -160,7 +160,7 @@
     "message": "{P}Naďalej sledujeme mesačný cyklus vydávania Thunderbirdu, aby sme zabezpečili kompatibilitu a stabilitu. Ako vždy, táto práca je úplne financovaná predajom licencií.{/P}"
   },
   "newsSection.important": {
-    "message": "{P}Dôležité pre používateľov Release kanála ({emph}154 a novšie{/emph}): S novým 2-týždňovým cyklom vydávania Thunderbirdu existuje zvýšené riziko neočakávaných chýb ako [issue 690]. Hoci pravidelně testujem {+extensionName} s denneými buildmi, včasné opravy závisia od {b}včasného hlásenia{/b} od používateľov Release kanála. Prosím, sledujte {a href='https://github.com/RealRaven2000/QuickFolders/issues'}issue tracker{/a} a nahláste chyby rýchlo, aby ste pomohli udržať kompatibilitu.{/P}"
+    "message": "{P}{b}{+extensionName} 6.20 opravuje problémy spôsobené nedávnymi zmenami v Thunderbirde.{/b} Hlavným cieľom je obnoviť rozloženie karty nastavení QuickFolders v Thunderbirde 162 a 163. Nastavenia sa lepšie prispôsobia menším obrazovkám a funkcia {i}{+qf.tab.findRelated}{/i} ponúka nové možnosti vyhľadávania a interaktívnu pomoc.{/P}"
   },
   "newsSection.license": {
     "message": "Keďže všetka práca na QuickFolders a bezplatná podpora sú financované výhradne z predaja licencií, zvážte prosím zakúpenie licencie alebo obnovenie vašej aktuálnej."
@@ -321,7 +321,7 @@
   },
   "whats-new-list": {
     "description": "🇸🇰 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} Opravené presúvanie správ na karty QuickFolders v Thunderbirde 162. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} je teraz kompatibilný s Thunderbirdom 162.{/L}{L} Starý registračný dialóg sme nahradili novou kartou HTML s licenciou. Ponúka prehľadnejšie a prístupnejšie rozloženie a spoľahlivejšie funguje v rôznych verziách Thunderbirdu. [issue 723]{/L}{L} Opravili sme ovládanie viditeľnosti panela nástrojov aktuálneho priečinka: príkaz v hlavnej ponuke teraz prepína jeho zobrazenie a pokročilé nastavenie určuje zobrazenie pri spustení a zmeny uplatňuje okamžite. [issue 722]{/L}{L} Opravili sme príkaz priečinka Hľadať správy, ktorý v Thunderbirde 160 otváral prázdne okno. [issue 724]{/L}"
+    "message": "{L} {b}{+extensionName}{/b} je teraz kompatibilný s Thunderbirdom 163.{/L}{L} Obnovil sa vzhľad nastavení {+extensionName} v Thunderbirde 162 a zlepšilo sa ich prispôsobenie menším obrazovkám. [issue 734]{/L}{L} Keď vytvoríte priečinok a pridáte ho ako kartu QuickFolders, pomocou {b}quickMove{/b} teraz môžete vybrať kategóriu tejto karty. [issue 731]{/L}{L} Opravil sa príkaz „{+qfDownloadAll}“ pre priečinky IMAP. [issue 729]{/L}{sect}Vylepšenia: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Pribudla interaktívna pomoc s tipmi na vyhľadávacie vzory a zachytávacie skupiny. [issue 732]{/L}{L} Pribudli možnosti na odstránenie interpunkcie z hľadaných výrazov. [issue 733]{/L}{L} Funkcia {i}{+qf.tab.findRelated}{/i} predvolene zachováva ručne upravený text v rýchlom filtri. Túto možnosť môžete vypnúť v časti „{+findRelated.options.title}“.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Údržbová aktualizácia $ver$. Táto verzia rieši naliehavé regresné chyby z predchádzajúcej verzie.",

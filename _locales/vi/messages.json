@@ -431,7 +431,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}Quan trọng đối với người dùng kênh Release ({emph}154 trở lên{/emph}): Với chu kỳ phát hành 2 tuần mới của Thunderbird, có nguy cơ cao xảy ra các lỗi không mong muốn như [issue 690]. Mặc dù tôi thường xuyên kiểm tra {+extensionName} với các bản dựng hàng ngày, các bản sửa lỗi kịp thời phụ thuộc vào {b}báo cáo sớm{/b} từ người dùng Release. Vui lòng theo dõi {a href='https://github.com/RealRaven2000/QuickFolders/issues'}trình theo dõi vấn đề{/a} và báo cáo lỗi nhanh chóng để duy trì khả năng tương thích.{/P}"
+    "message": "{P}{b}{+extensionName} 6.20 khắc phục các lỗi do những thay đổi gần đây trong Thunderbird gây ra.{/b} Trọng tâm của bản cập nhật là khôi phục bố cục của tab cài đặt QuickFolders trong Thunderbird 162 và 163. Phần cài đặt hiển thị tốt hơn trên màn hình nhỏ, còn tính năng {i}{+qf.tab.findRelated}{/i} có thêm tùy chọn tìm kiếm và trợ giúp tương tác.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Chúng tôi tiếp tục theo dõi chu kỳ phát hành hàng tháng của Thunderbird để đảm bảo tính tương thích và ổn định. Như mọi khi, công việc này hoàn toàn được tài trợ bởi doanh số bán giấy phép.{/P}"
@@ -2229,7 +2229,7 @@
   },
   "whats-new-list": {
     "description": "🇻🇳 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} Đã sửa lỗi kéo thư vào các thẻ QuickFolders trong Thunderbird 162. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} hiện tương thích với Thunderbird 162.{/L}{L} Chúng tôi đã thay hộp thoại đăng ký cũ bằng thẻ giấy phép HTML mới. Thẻ có bố cục rõ ràng, dễ tiếp cận hơn và hoạt động ổn định hơn trên các phiên bản Thunderbird khác nhau. [issue 723]{/L}{L} Đã sửa các điều khiển hiển thị thanh công cụ thư mục hiện tại: lệnh trong menu chính giờ đây bật/tắt thanh công cụ, còn tùy chọn nâng cao điều khiển trạng thái hiển thị khi khởi động và áp dụng thay đổi ngay lập tức. [issue 722]{/L}{L} Đã sửa lệnh thư mục Tìm thư, vốn mở cửa sổ trống trong Thunderbird 160. [issue 724]{/L}"
+    "message": "{L} {b}{+extensionName}{/b} hiện tương thích với Thunderbird 163.{/L}{L} Đã khôi phục giao diện cài đặt của {+extensionName} trong Thunderbird 162 và cải thiện khả năng hiển thị trên màn hình nhỏ. [issue 734]{/L}{L} Khi tạo một thư mục và thêm thư mục đó dưới dạng tab QuickFolders, giờ đây bạn có thể chọn danh mục cho tab bằng {b}quickMove{/b}. [issue 731]{/L}{L} Đã sửa lệnh “{+qfDownloadAll}” cho thư mục IMAP. [issue 729]{/L}{sect}Cải tiến: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Đã thêm trợ giúp tương tác với các mẹo về mẫu tìm kiếm và nhóm bắt. [issue 732]{/L}{L} Đã thêm tùy chọn loại bỏ dấu câu khỏi cụm từ tìm kiếm. [issue 733]{/L}{L} Theo mặc định, tính năng {i}{+qf.tab.findRelated}{/i} giữ lại văn bản đã chỉnh sửa thủ công trong bộ lọc nhanh. Bạn có thể tắt tính năng này trong mục “{+findRelated.options.title}”.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Bản cập nhật bảo trì $ver$. Bản phát hành này khắc phục các lỗi hồi quy cần xử lý khẩn cấp từ phiên bản ngay trước đó.",

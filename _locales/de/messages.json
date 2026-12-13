@@ -483,7 +483,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}Wichtig für Nutzer des Release-Kanals ({emph}154 und später{/emph}): Mit dem neuen 2-Wochen-Veröffentlichungszyklus von Thunderbird besteht ein erhöhtes Risiko unerwarteter Fehlfunktionen wie [issue 690]. Während ich {+extensionName} regelmäßig tägliche Builds teste, hängen zeitnahe Korrekturen von {b}frühzeitiger Meldung{/b} durch Release-Nutzer ab. Bitte folgen Sie dem {a href='https://github.com/RealRaven2000/QuickFolders/issues'}Issue-Tracker{/a} und melden Sie Fehler umgehend, um die Kompatibilität aufrechtzuerhalten.{/P}"
+    "message": "{P}{b}{+extensionName} 6.20 behebt Fehler, die durch aktuelle Änderungen in Thunderbird entstanden sind.{/b} Im Mittelpunkt steht die Wiederherstellung des Layouts der QuickFolders-Einstellungen in Thunderbird 162 und 163. Die Einstellungen passen sich besser an kleinere Bildschirme an. Für {i}{+qf.tab.findRelated}{/i} gibt es neue Suchoptionen und eine interaktive Hilfe.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Wir folgen weiterhin dem monatlichen Veröffentlichungszyklus von Thunderbird, um Kompatibilität und Stabilität sicherzustellen. Wie immer wird diese Arbeit vollständig durch den Verkauf von Lizenzen finanziert.{/P}"
@@ -2550,7 +2550,7 @@
   },
   "whats-new-list": {
     "description": "🇩🇪 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} Das Ziehen von Nachrichten auf QuickFolders-Tabs in Thunderbird 162 wurde korrigiert. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} ist jetzt mit Thunderbird 162 kompatibel.{/L}{L} Der alte Registrierungsdialog wurde durch einen neuen HTML-Lizenz-Tab ersetzt. Er bietet eine übersichtlichere und barriereärmere Darstellung und funktioniert zuverlässiger mit verschiedenen Thunderbird-Versionen. [issue 723]{/L}{L} Die Sichtbarkeitssteuerung der Symbolleiste für den aktuellen Ordner wurde korrigiert: Der Befehl im Hauptmenü schaltet sie jetzt ein und aus. Die erweiterte Einstellung steuert die Sichtbarkeit beim Start und übernimmt Änderungen sofort. [issue 722]{/L}{L} Der Ordnerbefehl „Nachrichten suchen“, der in Thunderbird 160 ein leeres Fenster öffnete, wurde korrigiert. [issue 724]{/L}"
+    "message": "{L} {b}{+extensionName}{/b} ist jetzt mit Thunderbird 163 kompatibel.{/L}{L} Die Darstellung der {+extensionName}-Einstellungen in Thunderbird 162 wurde wiederhergestellt und für kleinere Bildschirme verbessert. [issue 734]{/L}{L} Wenn Sie einen Ordner erstellen und ihn als QuickFolders-Tab hinzufügen, können Sie in {b}quickMove{/b} jetzt die Kategorie des Tabs auswählen. [issue 731]{/L}{L} Der Befehl „{+qfDownloadAll}“ für IMAP-Ordner wurde repariert. [issue 729]{/L}{sect}Verbesserungen: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Neue interaktive Hilfe mit Tipps zu Suchmustern und Capture-Gruppen. [issue 732]{/L}{L} Neue Optionen zum Entfernen von Satzzeichen aus Suchbegriffen. [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} behält manuell bearbeiteten Text im Schnellfilter standardmäßig bei. Sie können dieses Verhalten unter „{+findRelated.options.title}“ abschalten.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Wartungsupdate $ver$. Diese Version behebt dringende Regressionen der vorherigen Version.",

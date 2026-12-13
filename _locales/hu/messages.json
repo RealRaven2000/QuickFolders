@@ -426,7 +426,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}Fontos a Release csatorna felhasználói számára ({emph}154 és későbbi{/emph}): A Thunderbird új 2 hetes kiadási ciklusával megnövekedett a kockázata a váratlan hibáknak, mint például [issue 690]. Bár rendszeresen tesztelem a {+extensionName} kiterjesztést a napi build-ekkel, az időben történő javítások a Release felhasználók {b}korai jelentéseitől{/b} függnek. Kérem, kövesse a {a href='https://github.com/RealRaven2000/QuickFolders/issues'}hibakövetőt{/a} és azonnal jelentse a hibákat a kompatibilitás fenntartása érdekében.{/P}"
+    "message": "{P}{b}A {+extensionName} 6.20 kijavítja a Thunderbird közelmúltbeli változásai miatt jelentkező hibákat.{/b} A kiadás elsősorban a QuickFolders beállításlapjának elrendezését állítja helyre a Thunderbird 162-es és 163-as verziójában. A beállítások jobban igazodnak a kisebb képernyőkhöz, a {i}{+qf.tab.findRelated}{/i} funkció pedig új keresési beállításokat és interaktív súgót kapott.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Továbbra is követjük a Thunderbird havi kiadási ciklusát a kompatibilitás és a stabilitás biztosítása érdekében. Ahogy mindig, ez a munka teljes egészében a licenceladásokból finanszírozott.{/P}"
@@ -2284,7 +2284,7 @@
   },
   "whats-new-list": {
     "description": "🇭🇺 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} Javítva az üzenetek QuickFolders lapokra húzása a Thunderbird 162-ben. [issue 728]{/L}{hr}{L} A {b}{+extensionName}{/b} mostantól kompatibilis a Thunderbird 162-vel.{/L}{L} A régi regisztrációs párbeszédpanelt új HTML-licencfül váltotta fel. Átláthatóbb és hozzáférhetőbb elrendezést kínál, és megbízhatóbban működik a Thunderbird különböző verzióiban. [issue 723]{/L}{L} Javítottuk az aktuális mappa eszköztárának láthatósági vezérlőit: a főmenü parancsa most ki- és bekapcsolja a megjelenítést, a speciális beállítás pedig az indításkori láthatóságot szabályozza, és azonnal alkalmazza a módosításokat. [issue 722]{/L}{L} Javítottuk az Üzenetek keresése mappaparancsot, amely üres ablakot nyitott meg a Thunderbird 160-ban. [issue 724]{/L}"
+    "message": "{L} A {b}{+extensionName}{/b} mostantól kompatibilis a Thunderbird 163-as verziójával.{/L}{L} Helyreállt a {+extensionName} beállításainak megjelenése a Thunderbird 162-es verziójában, és javult az elrendezés kisebb képernyőkön. [issue 734]{/L}{L} Ha új mappát hoz létre, és QuickFolders-lapként is hozzáadja, a {b}quickMove{/b} segítségével mostantól kiválaszthatja a lap kategóriáját. [issue 731]{/L}{L} Javítva az IMAP-mappák „{+qfDownloadAll}” parancsa. [issue 729]{/L}{sect}Fejlesztések: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Új interaktív súgó tippekkel a keresési mintákhoz és a rögzítőcsoportokhoz. [issue 732]{/L}{L} Új beállítások az írásjelek eltávolítására a keresőkifejezésekből. [issue 733]{/L}{L} A {i}{+qf.tab.findRelated}{/i} alapértelmezés szerint megőrzi a gyorsszűrőben kézzel módosított szöveget. Ez a „{+findRelated.options.title}” szakaszban kapcsolható ki.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Karbantartási frissítés: $ver$. Ez a kiadás az előző verzió sürgős regressziós hibáit javítja.",

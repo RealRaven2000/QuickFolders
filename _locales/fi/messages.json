@@ -237,7 +237,7 @@
     "message": "{P}Seuraamme edelleen Thunderbirdin kuukausittaista julkaisusykliä varmistaaksemme yhteensopivuuden ja vakauden. Kuten aina, tämä työ rahoitetaan kokonaan lisenssimyynnillä.{/P}"
   },
   "newsSection.important": {
-    "message": "{P}Tärkeää Release-kanavan käyttäjille ({emph}154 ja uudemmat{/emph}): Thunderbirdin uuden 2 viikon julkaisusyklin myötä on kohonnut riski odottamattomille virheille kuten [issue 690]. Vaikka testaan säännöllisesti {+extensionName}-laajennusta päivittäisillä käännöksillä, oikea-aikaiset korjaukset riippuvat Release-käyttäjien {b}varhaisesta raportoinnista{/b}. Seuraa {a href='https://github.com/RealRaven2000/QuickFolders/issues'}ongelmien seurantaa{/a} ja ilmoita virheistä pikaisesti yhteensopivuuden ylläpitämiseksi.{/P}"
+    "message": "{P}{b}{+extensionName} 6.20 korjaa Thunderbirdin viimeaikaisten muutosten aiheuttamia ongelmia.{/b} Päivitys keskittyy palauttamaan QuickFoldersin asetusvälilehden asettelun Thunderbirdin versioissa 162 ja 163. Asetukset mukautuvat paremmin pienille näytöille, ja {i}{+qf.tab.findRelated}{/i} saa uusia hakuasetuksia ja vuorovaikutteisen ohjeen.{/P}"
   },
   "newsSection.license": {
     "message": "Koska kaikki työ QuickFoldersin parissa ja ilmainen tuki rahoitetaan yksinomaan lisenssimyynnillä, harkitse lisenssin ostamista tai nykyisen uusimista."
@@ -439,7 +439,7 @@
   },
   "whats-new-list": {
     "description": "🇫🇮 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} Korjattu viestien vetäminen QuickFolders-välilehdille Thunderbird 162:ssa. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} on nyt yhteensopiva Thunderbird 162:n kanssa.{/L}{L} Korvasimme vanhan rekisteröinti-ikkunan uudella HTML-muotoisella lisenssivälilehdellä. Sen asettelu on selkeämpi ja helppokäyttöisempi, ja se toimii luotettavammin Thunderbirdin eri versioissa. [issue 723]{/L}{L} Korjasimme nykyisen kansion työkalupalkin näkyvyyssäätimet: päävalikon komento vaihtaa nyt palkin näkyvyyttä, ja lisäasetus määrittää näkyvyyden käynnistyksen yhteydessä sekä ottaa muutokset käyttöön heti. [issue 722]{/L}{L} Korjasimme Etsi viestejä -kansion komennon, joka avasi tyhjän ikkunan Thunderbird 160:ssa. [issue 724]{/L}"
+    "message": "{L} {b}{+extensionName}{/b} on nyt yhteensopiva Thunderbird 163:n kanssa.{/L}{L} {+extensionName}-asetusten ulkoasu on korjattu Thunderbird 162:ssa, ja asetukset mukautuvat paremmin pienille näytöille. [issue 734]{/L}{L} Kun luot kansion ja lisäät sen QuickFolders-välilehdeksi, voit nyt valita välilehden luokan {b}quickMove{/b}-toiminnossa. [issue 731]{/L}{L} IMAP-kansioiden {+qfDownloadAll}-komento on korjattu. [issue 729]{/L}{sect}Parannukset: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Lisätty vuorovaikutteinen ohje, jossa on vinkkejä hakulausekkeisiin ja kaappausryhmiin. [issue 732]{/L}{L} Lisätty asetuksia välimerkkien poistamiseen hakutermeistä. [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} säilyttää oletusarvoisesti pikasuodattimessa käsin muokatun tekstin. Voit poistaa toiminnon käytöstä kohdassa {+findRelated.options.title}.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Ylläpitopäivitys $ver$. Tämä versio korjaa edellisen version aiheuttamia kiireellisiä regressiovirheitä.",

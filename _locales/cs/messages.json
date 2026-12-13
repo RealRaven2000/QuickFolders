@@ -485,7 +485,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}Důležité pro uživatele Release kanálu ({emph}154 a novější{/emph}): S novým 2týdenním cyklem vydání Thunderbirdu existuje zvýšené riziko neočekávaných chyb jako [issue 690]. Zatímco pravidelně testuji {+extensionName} s denními buildy, včasné opravy závisí na {b}včasném hlášení{/b} od uživatelů Release kanálu. Sledujte prosím {a href='https://github.com/RealRaven2000/QuickFolders/issues'}issue tracker{/a} a nahlašujte chyby rychle, abyste pomohli udržet kompatibilitu.{/P}"
+    "message": "{P}{b}{+extensionName} 6.20 opravuje problémy způsobené nedávnými změnami v Thunderbirdu.{/b} Hlavním cílem je obnovit rozložení karty nastavení QuickFolders v Thunderbirdu 162 a 163. Nastavení se lépe přizpůsobí menším obrazovkám a funkce {i}{+qf.tab.findRelated}{/i} nabízí nové možnosti vyhledávání a interaktivní nápovědu.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Stále sledujeme měsíční cyklus vydávání Thunderbird, abychom zajistili kompatibilitu a stabilitu. Tato práce je jako vždy plně financována z prodeje licencí.{/P}"
@@ -2592,7 +2592,7 @@
   },
   "whats-new-list": {
     "description": "🇨🇿 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} Opraveno přetahování zpráv na karty QuickFolders v Thunderbirdu 162. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} je nyní kompatibilní s Thunderbirdem 162.{/L}{L} Starý registrační dialog jsme nahradili novou kartou HTML s licencí. Nabízí přehlednější a přístupnější rozvržení a spolehlivěji funguje v různých verzích Thunderbirdu. [issue 723]{/L}{L} Opravili jsme ovládání zobrazení panelu nástrojů aktuální složky: příkaz v hlavní nabídce nyní přepíná jeho zobrazení a pokročilé nastavení určuje zobrazení při spuštění a změny uplatňuje okamžitě. [issue 722]{/L}{L} Opravili jsme příkaz složky Hledat zprávy, který v Thunderbirdu 160 otevíral prázdné okno. [issue 724]{/L}"
+    "message": "{L} {b}{+extensionName}{/b} je nyní kompatibilní s Thunderbirdem 163.{/L}{L} Obnovili jsme vzhled nastavení {+extensionName} v Thunderbirdu 162 a zlepšili jeho přizpůsobení menším obrazovkám. [issue 734]{/L}{L} Když vytvoříte složku a přidáte ji jako kartu QuickFolders, můžete nyní v {b}quickMove{/b} vybrat kategorii této karty. [issue 731]{/L}{L} Opravili jsme příkaz „{+qfDownloadAll}“ pro složky IMAP. [issue 729]{/L}{sect}Vylepšení: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Přidali jsme interaktivní nápovědu s tipy k vyhledávacím vzorům a zachytávacím skupinám. [issue 732]{/L}{L} Přidali jsme možnosti pro odstranění interpunkce z hledaných výrazů. [issue 733]{/L}{L} Funkce {i}{+qf.tab.findRelated}{/i} ve výchozím nastavení zachovává ručně upravený text v rychlém filtru. Tuto možnost můžete vypnout v části „{+findRelated.options.title}“.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Údržbová aktualizace $ver$. Tato verze řeší naléhavé regresní chyby z předchozí verze.",

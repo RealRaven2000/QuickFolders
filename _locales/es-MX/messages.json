@@ -473,7 +473,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}Importante para usuarios del canal de lanzamiento ({emph}154 y posteriores{/emph}): Con el nuevo ciclo de lanzamiento de 2 semanas de Thunderbird, existe un riesgo elevado de errores inesperados como [issue 690]. Aunque pruebo regularmente {+extensionName} con compilaciones diarias, las correcciones oportunas dependen de {b}informes tempranos{/b} de los usuarios de lanzamiento. Por favor, siga el {a href='https://github.com/RealRaven2000/QuickFolders/issues'}rastreador de problemas{/a} e informe de cualquier error rápidamente para mantener la compatibilidad.{/P}"
+    "message": "{P}{b}{+extensionName} 6.20 corrige problemas introducidos por cambios recientes en Thunderbird.{/b} El objetivo principal es restaurar la distribución de la pestaña de configuración de QuickFolders en Thunderbird 162 y 163. La configuración se adapta mejor a pantallas pequeñas y {i}{+qf.tab.findRelated}{/i} incorpora nuevas opciones de búsqueda y ayuda interactiva.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Nous continuons à suivre le cycle de publication mensuel de Thunderbird afin d’assurer la compatibilité et la stabilité. Comme toujours, ce travail est entièrement financé par la vente de licences.{/P}"
@@ -2532,7 +2532,7 @@
   },
   "whats-new-list": {
     "description": "🇲🇽 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} Se corrigió el arrastre de mensajes a pestañas de QuickFolders en Thunderbird 162. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} ahora es compatible con Thunderbird 162.{/L}{L} Reemplazamos el antiguo cuadro de registro por una nueva pestaña HTML de licencia. Ofrece un diseño más claro y accesible, y funciona con mayor confiabilidad en distintas versiones de Thunderbird. [issue 723]{/L}{L} Corregimos los controles de visibilidad de la barra de herramientas de la carpeta actual: el comando del menú principal ahora permite mostrarla u ocultarla, y la opción avanzada controla su visibilidad al iniciar y aplica los cambios de inmediato. [issue 722]{/L}{L} Corregimos el comando de carpeta Buscar mensajes, que abría una ventana vacía en Thunderbird 160. [issue 724]{/L}"
+    "message": "{L} {b}{+extensionName}{/b} ya es compatible con Thunderbird 163.{/L}{L} Se restauró el aspecto de la configuración de {+extensionName} en Thunderbird 162 y se mejoró su adaptación a pantallas pequeñas. [issue 734]{/L}{L} Cuando creas una carpeta y la agregas como pestaña de QuickFolders, ahora puedes elegir su categoría con {b}quickMove{/b}. [issue 731]{/L}{L} Se corrigió el comando «{+qfDownloadAll}» para carpetas IMAP. [issue 729]{/L}{sect}Mejoras: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Se agregó ayuda interactiva con consejos sobre patrones de búsqueda y grupos de captura. [issue 732]{/L}{L} Se agregaron opciones para eliminar signos de puntuación de los términos de búsqueda. [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} conserva de manera predeterminada el texto que hayas editado manualmente en el filtro rápido. Puedes desactivar esta opción en «{+findRelated.options.title}».{/L}"
   },
   "whats-new-maintenance": {
     "message": "Actualización de mantenimiento $ver$. Esta versión corrige regresiones urgentes introducidas en la versión anterior.",

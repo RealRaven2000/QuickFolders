@@ -482,7 +482,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}Belangrijk voor gebruikers van het Release-kanaal ({emph}154 en later{/emph}): Met Thunderbird's nieuwe 2-wekelijkse releasecyclus is er een verhoogd risico op onverwachte storingen zoals [issue 690]. Hoewel ik {+extensionName} regelmatig test met dagelijkse builds, zijn tijdige oplossingen afhankelijk van {b}vroege melding{/b} door Release-gebruikers. Volg de {a href='https://github.com/RealRaven2000/QuickFolders/issues'}issue tracker{/a} en meld fouten snel om de compatibiliteit te behouden.{/P}"
+    "message": "{P}{b}{+extensionName} 6.20 verhelpt problemen die door recente wijzigingen in Thunderbird zijn ontstaan.{/b} Het belangrijkste doel is het herstellen van de indeling van het instellingentabblad van QuickFolders in Thunderbird 162 en 163. De instellingen passen zich beter aan kleinere schermen aan en {i}{+qf.tab.findRelated}{/i} krijgt nieuwe zoekopties en interactieve hulp.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Wij volgen nog steeds de maandelijkse uitgiftecyclus van Thunderbird om compatibiliteit en stabiliteit te garanderen. Zoals altijd wordt dit werk volledig gefinancierd door licentieverkoop.{/P}"
@@ -2556,7 +2556,7 @@
   },
   "whats-new-list": {
     "description": "🇳🇱 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} Het slepen van berichten naar QuickFolders-tabbladen in Thunderbird 162 is hersteld. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} is nu compatibel met Thunderbird 162.{/L}{L} Het oude registratievenster is vervangen door een nieuw HTML-licentietabblad. Dit heeft een duidelijkere, toegankelijkere indeling en werkt betrouwbaarder met verschillende Thunderbird-versies. [issue 723]{/L}{L} We hebben de zichtbaarheid van de werkbalk voor de huidige map hersteld: de opdracht in het hoofdmenu schakelt de werkbalk nu aan en uit. De geavanceerde instelling bepaalt de zichtbaarheid bij het opstarten en past wijzigingen direct toe. [issue 722]{/L}{L} We hebben de mapopdracht Berichten zoeken hersteld, die in Thunderbird 160 een leeg venster opende. [issue 724]{/L}"
+    "message": "{L} {b}{+extensionName}{/b} is nu compatibel met Thunderbird 163.{/L}{L} De vormgeving van de {+extensionName}-instellingen in Thunderbird 162 is hersteld en de indeling past zich beter aan kleinere schermen aan. [issue 734]{/L}{L} Als je een map aanmaakt en die als QuickFolders-tabblad toevoegt, kun je in {b}quickMove{/b} nu de categorie van het tabblad kiezen. [issue 731]{/L}{L} De opdracht ‘{+qfDownloadAll}’ voor IMAP-mappen is hersteld. [issue 729]{/L}{sect}Verbeteringen: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Interactieve hulp toegevoegd, met tips over zoekpatronen en vastleggroepen. [issue 732]{/L}{L} Opties toegevoegd om leestekens uit zoektermen te verwijderen. [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} behoudt standaard tekst die je handmatig in het snelfilter hebt bewerkt. Je kunt dit uitschakelen onder ‘{+findRelated.options.title}’.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Onderhoudsupdate $ver$. Deze versie verhelpt dringende regressies uit de vorige versie.",

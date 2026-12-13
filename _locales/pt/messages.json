@@ -479,7 +479,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}Importante para utilizadores do canal Release ({emph}154 e posteriores{/emph}): Com o novo ciclo de lançamento de 2 semanas do Thunderbird, existe um risco elevado de erros inesperados como [issue 690]. Embora eu teste regularmente {+extensionName} com compilações diárias, correções atempadas dependem de {b}relatórios precoces{/b} dos utilizadores Release. Por favor, siga o {a href='https://github.com/RealRaven2000/QuickFolders/issues'}rastreador de problemas{/a} e reporte quaisquer erros prontamente para manter a compatibilidade.{/P}"
+    "message": "{P}{b}O {+extensionName} 6.20 corrige problemas introduzidos por alterações recentes no Thunderbird.{/b} O objetivo principal é restaurar a disposição do separador de definições do QuickFolders no Thunderbird 162 e 163. As definições adaptam-se melhor a ecrãs mais pequenos, e a função {i}{+qf.tab.findRelated}{/i} ganhou novas opções de pesquisa e ajuda interativa.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Continuamos a seguir o ciclo de lançamentos mensais do Thunderbird para garantir compatibilidade e estabilidade. Como sempre, este trabalho é totalmente financiado pelas vendas de licenças.{/P}"
@@ -2535,7 +2535,7 @@
   },
   "whats-new-list": {
     "description": "🇵🇹 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} Corrigido o arrastar de mensagens para separadores do QuickFolders no Thunderbird 162. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} agora é compatível com o Thunderbird 162.{/L}{L} Substituímos a antiga janela de registo por um novo separador HTML de licença. Tem um esquema mais claro e acessível e funciona de forma mais fiável em várias versões do Thunderbird. [issue 723]{/L}{L} Corrigimos os controlos de visibilidade da barra de ferramentas da pasta atual: o comando do menu principal alterna agora a sua apresentação, e a opção avançada controla a visibilidade no arranque e aplica as alterações de imediato. [issue 722]{/L}{L} Corrigimos o comando da pasta Procurar mensagens, que abria uma janela vazia no Thunderbird 160. [issue 724]{/L}"
+    "message": "{L} O {b}{+extensionName}{/b} é agora compatível com o Thunderbird 163.{/L}{L} Foi restaurado o aspeto das definições do {+extensionName} no Thunderbird 162 e melhorada a sua adaptação a ecrãs mais pequenos. [issue 734]{/L}{L} Ao criar uma pasta e adicioná-la como separador do QuickFolders, pode agora escolher a categoria do separador com o {b}quickMove{/b}. [issue 731]{/L}{L} Foi corrigido o comando «{+qfDownloadAll}» para pastas IMAP. [issue 729]{/L}{sect}Melhorias: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Foi adicionada ajuda interativa com sugestões sobre padrões de pesquisa e grupos de captura. [issue 732]{/L}{L} Foram adicionadas opções para remover pontuação dos termos de pesquisa. [issue 733]{/L}{L} Por predefinição, a função {i}{+qf.tab.findRelated}{/i} mantém o texto editado manualmente no filtro rápido. Pode desativar este comportamento em «{+findRelated.options.title}».{/L}"
   },
   "whats-new-maintenance": {
     "message": "Atualização de manutenção $ver$. Esta versão corrige regressões urgentes introduzidas na versão anterior.",

@@ -471,7 +471,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}Important per als usuaris del canal de llançament ({emph}154 i posteriors{/emph}): Amb el nou cicle de llançament de 2 setmanes de Thunderbird, hi ha un risc elevat d'errors inesperats com [issue 690]. Tot i que provo regularment {+extensionName} amb les compilacions diàries, les correccions oportunes depenen de l'{b}informe primerenc{/b} dels usuaris de llançament. Seguiu el {a href='https://github.com/RealRaven2000/QuickFolders/issues'}rastrejador de problemes{/a} i informeu de qualsevol error ràpidament per mantenir la compatibilitat.{/P}"
+    "message": "{P}{b}{+extensionName} 6.20 corregeix regressions provocades per canvis recents del Thunderbird.{/b} Se centra a restaurar la disposició de la pestanya de configuració del QuickFolders al Thunderbird 162 i 163. L’actualització adapta millor la configuració a les pantalles petites i afegeix opcions de cerca i ajuda interactiva a {i}{+qf.tab.findRelated}{/i}.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}{b}Important:{/b} Thunderbird continua el seu cicle de llançaments mensual. {/P}{P} Alguns usuaris poden haver vist un avís fals d'incompatibilitat després d'actualitzar Thunderbird a $appversion$. Això va ser causat per informació de compatibilitat en memòria cau a Thunderbird, que de vegades no es refresca correctament. He creat un bug a Thunderbird per solucionar-ho: [Bugzilla 1986027]{/P}{P} Tingueu la seguretat que QuickFolders suporta completament tant els canals mensuals com ESR (140.*), i podeu continuar treballant sense interrupcions. {/P}"
@@ -2483,7 +2483,7 @@
   },
   "whats-new-list": {
     "description": "🇨🇦 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} S’ha corregit l’arrossegament de missatges a pestanyes de QuickFolders al Thunderbird 162. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} ara és compatible amb Thunderbird 162.{/L}{L} Hem substituït el diàleg de registre antic per una nova pestanya HTML de llicència. Ofereix un disseny més clar i accessible i funciona de manera més fiable en diferents versions del Thunderbird. [issue 723]{/L}{L} Hem corregit els controls de visibilitat de la barra d'eines de la carpeta actual: l'ordre del menú principal ara alterna entre mostrar-la i ocultar-la, i l'opció avançada controla la visibilitat a l'inici i aplica els canvis immediatament. [issue 722]{/L}{L} Hem corregit l'ordre de carpeta «Cerca missatges», que obria una finestra buida al Thunderbird 160. [issue 724]{/L}"
+    "message": "{L} {b}{+extensionName}{/b} ja és compatible amb el Thunderbird 163.{/L}{L} S’ha restaurat l’estil de la configuració del {+extensionName} al Thunderbird 162 i se n’ha millorat l’adaptació a les pantalles petites. [issue 734]{/L}{L} Quan creeu una carpeta i l’afegiu com a pestanya del QuickFolders, ara podeu triar-ne la categoria amb {b}quickMove{/b}. [issue 731]{/L}{L} S’ha corregit l’ordre «{+qfDownloadAll}» per a les carpetes IMAP. [issue 729]{/L}{sect}Millores: {i}{+qf.tab.findRelated}{/i}{/sect}{L} S’ha afegit ajuda interactiva amb consells sobre patrons de cerca i grups de captura. [issue 732]{/L}{L} S’han afegit opcions per eliminar la puntuació dels termes de cerca. [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} conserva per defecte el text del filtre ràpid que heu editat manualment. Podeu desactivar-ho a «{+findRelated.options.title}».{/L}"
   },
   "whats-new-maintenance": {
     "message": "Actualització de manteniment $ver$. Aquesta versió corregeix regressions urgents de la versió anterior.",

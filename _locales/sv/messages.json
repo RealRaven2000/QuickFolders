@@ -482,7 +482,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}Viktigt för Release-kanalanvändare ({emph}154 och senare{/emph}): Med Thunderbirds nya 2-veckors utgivningscykel finns det en ökad risk för oväntade fel som [issue 690]. Även om jag regelbundet testar {+extensionName} mot dagliga versioner, är snabba korrigeringar beroende av {b}tidig rapportering{/b} från Release-användare. Vänligen följ {a href='https://github.com/RealRaven2000/QuickFolders/issues'}problemspåraren{/a} och rapportera eventuella fel snabbt för att upprätthålla kompatibilitet.{/P}"
+    "message": "{P}{b}{+extensionName} 6.20 åtgärdar problem som uppstod efter de senaste ändringarna i Thunderbird.{/b} Huvudsyftet är att återställa layouten på inställningsfliken för QuickFolders i Thunderbird 162 och 163. Inställningarna anpassas bättre till mindre skärmar, och {i}{+qf.tab.findRelated}{/i} har fått nya sökalternativ och interaktiv hjälp.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Vi följer fortsatt Thunderbirds månatliga utgivningscykel för att säkerställa kompatibilitet och stabilitet. Som alltid finansieras detta arbete helt genom licensförsäljning.{/P}"
@@ -2571,7 +2571,7 @@
   },
   "whats-new-list": {
     "description": "🇸🇪 change log",
-    "message": "{L} {b class=maintenance}6.19.1{/b} Fixade att dra meddelanden till QuickFolders-flikar i Thunderbird 162. [issue 728]{/L}{hr}{L} {b}{+extensionName}{/b} är nu kompatibelt med Thunderbird 162.{/L}{L} Den gamla registreringsdialogrutan har ersatts med en ny HTML-flik för licensen. Den har en tydligare och mer tillgänglig layout och fungerar tillförlitligare med olika Thunderbird-versioner. [issue 723]{/L}{L} Vi har rättat synlighetskontrollerna för verktygsfältet för aktuell mapp: kommandot i huvudmenyn växlar nu visningen, och den avancerade inställningen styr synligheten vid start och tillämpar ändringar direkt. [issue 722]{/L}{L} Vi har rättat mappkommandot Sök meddelanden, som öppnade ett tomt fönster i Thunderbird 160. [issue 724]{/L}"
+    "message": "{L} {b}{+extensionName}{/b} är nu kompatibelt med Thunderbird 163.{/L}{L} Utseendet på inställningarna för {+extensionName} har återställts i Thunderbird 162, och layouten anpassas bättre till mindre skärmar. [issue 734]{/L}{L} När du skapar en mapp och lägger till den som en QuickFolders-flik kan du nu välja flikens kategori med {b}quickMove{/b}. [issue 731]{/L}{L} Kommandot ”{+qfDownloadAll}” för IMAP-mappar har åtgärdats. [issue 729]{/L}{sect}Förbättringar: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Interaktiv hjälp har lagts till, med tips om sökmönster och fångstgrupper. [issue 732]{/L}{L} Alternativ för att ta bort skiljetecken från söktermer har lagts till. [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} behåller som standard text som du har redigerat manuellt i snabbfiltret. Du kan stänga av detta under ”{+findRelated.options.title}”.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Underhållsuppdatering $ver$. Den här versionen åtgärdar brådskande regressioner från den föregående versionen.",

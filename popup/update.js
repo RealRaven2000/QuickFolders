@@ -12,6 +12,7 @@ END LICENSE BLOCK */
     updateSpecialOffersFields: readonly,
     formatAll: readonly,
     insertHtmlSafely,
+    openSplashRegistration,
 */
 
 // Script for splash screen displayed when updating this Extension

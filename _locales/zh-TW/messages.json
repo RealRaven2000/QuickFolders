@@ -228,11 +228,32 @@
   "findRelated.entries": {
     "message": "搜尋模式"
   },
+  "findRelated.help.extract": {
+    "message": "**擷取搜尋詞**。您在這裡勾選的選項決定 QuickFolders 要搜尋目前郵件的哪些部分。QuickFolders 會套用您的模式（萬用字元或正規表示式），並將相符的文字當作搜尋詞。"
+  },
+  "findRelated.help.filter": {
+    "message": "**篩選目前的資料夾**。按一下 [[{+findRelated.btn.label}]]，將擷取出的文字填入 Thunderbird 的快速篩選器。Thunderbird 會在您於此處勾選的欄位中搜尋這段文字。"
+  },
+  "findRelated.help.hint": {
+    "message": "將滑鼠指標移到說明文字或表單標籤上，即可看出哪些項目彼此對應。"
+  },
+  "findRelated.help.regex": {
+    "message": "使用正規表示式建立搜尋模式。按一下鉛筆按鈕 🖉 即可在 regex101 測試模式，也可以請 AI 助理協助撰寫。"
+  },
+  "findRelated.help.searchGroup": {
+    "message": "在**搜尋群組**中輸入擷取群組的編號，即可只使用該群組擷取的內容。保留 0 則會使用完整的相符內容。"
+  },
+  "findRelated.help.title": {
+    "message": "「查找相關郵件」的運作方式"
+  },
   "findRelated.menu.configure": {
     "message": "設定搜尋模式…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "'前往下一封郵件'按鈕會清除當前搜尋。"
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "保留在快速篩選器中手動編輯的文字"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "移除擷取出的搜尋詞中的標點和符號"
@@ -480,6 +501,12 @@
   },
   "ongoing-work.order": {
     "message": "您可以隨時直接在QuickFolders的設定中的授權頁面訂購授權。"
+  },
+  "preview.hide": {
+    "message": "隱藏預覽"
+  },
+  "preview.show": {
+    "message": "顯示預覽"
   },
   "preview": {
     "message": "預覽模式"

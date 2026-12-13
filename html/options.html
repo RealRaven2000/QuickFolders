@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="../chrome/content/skin/qf-compatibility.css">
   
   <link rel="stylesheet" href="../chrome/content/skin/quickfolders-options.css">
+  <link rel="stylesheet" href="../chrome/content/skin/related-hover.css">
   <link rel="stylesheet" href="../chrome/content/skin/quickfolders-palettes.css" title="QuickFolderPalettes">
   <link rel="stylesheet" href="../chrome/content/skin/quickfolders-widgets.css">
   <link rel="stylesheet" href="../chrome/content/skin/quickfolders-widgets64.css">
@@ -907,11 +908,41 @@
           </label>
           <label>
             <input type="checkbox"
+              data-pref-name="findRelated.behavior.keepEditedQuickFilterText">
+            __MSG_findRelated.options.keepEditedQuickFilterText__
+          </label>
+          <label>
+            <input type="checkbox"
               preference="qfpp-findRelated-stripSpecialCharacters"
               data-pref-name="findRelated.behavior.stripSpecialCharacters">
             __MSG_findRelated.options.stripSpecialCharacters__
           </label>
         </fieldset>
+        <hr class="thin spacer findRelatedHelpDivider">
+        <div class="findRelatedHelp" role="region" aria-labelledby="findRelatedHelpTitle">
+          <div class="findRelatedHelpHeader">
+            <h2 id="findRelatedHelpTitle">__MSG_findRelated.help.title__</h2>
+            <span class="findRelatedHelpHint">__MSG_findRelated.help.hint__</span>
+          </div>
+          <ol>
+            <li id="findRelatedExtractStep" tabindex="0"
+              class="related-hover-trigger related-hover-area localizedFormatting">
+              __MSG_findRelated.help.extract__
+            </li>
+            <li id="findRelatedFilterStep" tabindex="0"
+              class="related-hover-trigger related-hover-area localizedFormatting">
+              __MSG_findRelated.help.filter__
+            </li>
+          </ol>
+          <p id="findRelatedPatternHelp" tabindex="0"
+            class="related-hover-trigger related-hover-area">
+            __MSG_findRelated.help.regex__
+          </p>
+          <p id="findRelatedGroupHelp" tabindex="0"
+            class="related-hover-trigger related-hover-area localizedFormatting">
+            __MSG_findRelated.help.searchGroup__
+          </p>
+        </div>
       </section>
 
 
@@ -1176,6 +1207,7 @@
 
 
   <script src="../chrome/content/i18n.js"></script>
+  <script src="localized-markdown.js"></script>
   <script src="options-qf.js"></script>
   <script src="options-themes.js"></script>
   <!--  try to load preferences.mjs dynamically using import! -->

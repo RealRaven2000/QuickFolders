@@ -236,11 +236,32 @@
   "findRelated.entries": {
     "message": "Patrones de búsqueda"
   },
+  "findRelated.help.extract": {
+    "message": "**Extraire le terme de recherche**. Les cases que vous cochez ici indiquent à QuickFolders dans quelles parties du message actuel chercher. QuickFolders applique votre modèle (avec des caractères génériques ou une expression régulière) et utilise le texte correspondant comme terme de recherche."
+  },
+  "findRelated.help.filter": {
+    "message": "**Filtrer le dossier actuel**. Cliquez sur [[{+findRelated.btn.label}]] pour insérer le texte extrait dans le filtre rapide de Thunderbird. Thunderbird recherche ce texte dans les champs que vous avez cochés ici."
+  },
+  "findRelated.help.hint": {
+    "message": "Survolez le texte d’aide ou le libellé d’un champ pour voir quels éléments vont ensemble."
+  },
+  "findRelated.help.regex": {
+    "message": "Créez un modèle de recherche à l’aide d’une expression régulière. Utilisez le bouton crayon 🖉 pour tester votre modèle sur regex101 ou demandez à un assistant IA de vous aider à le rédiger."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "Saisissez le numéro d’un groupe de capture dans **Groupe de recherche** pour utiliser uniquement la partie capturée. Laissez la valeur à 0 pour utiliser toute la correspondance."
+  },
+  "findRelated.help.title": {
+    "message": "Comment fonctionne « Trouver les e-mails similaires »"
+  },
   "findRelated.menu.configure": {
     "message": "Configurer les modèles de recherche…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "Le bouton 'Passer au mail suivant' efface la recherche actuelle."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "Conserver le texte modifié manuellement dans le filtre rapide"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Supprimer la ponctuation et les symboles des termes de recherche extraits"
@@ -488,6 +509,12 @@
   },
   "ongoing-work.order": {
     "message": "Vous pouvez acheter une licence à tout moment directement dans les paramètres de QuickFolders, sur la page Licence."
+  },
+  "preview.hide": {
+    "message": "Masquer l’aperçu"
+  },
+  "preview.show": {
+    "message": "Afficher l’aperçu"
   },
   "preview": {
     "message": "Mode aperçu"

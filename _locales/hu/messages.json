@@ -211,11 +211,32 @@
   "findRelated.entries": {
     "message": "Keresési minták"
   },
+  "findRelated.help.extract": {
+    "message": "**A keresési kifejezés kinyerése**. Az itt bejelölt négyzetek megadják, hogy a QuickFolders az aktuális e-mail mely részeiben keressen. A QuickFolders alkalmazza a mintát (helyettesítő karakterekkel vagy reguláris kifejezésként), és az egyező szöveget használja keresési kifejezésként."
+  },
+  "findRelated.help.filter": {
+    "message": "**Az aktuális mappa szűrése**. Kattintson a(z) [[{+findRelated.btn.label}]] gombra a kinyert szöveg Thunderbird gyorsszűrőjébe illesztéséhez. A Thunderbird az itt bejelölt mezőkben keresi ezt a szöveget."
+  },
+  "findRelated.help.hint": {
+    "message": "Vigye az egérmutatót a súgószöveg vagy egy mező felirata fölé, hogy lássa, mely elemek tartoznak össze."
+  },
+  "findRelated.help.regex": {
+    "message": "Készítsen keresési mintát reguláris kifejezéssel. A 🖉 ceruza gombbal kipróbálhatja a mintát a regex101 oldalon, vagy kérhet segítséget egy MI-asszisztenstől a minta megírásához."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "A **Keresési csoport** mezőben adja meg egy rögzítőcsoport számát, ha csak annak találatát szeretné használni. A teljes egyezéshez hagyja az értéket 0-n."
+  },
+  "findRelated.help.title": {
+    "message": "A „Kapcsolódó e-mailek keresése” működése"
+  },
   "findRelated.menu.configure": {
     "message": "Keresési minták beállítása…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "'Ugrás a következő e-mailre' gomb törli a jelenlegi keresést."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "A gyorsszűrőben kézzel módosított szöveg megtartása"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Írásjelek és szimbólumok eltávolítása a kinyert keresőkifejezésekből"
@@ -424,6 +445,12 @@
   },
   "ongoing-work.order": {
     "message": "Bármikor vásárolhatsz licencet közvetlenül a QuickFolders beállításoknál, a Licenc oldalon."
+  },
+  "preview.hide": {
+    "message": "Előnézet elrejtése"
+  },
+  "preview.show": {
+    "message": "Előnézet megjelenítése"
   },
   "preview": {
     "message": "Előnézeti mód"

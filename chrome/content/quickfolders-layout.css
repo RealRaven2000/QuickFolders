@@ -548,8 +548,31 @@ toolbarbutton#QuickFoldersCurrentFolder {
 	line-height: 20px;
 }
 
-#QuickFolders-PreviewToolbar {
-  margin-top: -5px;
+#QuickFolders-PreviewToolbar:not([hidden]) {
+  display: flex;
+  align-self: flex-start;
+}
+
+.quickFolders-preview-toggle {
+  appearance: none;
+  -moz-window-dragging: no-drag;
+  position: relative;
+  z-index: 1;
+  min-block-size: 1.45em;
+  padding: 0.1em 0.3em;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.9em;
+  line-height: 1.2;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+#QuickFolders-ShowPreview {
+  align-self: flex-start;
+  margin-inline-start: 0.5em;
 }
 
 /** notifications **/

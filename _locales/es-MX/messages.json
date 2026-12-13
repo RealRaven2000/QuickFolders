@@ -228,11 +228,32 @@
   "findRelated.entries": {
     "message": "Patrones de búsqueda"
   },
+  "findRelated.help.extract": {
+    "message": "**Extraer el término de búsqueda**. Las casillas que marcas aquí le indican a QuickFolders en qué partes del correo actual debe buscar. Aplica tu patrón (un comodín o una expresión regular) y usa el texto que coincide como término de búsqueda."
+  },
+  "findRelated.help.filter": {
+    "message": "**Filtrar la carpeta actual**. Haz clic en [[{+findRelated.btn.label}]] para pasar el texto extraído al filtro rápido de Thunderbird. Thunderbird busca ese texto en los campos que has marcado aquí."
+  },
+  "findRelated.help.hint": {
+    "message": "Pasa el puntero sobre el texto de ayuda o una etiqueta del formulario para ver qué elementos están relacionados."
+  },
+  "findRelated.help.regex": {
+    "message": "Crea un patrón de búsqueda con expresiones regulares. Usa el botón del lápiz 🖉 para probar tu patrón en regex101 o pide ayuda a un asistente de IA para escribirlo."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "En **Grupo de búsqueda**, indica el número de un grupo de captura para usar solo la parte que capturó. Deja el valor en 0 para usar la coincidencia completa."
+  },
+  "findRelated.help.title": {
+    "message": "Cómo funciona «Buscar correos relacionados»"
+  },
   "findRelated.menu.configure": {
     "message": "Configurar patrones de búsqueda…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "El botón 'Ir al siguiente correo' borra la búsqueda actual."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "Conservar el texto editado manualmente en el filtro rápido"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Quitar la puntuación y los símbolos de los términos de búsqueda extraídos"
@@ -471,6 +492,12 @@
   },
   "ongoing-work.order": {
     "message": "Puedes comprar una licencia en cualquier momento directamente desde la configuración de QuickFolders en la página de Licencia."
+  },
+  "preview.hide": {
+    "message": "Ocultar vista previa"
+  },
+  "preview.show": {
+    "message": "Mostrar vista previa"
   },
   "preview": {
     "message": "Modo de vista previa"

@@ -232,11 +232,32 @@
   "findRelated.entries": {
     "message": "搜索模式"
   },
+  "findRelated.help.extract": {
+    "message": "**提取搜索词**。您在这里勾选的选项决定 QuickFolders 在当前邮件的哪些部分查找。QuickFolders 会应用您的模式（通配符或正则表达式），并将匹配的文本用作搜索词。"
+  },
+  "findRelated.help.filter": {
+    "message": "**筛选当前文件夹**。点击 [[{+findRelated.btn.label}]]，将提取的文本填入 Thunderbird 的快速筛选器。Thunderbird 会在您于此处勾选的字段中查找该文本。"
+  },
+  "findRelated.help.hint": {
+    "message": "将鼠标指针悬停在帮助文字或表单标签上，即可查看哪些内容相互对应。"
+  },
+  "findRelated.help.regex": {
+    "message": "使用正则表达式创建搜索模式。点击铅笔按钮 🖉，在 regex101 上测试您的模式，也可以请 AI 助手帮您编写。"
+  },
+  "findRelated.help.searchGroup": {
+    "message": "在**搜索组**中填写捕获组编号，即可只使用该组捕获的内容。保留值 0 可使用完整匹配。"
+  },
+  "findRelated.help.title": {
+    "message": "“查找相关邮件”的工作方式"
+  },
   "findRelated.menu.configure": {
     "message": "配置搜索模式…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "'前往下一个邮件'按钮会清除当前搜索。"
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "保留在快速筛选器中手动编辑的文本"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "移除提取出的搜索词中的标点和符号"
@@ -484,6 +505,12 @@
   },
   "ongoing-work.order": {
     "message": "您可以随时直接在QuickFolders的设置中的许可证页面订购许可证。"
+  },
+  "preview.hide": {
+    "message": "隐藏预览"
+  },
+  "preview.show": {
+    "message": "显示预览"
   },
   "preview": {
     "message": "预览模式"

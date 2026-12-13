@@ -3,6 +3,18 @@
     "namespace": "Utilities",
     "functions": [
       {
+        "name": "getQuickFilterSearchText",
+        "type": "function",
+        "async": true,
+        "parameters": [{ "name": "tabId", "type": "integer" }]
+      },
+      {
+        "name": "blurQuickFilterSearch",
+        "type": "function",
+        "async": true,
+        "parameters": [{ "name": "tabId", "type": "integer" }]
+      },
+      {
         "name": "folderPaste",
         "type": "function",
         "async": true,
@@ -147,6 +159,16 @@
             "type": "boolean",
             "optional": true,
             "description": "if we are in options screen (demo mode)"
+          },
+          {
+            "name": "settingsTab",
+            "type": "object",
+            "optional": true,
+            "properties": {
+              "id": { "type": "integer" },
+              "windowId": { "type": "integer" },
+              "url": { "type": "string" }
+            }
           }
         ]
       },

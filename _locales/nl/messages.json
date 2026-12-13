@@ -228,11 +228,32 @@
   "findRelated.entries": {
     "message": "Zoekpatronen"
   },
+  "findRelated.help.extract": {
+    "message": "**De zoekterm ophalen**. De vakjes die je hier aanvinkt, bepalen in welke delen van de huidige e-mail QuickFolders zoekt. QuickFolders past je patroon toe (met jokertekens of een reguliere expressie) en gebruikt de overeenkomende tekst als zoekterm."
+  },
+  "findRelated.help.filter": {
+    "message": "**De huidige map filteren**. Klik op [[{+findRelated.btn.label}]] om de opgehaalde tekst in het snelfilter van Thunderbird te zetten. Thunderbird zoekt die tekst in de velden die je hier hebt aangevinkt."
+  },
+  "findRelated.help.hint": {
+    "message": "Houd de muisaanwijzer boven de helptekst of een veldlabel om te zien wat bij elkaar hoort."
+  },
+  "findRelated.help.regex": {
+    "message": "Maak een zoekpatroon met een reguliere expressie. Gebruik de knop met het potlood 🖉 om je patroon op regex101 te testen, of vraag een AI-assistent om hulp bij het schrijven."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "Vul bij **Zoekgroep** het nummer van een capturerende groep in om alleen dat deel van de overeenkomst te gebruiken. Laat de waarde op 0 staan om de volledige overeenkomst te gebruiken."
+  },
+  "findRelated.help.title": {
+    "message": "Zo werkt ‘Zoek gerelateerde e-mails’"
+  },
   "findRelated.menu.configure": {
     "message": "Zoekpatronen configureren…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "De knop 'Ga naar volgende e-mail' wist de huidige zoekopdracht."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "Handmatig bewerkte tekst in het snelfilter behouden"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Leestekens en symbolen uit de opgehaalde zoektermen verwijderen"
@@ -480,6 +501,12 @@
   },
   "ongoing-work.order": {
     "message": "Je kunt op elk moment een licentie bestellen via de instellingen van QuickFolders op de Licentie-pagina."
+  },
+  "preview.hide": {
+    "message": "Voorbeeld verbergen"
+  },
+  "preview.show": {
+    "message": "Voorbeeld tonen"
   },
   "preview": {
     "message": "Voorbeeldmodus"

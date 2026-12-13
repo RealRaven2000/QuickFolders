@@ -235,11 +235,32 @@
   "findRelated.entries": {
     "message": "Search Patterns"
   },
+  "findRelated.help.extract": {
+    "message": "**Extract the search term**. The boxes you check here tell QuickFolders where to look in the current email. It applies your pattern (wildcard or regular expression) and uses the matching text as the search term."
+  },
+  "findRelated.help.filter": {
+    "message": "**Filter the current folder**. Click [[{+findRelated.btn.label}]] to put the extracted text into Thunderbird’s Quick Filter. Thunderbird looks for that text in the fields you’ve checked here."
+  },
+  "findRelated.help.hint": {
+    "message": "Hover over the help text or a form label to see what goes together."
+  },
+  "findRelated.help.regex": {
+    "message": "Create a search pattern using regular expressions. Use the 🖉 pencil button to test your pattern on regex101, or ask an AI assistant to help write one."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "Set **Search Group** to a capture group number to use just that part of the match, or leave it at 0 to use the complete match."
+  },
+  "findRelated.help.title": {
+    "message": "How Find Related Mails works"
+  },
   "findRelated.menu.configure": {
     "message": "Configure search patterns…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "'Move to Next mail' button clears the previous search."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "Preserve manually edited Quick Filter text"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Remove punctuation and symbols from extracted search terms"
@@ -487,6 +508,12 @@
   },
   "ongoing-work.order": {
     "message": "You can order a license anytime directly from the QuickFolders settings on the License page."
+  },
+  "preview.hide": {
+    "message": "Hide preview"
+  },
+  "preview.show": {
+    "message": "Show preview"
   },
   "preview": {
     "message": "Preview Mode"

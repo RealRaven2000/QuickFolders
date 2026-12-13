@@ -1,0 +1,29 @@
+/*
+ * Add related-hover-trigger and related-hover-area to each source, and
+ * related-hover-area to each linked target. Keep interactive help in the tab order.
+ * In the page CSS, use :has() on a common ancestor to match the active source
+ * and set --related-hover-active: var(--related-hover-color) on its targets.
+ * Override --related-hover-color to adapt the tint to another theme.
+ */
+@layer related-hover {
+  .related-hover-area {
+    --related-hover-active: initial;
+    --related-hover-color: light-dark(#e2edff, #253c5c);
+    --related-hover-shadow:
+      0 0 0 3px var(--related-hover-active),
+      0 0 5px 4px var(--related-hover-active);
+
+    background-color: var(--related-hover-active, revert-layer);
+    box-shadow: var(--related-hover-shadow, revert-layer);
+    border-radius: 3px;
+  }
+
+  .related-hover-trigger:is(:hover, :focus-visible) {
+    --related-hover-active: var(--related-hover-color);
+  }
+
+  .related-hover-trigger:focus-visible {
+    outline: 1px solid light-dark(#416aaa, #9bbaf0);
+    outline-offset: 4px;
+  }
+}

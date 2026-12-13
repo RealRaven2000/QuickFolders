@@ -228,11 +228,32 @@
   "findRelated.entries": {
     "message": "Sök mönster"
   },
+  "findRelated.help.extract": {
+    "message": "**Hämta söktermen**. Rutorna du markerar här talar om för QuickFolders vilka delar av det aktuella meddelandet det ska söka i. QuickFolders tillämpar ditt mönster (med jokertecken eller ett reguljärt uttryck) och använder den matchande texten som sökterm."
+  },
+  "findRelated.help.filter": {
+    "message": "**Filtrera den aktuella mappen**. Klicka på [[{+findRelated.btn.label}]] för att lägga in den hämtade texten i Thunderbirds snabbfilter. Thunderbird söker efter texten i de fält du har markerat här."
+  },
+  "findRelated.help.hint": {
+    "message": "Håll muspekaren över hjälptexten eller en fältetikett för att se vad som hör ihop."
+  },
+  "findRelated.help.regex": {
+    "message": "Skapa ett sökmönster med ett reguljärt uttryck. Använd pennknappen 🖉 för att testa mönstret på regex101, eller be en AI-assistent om hjälp att skriva det."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "Ange numret på en fångstgrupp i **Sökgrupp** om du bara vill använda den delen av träffen. Lämna värdet på 0 för att använda hela träffen."
+  },
+  "findRelated.help.title": {
+    "message": "Så fungerar ”Hitta relaterade e-postmeddelanden”"
+  },
   "findRelated.menu.configure": {
     "message": "Konfigurera sökmönster…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "Knappen 'Gå till nästa e-post' rensar den aktuella sökningen."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "Behåll manuellt redigerad text i snabbfiltret"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Ta bort skiljetecken och symboler från de extraherade söktermerna"
@@ -480,6 +501,12 @@
   },
   "ongoing-work.order": {
     "message": "Du kan beställa en licens när som helst direkt från inställningarna för QuickFolders på licenssidan."
+  },
+  "preview.hide": {
+    "message": "Dölj förhandsgranskning"
+  },
+  "preview.show": {
+    "message": "Visa förhandsgranskning"
   },
   "preview": {
     "message": "Förhandsgranskningsläge"

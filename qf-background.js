@@ -512,6 +512,38 @@ function showInstalled() {
   });
 }
 
+const findRelatedFilterByTab = new Map();
+messenger.tabs.onRemoved.addListener((tabId) => {
+  findRelatedFilterByTab.delete(tabId);
+});
+
+async function applyFindRelatedFilter(tabId, text) {
+  const search = findRelatedFilterByTab.get(tabId) ?? {
+    lastText: "",
+    pending: Promise.resolve(),
+  };
+  findRelatedFilterByTab.set(tabId, search);
+  const pending = search.pending.catch(() => {}).then(async () => {
+    if (Preferences.get("findRelated.behavior.keepEditedQuickFilterText")) {
+      const currentText = await messenger.Utilities.getQuickFilterSearchText(tabId);
+      if (currentText && currentText !== search.lastText) {
+        return false;
+      }
+    }
+
+    // Let Thunderbird replace the term even if the Quick Filter still has focus.
+    await messenger.Utilities.blurQuickFilterSearch(tabId);
+    await browser.mailTabs.setQuickFilter(tabId, { text });
+    search.lastText = text.text;
+    if (text.text) {
+      await Preferences.set("findRelated.lastSearchVal", text.text);
+    }
+    return true;
+  });
+  search.pending = pending;
+  return pending;
+}
+
 async function filterMailsRegex(searchOptions, tabId = null) {
   const DEFAULT_BEHAVIOR = {
     isSelectPrevious: Preferences.get("findRelated.behavior.selectPrevious"),
@@ -603,15 +635,6 @@ async function filterMailsRegex(searchOptions, tabId = null) {
     searchVal = cleanFindRelatedMatch(searchVal, capture);
   }
 
-  if (searchVal) {
-    // Remember last extracted search term, so we can use this for a search reset
-    // when user clicks "next unread message"
-    // we MUST reset this whenever use changes to a different folder!!!
-    // folder listener?
-    await Preferences.set("findRelated.lastSearchVal", searchVal);
-    // Note: storage.onChanged automatically broadcasts this update to all windows
-  } 
-
   if (searchCriteria.includes("subject")) {
     searchTextProps.subject = true;
   }
@@ -626,13 +649,8 @@ async function filterMailsRegex(searchOptions, tabId = null) {
   }
   searchTextProps.text = searchVal;
 
-  // we need to pass an object that contains obj.text=QuickFilterTextDetail !
-  if (tabId) {
-    // triggers false validation message on ATN
-    await browser.mailTabs.setQuickFilter(tabId, { text: searchTextProps });
-  } else {
-    // triggers false validation message on ATN
-    await browser.mailTabs.setQuickFilter({ text: searchTextProps });
+  if (!(await applyFindRelatedFilter(tabId, searchTextProps))) {
+    return;
   }
   if (behavior.isSelectPrevious) {
     // select currentMessageId then go "up" to the previously received / sent mail
@@ -999,12 +1017,16 @@ async function main() {
     const extensionRootURL = browser.runtime.getURL("");
     return extensionRootURL;
   }
-  function onOptionsTabActivated() {
+  function onOptionsTabActivated(tab) {
     // tell experiment to make QuickFolders toolbar visible
     if (isDebug) {
       console.log("QuickFolders Options tab is displayed. Sending message to experimental code...");
     }
-    messenger.Utilities.displayMainToolbar(true, true);
+    messenger.Utilities.displayMainToolbar(true, true, {
+      id: tab.id,
+      windowId: tab.windowId,
+      url: getOptionsPageURL(),
+    });
   }
 
   messenger.tabs.onActivated.addListener(async (activeInfo) => {
@@ -1016,7 +1038,7 @@ async function main() {
       return;
     }
     if (theTab.url.startsWith(getOptionsPageURL())) {
-      onOptionsTabActivated();
+      onOptionsTabActivated(theTab);
     }
   });
 
@@ -1089,7 +1111,7 @@ async function main() {
         if (activeWin && activeWin.type == "popup") {
           return;
         }
-        onOptionsTabActivated();
+        onOptionsTabActivated(activeTab);
       }
     } catch (error) {
       console.error("Error in tabs.onCreated listener:", error);

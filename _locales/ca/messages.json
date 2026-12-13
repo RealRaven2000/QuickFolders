@@ -217,11 +217,32 @@
   "findRelated.entries": {
     "message": "Patrons de cerca"
   },
+  "findRelated.help.extract": {
+    "message": "**Extreure el terme de cerca**. Les caselles que marqueu aquí indiquen al QuickFolders en quines parts del correu actual ha de cercar. Aplica el vostre patró (amb comodins o una expressió regular) i fa servir el text coincident com a terme de cerca."
+  },
+  "findRelated.help.filter": {
+    "message": "**Filtrar la carpeta actual**. Feu clic a [[{+findRelated.btn.label}]] per passar el text extret al filtre ràpid del Thunderbird. El Thunderbird cerca aquest text als camps que heu marcat aquí."
+  },
+  "findRelated.help.hint": {
+    "message": "Passeu el punter per damunt del text d’ajuda o d’una etiqueta del formulari per veure quins elements estan relacionats."
+  },
+  "findRelated.help.regex": {
+    "message": "Creeu un patró de cerca amb expressions regulars. Feu servir el botó del llapis 🖉 per provar el patró a regex101 o demaneu a un assistent d’IA que us ajudi a escriure’l."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "Indiqueu a **Grup de cerca** el número d’un grup de captura per fer servir només la part que ha capturat. Deixeu el valor a 0 per fer servir la coincidència completa."
+  },
+  "findRelated.help.title": {
+    "message": "Com funciona «Cercar correus relacionats»"
+  },
   "findRelated.menu.configure": {
     "message": "Configura els patrons de cerca…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "El botó 'Mou a l'email següent' esborra la cerca actual."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "Conserva el text del filtre ràpid editat manualment"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Elimina la puntuació i els símbols dels termes de cerca extrets"
@@ -473,6 +494,12 @@
   },
   "ongoing-work.order": {
     "message": "Podeu demanar una llicència en qualsevol moment directament des de la configuració de QuickFolders, a la pàgina de llicència."
+  },
+  "preview.hide": {
+    "message": "Amaga la previsualització"
+  },
+  "preview.show": {
+    "message": "Mostra la previsualització"
   },
   "preview": {
     "message": "Mode de previsualització"

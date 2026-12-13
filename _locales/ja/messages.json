@@ -216,11 +216,32 @@
   "findRelated.entries": {
     "message": "検索パターン"
   },
+  "findRelated.help.extract": {
+    "message": "**検索語を取り出す**。ここでチェックした項目に応じて、QuickFolders が現在のメールのどの部分を調べるかが決まります。QuickFolders は検索パターン（ワイルドカードまたは正規表現）を適用し、一致したテキストを検索語として使います。"
+  },
+  "findRelated.help.filter": {
+    "message": "**現在のフォルダーを絞り込む**。[[{+findRelated.btn.label}]] をクリックすると、取り出したテキストが Thunderbird のクイックフィルターに入力されます。Thunderbird は、ここでチェックした項目を対象にそのテキストを検索します。"
+  },
+  "findRelated.help.hint": {
+    "message": "ヘルプの説明やフォームのラベルにマウスポインターを合わせると、対応する項目が分かります。"
+  },
+  "findRelated.help.regex": {
+    "message": "正規表現を使って検索パターンを作成します。🖉 鉛筆ボタンで regex101 を開いてパターンを試したり、AI アシスタントにパターンの作成を手伝ってもらったりできます。"
+  },
+  "findRelated.help.searchGroup": {
+    "message": "一致したテキストの一部だけを使うには、**検索グループ**にキャプチャグループの番号を指定します。0 のままにすると、一致したテキスト全体を使います。"
+  },
+  "findRelated.help.title": {
+    "message": "「関連メールを探す」の仕組み"
+  },
   "findRelated.menu.configure": {
     "message": "検索パターンを設定…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "'次のメールへ移動'ボタンは現在の検索をクリアします。"
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "クイックフィルターで手動編集したテキストを保持する"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "抽出した検索語から句読点や記号を取り除く"
@@ -468,6 +489,12 @@
   },
   "ongoing-work.order": {
     "message": "QuickFoldersの設定内のライセンスページから、いつでもライセンスを購入できます。"
+  },
+  "preview.hide": {
+    "message": "プレビューを非表示"
+  },
+  "preview.show": {
+    "message": "プレビューを表示"
   },
   "preview": {
     "message": "プレビューモード"

@@ -77,6 +77,34 @@ QuickFolders.Interface = {
   get PreviewLabel() {
     return QuickFolders.Util.$("QuickFolders-PreviewToolbar");
   },
+  settingsPreviewTabs: new WeakMap(),
+  getSettingsPreview: function (tab) {
+    const preview = this.settingsPreviewTabs.get(tab);
+    const url = tab?.browser?.currentURI?.spec;
+    if (preview && url && QuickFolders.Util.getBaseURI(url) === preview.url) {
+      return preview;
+    }
+    return null;
+  },
+  showSettingsPreview: function (tab, url, visible) {
+    if (!this.getSettingsPreview(tab)) {
+      this.settingsPreviewTabs.set(tab, { url, hidden: false });
+    }
+    return this.toggleToolbar({ forceVisible: visible, optionsMode: true });
+  },
+  setSettingsPreviewHidden: async function (hidden) {
+    const tabmail = QuickFolders.Util.$("tabmail");
+    const tab = tabmail?.currentTabInfo;
+    const preview = this.getSettingsPreview(tab);
+    if (!preview) {
+      return;
+    }
+    preview.hidden = hidden;
+    await this.toggleToolbar({ forceVisible: true, optionsMode: true });
+    if (tabmail.currentTabInfo === tab) {
+      QuickFolders.Util.$(hidden ? "QuickFolders-ShowPreview" : "QuickFolders-HidePreview")?.focus();
+    }
+  },
   get FoldersBox() {
     return QuickFolders.Util.$("QuickFolders-FoldersBox");
   },
@@ -2755,11 +2783,18 @@ QuickFolders.Interface = {
     const toolbar = QuickFolders.Interface.Toolbar,
       // toolbar.style.display = "flex";
       isVisible = !toolbar.collapsed;
+    const currentTab = QuickFolders.Util.$("tabmail")?.currentTabInfo;
+    const isPreviewMode = Boolean(toggleOptions.optionsMode) &&
+      !QuickFolders.Interface.CurrentTabMode.startsWith("mail");
+    const settingsPreview = isPreviewMode ? this.getSettingsPreview(currentTab) : null;
     let makeVisible;
     if (toggleOptions.forceVisible != null) {
       makeVisible = toggleOptions.forceVisible;
     } else {
       makeVisible = toggleOptions.toggle ? !isVisible : isVisible;
+    }
+    if (settingsPreview?.hidden) {
+      makeVisible = false;
     }
     if (makeVisible) {
       toolbar.removeAttribute("collapsed"); // [issue 609]
@@ -2776,24 +2811,19 @@ QuickFolders.Interface = {
       }, WAIT);
     }
     // remember in current Tabinfo object:
-    let tabmail = document.getElementById("tabmail");
-    if (tabmail && tabmail.currentTabInfo) {
+    if (currentTab && !isPreviewMode) {
       let status = {
         mainVisibleState: makeVisible,
       };
-      tabmail.currentTabInfo.QuickFolders_ToolbarStatus = status;
-      QuickFolders.Interface.storeToolbarSession(status, tabmail.currentTabInfo);
+      currentTab.QuickFolders_ToolbarStatus = status;
+      QuickFolders.Interface.storeToolbarSession(status, currentTab);
     }
-    let isPreviewMode = toggleOptions.optionsMode || false;
-    if (
-      QuickFolders.Interface.CurrentTabMode &&
-      QuickFolders.Interface.CurrentTabMode.startsWith("mail")
-    ) {
-      // [issue 557]
-      isPreviewMode = false;
+    const previewLabel = this.PreviewLabel;
+    this.showElement(previewLabel, Boolean(settingsPreview) && makeVisible);
+    if (previewLabel) {
+      previewLabel.tabIndex = -1;
     }
-    QuickFolders.Util.logDebugOptional("interface", `showElement(PreviewLabel, ${isPreviewMode})`);
-    QuickFolders.Interface.showElement(this.PreviewLabel, isPreviewMode);
+    this.showElement(QuickFolders.Util.$("QuickFolders-ShowPreview"), settingsPreview?.hidden === true);
     if (isPreviewMode) {
       toolbar.setAttribute("preview", true);
       toolbar.setAttribute("data-preview-mode", "true");
@@ -9822,6 +9852,14 @@ QuickFolders.Interface = {
       prefs = QuickFolders.Preferences,
       toolbar = this.Toolbar;
 
+    if (this.getSettingsPreview(util.$("tabmail")?.currentTabInfo)) {
+      return this.toggleToolbar({ forceVisible: true, optionsMode: true });
+    }
+    this.showElement(this.PreviewLabel, false);
+    this.showElement(util.$("QuickFolders-ShowPreview"), false);
+    toolbar?.removeAttribute("preview");
+    toolbar?.removeAttribute("data-preview-mode");
+
     let mode = "",
       isMailPanel = false; // prefs.getBoolPref("toolbar.onlyShowInMailWindows"); makes no sense as it doesn't work anyway
     util.logDebugOptional(
@@ -9910,11 +9948,6 @@ QuickFolders.Interface = {
       }
     }
     util.logDebugOptional("toolbarHiding", ` (mode=${mode}) ${action} QuickFolders Toolbar `);
-    if (isMailPanel || isMailSingleMessageTab) {
-      // make sure to hide "Preview mode"
-      QuickFolders.Interface.showElement(QuickFolders.Interface.PreviewLabel, false);
-    }
-
     // always hide current folder toolbar in single message mode
     // QuickFolders-PreviewToolbarPanel
     // QuickFolders-PreviewToolbarPanel-ConversationView: in Thunderbird this is shown in single message tabs as well

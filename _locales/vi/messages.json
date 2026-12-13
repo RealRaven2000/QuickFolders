@@ -198,11 +198,32 @@
   "findRelated.entries": {
     "message": "Mẫu tìm kiếm"
   },
+  "findRelated.help.extract": {
+    "message": "**Trích xuất cụm từ tìm kiếm**. Các ô bạn đánh dấu ở đây cho QuickFolders biết cần tìm ở phần nào của email hiện tại. QuickFolders áp dụng mẫu của bạn (ký tự đại diện hoặc biểu thức chính quy) và dùng văn bản khớp làm cụm từ tìm kiếm."
+  },
+  "findRelated.help.filter": {
+    "message": "**Lọc thư mục hiện tại**. Nhấp vào [[{+findRelated.btn.label}]] để đưa văn bản đã trích xuất vào bộ lọc nhanh của Thunderbird. Thunderbird tìm văn bản đó trong các trường bạn đã đánh dấu ở đây."
+  },
+  "findRelated.help.hint": {
+    "message": "Di chuột qua nội dung trợ giúp hoặc nhãn của một trường để xem chúng liên quan với nhau như thế nào."
+  },
+  "findRelated.help.regex": {
+    "message": "Tạo mẫu tìm kiếm bằng biểu thức chính quy. Dùng nút bút chì 🖉 để thử mẫu trên regex101 hoặc nhờ trợ lý AI giúp viết mẫu."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "Nhập số của nhóm bắt vào **Nhóm tìm kiếm** để chỉ dùng phần văn bản mà nhóm đó bắt được. Giữ giá trị 0 để dùng toàn bộ phần khớp."
+  },
+  "findRelated.help.title": {
+    "message": "Cách hoạt động của tính năng “Tìm các email liên quan”"
+  },
   "findRelated.menu.configure": {
     "message": "Cấu hình mẫu tìm kiếm…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "Nút 'Chuyển đến email tiếp theo' sẽ xóa tìm kiếm hiện tại."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "Giữ văn bản đã chỉnh sửa thủ công trong bộ lọc nhanh"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Xóa dấu câu và ký hiệu khỏi các cụm từ tìm kiếm đã trích xuất"
@@ -435,6 +456,12 @@
   },
   "purchase-heading": {
     "message": "Hỗ trợ thông qua giấy phép"
+  },
+  "preview.hide": {
+    "message": "Ẩn bản xem trước"
+  },
+  "preview.show": {
+    "message": "Hiện bản xem trước"
   },
   "qf.accounts": {
     "message": "Tài khoản"

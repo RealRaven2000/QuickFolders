@@ -236,11 +236,32 @@
   "findRelated.entries": {
     "message": "Schemi di ricerca"
   },
+  "findRelated.help.extract": {
+    "message": "**Estrai il termine di ricerca**. Le caselle che selezioni qui indicano a QuickFolders in quali parti del messaggio corrente cercare. QuickFolders applica il modello (con caratteri jolly o un’espressione regolare) e usa il testo corrispondente come termine di ricerca."
+  },
+  "findRelated.help.filter": {
+    "message": "**Filtra la cartella corrente**. Fai clic su [[{+findRelated.btn.label}]] per inserire il testo estratto nel filtro rapido di Thunderbird. Thunderbird cerca questo testo nei campi che hai selezionato qui."
+  },
+  "findRelated.help.hint": {
+    "message": "Passa il puntatore sul testo della guida o sull’etichetta di un campo per vedere quali elementi sono collegati."
+  },
+  "findRelated.help.regex": {
+    "message": "Crea un modello di ricerca con un’espressione regolare. Usa il pulsante con la matita 🖉 per provare il modello su regex101 oppure chiedi a un assistente IA di aiutarti a scriverlo."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "In **Gruppo di ricerca** inserisci il numero di un gruppo di cattura per usare solo la parte catturata. Lascia il valore a 0 per usare l’intera corrispondenza."
+  },
+  "findRelated.help.title": {
+    "message": "Come funziona «Trova e-mail correlate»"
+  },
   "findRelated.menu.configure": {
     "message": "Configura modelli di ricerca…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "Il pulsante 'Vai alla mail successiva' cancella la ricerca corrente."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "Mantieni il testo modificato manualmente nel filtro rapido"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Rimuovi la punteggiatura e i simboli dai termini di ricerca estratti"
@@ -488,6 +509,12 @@
   },
   "ongoing-work.order": {
     "message": "Puoi acquistare una licenza in qualsiasi momento direttamente dalle impostazioni di QuickFolders nella pagina Licenza."
+  },
+  "preview.hide": {
+    "message": "Nascondi anteprima"
+  },
+  "preview.show": {
+    "message": "Mostra anteprima"
   },
   "preview": {
     "message": "Modalità anteprima"

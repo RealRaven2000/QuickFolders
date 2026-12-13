@@ -25,8 +25,8 @@ test("the exception preserves only punctuation escaped literally in the selected
 
 test("Find Related applies the rule's punctuation setting to the selected capture", async () => {
   const source = await readFile(new URL("../qf-background.js", import.meta.url), "utf8");
-  const start = source.indexOf("async function filterMailsRegex(");
-  const end = source.indexOf("\n}", start);
+  const start = source.indexOf("const findRelatedFilterByTab =");
+  const end = source.indexOf("\n}", source.indexOf("async function filterMailsRegex("));
   assert.ok(start >= 0 && end > start);
   let wordsOnly = true;
   let quickFilterText;
@@ -41,6 +41,8 @@ test("Find Related applies the rule's punctuation setting to the selected captur
       },
     },
     messenger: {
+      tabs: { onRemoved: { addListener() {} } },
+      Utilities: { blurQuickFilterSearch: async () => {} },
       mailTabs: {
         getSelectedMessages: async () => ({
           messages: [{ subject: "[Honeybadgers] - Project #123!" }],
@@ -77,6 +79,64 @@ test("Find Related applies the rule's punctuation setting to the selected captur
   wordsOnly = false;
   await context.filterMailsRegex({ ...rule, pattern: captureBrackets, preservePunctuation: false }, 17);
   assert.equal(quickFilterText, "[Honeybadgers]");
+});
+
+test("Find Related can keep edited Quick Filter text independently in each tab", async () => {
+  const source = await readFile(new URL("../qf-background.js", import.meta.url), "utf8");
+  const start = source.indexOf("const findRelatedFilterByTab =");
+  const end = source.indexOf("async function filterMailsRegex(");
+  assert.ok(start >= 0 && end > start);
+  const textByTab = new Map([[17, ""], [23, ""]]);
+  const updates = [];
+  const blurred = [];
+  let keepEdits = true;
+  const context = vm.createContext({
+    Preferences: {
+      get: () => keepEdits,
+      set: async () => {},
+    },
+    messenger: {
+      tabs: { onRemoved: { addListener() {} } },
+      Utilities: {
+        getQuickFilterSearchText: async (tabId) => textByTab.get(tabId),
+        blurQuickFilterSearch: async (tabId) => blurred.push(tabId),
+      },
+    },
+    browser: {
+      mailTabs: {
+        setQuickFilter: async (tabId, { text }) => {
+          updates.push([tabId, text.text]);
+          textByTab.set(tabId, text.text);
+        },
+      },
+    },
+  });
+  vm.runInContext(source.slice(start, end), context);
+
+  const run = (tabId, text) => context.applyFindRelatedFilter(tabId, { text });
+  assert.equal(await run(17, "first"), true);
+  assert.equal(await run(23, "other tab"), true);
+  assert.equal(await run(17, "second"), true);
+
+  textByTab.set(17, "manually refined second");
+  assert.equal(await run(17, "third"), false);
+  assert.equal(textByTab.get(17), "manually refined second");
+  assert.deepEqual(blurred, [17, 23, 17]);
+
+  textByTab.set(17, "");
+  assert.equal(await run(17, "third"), true);
+
+  textByTab.set(17, "manually refined third");
+  keepEdits = false;
+  assert.equal(await run(17, "fourth"), true);
+  assert.deepEqual(updates, [
+    [17, "first"],
+    [23, "other tab"],
+    [17, "second"],
+    [17, "third"],
+    [17, "fourth"],
+  ]);
+  assert.deepEqual(blurred, [17, 23, 17, 17, 17]);
 });
 
 test("the rule editor saves checkbox changes immediately and refreshes the active toolbar rule", async () => {

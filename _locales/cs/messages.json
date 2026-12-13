@@ -233,11 +233,32 @@
   "findRelated.entries": {
     "message": "Vyhledávací vzory"
   },
+  "findRelated.help.extract": {
+    "message": "**Získání hledaného výrazu**. Zaškrtnutá políčka určují, ve kterých částech aktuálního e-mailu má QuickFolders hledat. QuickFolders použije váš vzor se zástupnými znaky nebo regulární výraz a z nalezeného textu vytvoří hledaný výraz."
+  },
+  "findRelated.help.filter": {
+    "message": "**Filtrování aktuální složky**. Kliknutím na [[{+findRelated.btn.label}]] vložíte získaný text do rychlého filtru Thunderbirdu. Thunderbird ho vyhledá v polích, která zde zaškrtnete."
+  },
+  "findRelated.help.hint": {
+    "message": "Najeďte myší na text nápovědy nebo popisek ve formuláři a uvidíte, co k sobě patří."
+  },
+  "findRelated.help.regex": {
+    "message": "Vytvořte vyhledávací vzor pomocí regulárního výrazu. Tlačítkem s tužkou 🖉 můžete vzor vyzkoušet na regex101 nebo požádat asistenta s umělou inteligencí o pomoc s jeho napsáním."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "Do pole **Skupina vyhledávání** zadejte číslo zachytávací skupiny, pokud chcete použít jen část shody. Hodnota 0 znamená úplnou shodu."
+  },
+  "findRelated.help.title": {
+    "message": "Jak funguje „Najít související e-maily“"
+  },
   "findRelated.menu.configure": {
     "message": "Nastavit vyhledávací vzory…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "Tlačítko 'Přejít na další e-mail' vymaže vyhledávání."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "Zachovat ručně upravený text v rychlém filtru"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Odstranit interpunkci a symboly ze získaných vyhledávacích výrazů"
@@ -483,6 +504,12 @@
   },
   "ongoing-work.order": {
     "message": "Licenci si můžete kdykoli objednat přímo v nastavení QuickFolders na stránce Licence."
+  },
+  "preview.hide": {
+    "message": "Skrýt náhled"
+  },
+  "preview.show": {
+    "message": "Zobrazit náhled"
   },
   "preview": {
     "message": "Režim náhledu"

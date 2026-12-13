@@ -216,11 +216,32 @@
   "findRelated.entries": {
     "message": "Iskalni vzorci"
   },
+  "findRelated.help.extract": {
+    "message": "**Izlušči iskalni izraz**. Polja, ki jih označite tukaj, določajo, v katerih delih trenutnega sporočila naj QuickFolders išče. QuickFolders uporabi vaš vzorec (z nadomestnimi znaki ali regularni izraz) in ujemajoče se besedilo uporabi kot iskalni izraz."
+  },
+  "findRelated.help.filter": {
+    "message": "**Filtriraj trenutno mapo**. Kliknite [[{+findRelated.btn.label}]], da izluščeno besedilo vnesete v Thunderbirdov hitri filter. Thunderbird to besedilo poišče v poljih, ki ste jih označili tukaj."
+  },
+  "findRelated.help.hint": {
+    "message": "Zadržite kazalec nad besedilom pomoči ali oznako polja, da vidite, kaj spada skupaj."
+  },
+  "findRelated.help.regex": {
+    "message": "Ustvarite iskalni vzorec z regularnim izrazom. Z gumbom s svinčnikom 🖉 lahko vzorec preizkusite na regex101 ali za pomoč pri pisanju prosite pomočnika z umetno inteligenco."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "V polje **Iskalna skupina** vnesite številko zajemne skupine, da uporabite samo zajeti del. Za celotno ujemanje pustite vrednost 0."
+  },
+  "findRelated.help.title": {
+    "message": "Kako deluje »Najdi povezane e-pošte«"
+  },
   "findRelated.menu.configure": {
     "message": "Nastavi iskalne vzorce…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "Gumb 'Premakni na naslednji e-poštni naslov' izbriše trenutno iskanje."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "Ohrani ročno urejeno besedilo v hitrem filtru"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Odstrani ločila in simbole iz pridobljenih iskalnih izrazov"
@@ -241,10 +262,10 @@
     "message": "Najdi povezane e-pošte: Iskanje po vzorcu"
   },
   "findRelated.searchGroup": {
-    "message": "Группа поиска (0 для полного совпадения):"
+    "message": "Iskalna skupina (0 za celotno ujemanje):"
   },
   "findRelated.searchPattern": {
-    "message": "Шаблон поиска:"
+    "message": "Iskalni vzorec:"
   },
   "findRelated.term.body": {
     "message": "Текст"
@@ -480,6 +501,12 @@
   },
   "purchase-heading": {
     "message": "Podpora z licenco"
+  },
+  "preview.hide": {
+    "message": "Skrij predogled"
+  },
+  "preview.show": {
+    "message": "Prikaži predogled"
   },
   "qf.accounts": {
     "message": "Računi"

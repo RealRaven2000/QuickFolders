@@ -10,6 +10,7 @@ END LICENSE BLOCK */
 /*
   globals
     formatAll,
+    formatLocalizedMarkdown,
     insertHtmlSafely
 */
 
@@ -1307,6 +1308,9 @@ const startup = async () => {
   QuickFolders.Util.logDebug("Options.js - startup()\nCalling i18n.updateDocunent()...");
   
   i18n.updateDocument();
+  for (const element of document.querySelectorAll(".findRelatedHelp .localizedFormatting")) {
+    formatLocalizedMarkdown(element);
+  }
 
   let supportLabel = document.getElementById("contactLabel"),
     supportString = messenger.i18n.getMessage("qf.description.contactMe", [

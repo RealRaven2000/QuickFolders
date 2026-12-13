@@ -225,11 +225,32 @@
   "findRelated.entries": {
     "message": "Padrões de pesquisa"
   },
+  "findRelated.help.extract": {
+    "message": "**Extrair o termo de pesquisa**. As caixas que assinalar aqui indicam ao QuickFolders em que partes do e-mail atual deve procurar. O QuickFolders aplica o seu padrão (com caracteres universais ou uma expressão regular) e usa o texto correspondente como termo de pesquisa."
+  },
+  "findRelated.help.filter": {
+    "message": "**Filtrar a pasta atual**. Clique em [[{+findRelated.btn.label}]] para colocar o texto extraído no filtro rápido do Thunderbird. O Thunderbird procura esse texto nos campos que assinalou aqui."
+  },
+  "findRelated.help.hint": {
+    "message": "Passe o ponteiro sobre o texto de ajuda ou o rótulo de um campo para ver quais os elementos relacionados."
+  },
+  "findRelated.help.regex": {
+    "message": "Crie um padrão de pesquisa com uma expressão regular. Utilize o botão do lápis 🖉 para testar o padrão no regex101 ou peça ajuda a um assistente de IA para o escrever."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "Introduza em **Grupo de pesquisa** o número de um grupo de captura para usar apenas a parte capturada. Deixe o valor em 0 para usar a correspondência completa."
+  },
+  "findRelated.help.title": {
+    "message": "Como funciona «Encontrar e-mails relacionados»"
+  },
   "findRelated.menu.configure": {
     "message": "Configurar padrões de pesquisa…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "O botão 'Ir para o próximo e-mail' apaga a pesquisa atual."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "Manter o texto editado manualmente no filtro rápido"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Remover a pontuação e os símbolos dos termos de pesquisa extraídos"
@@ -477,6 +498,12 @@
   },
   "ongoing-work.order": {
     "message": "Você pode adquirir uma licença a qualquer momento diretamente nas configurações do QuickFolders, na página de Licença."
+  },
+  "preview.hide": {
+    "message": "Ocultar pré-visualização"
+  },
+  "preview.show": {
+    "message": "Mostrar pré-visualização"
   },
   "preview": {
     "message": "Modo de pré-visualização"

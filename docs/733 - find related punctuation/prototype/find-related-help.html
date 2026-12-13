@@ -943,6 +943,10 @@
             'Move to Next mail' button clears the previous search.
           </label>
           <label>
+            <input type="checkbox" checked>
+            Preserve manually edited Quick Filter text
+          </label>
+          <label>
             <input type="checkbox"
               preference="qfpp-findRelated-stripSpecialCharacters"
               data-pref-name="findRelated.behavior.stripSpecialCharacters" checked>
@@ -960,16 +964,17 @@
           <ol>
             <li id="findRelatedExtractStep"
               class="related-hover-trigger related-hover-area" tabindex="0">
-              <strong>Extract the search term.</strong> QuickFolders applies your
-              pattern (wildcard or regular expression) to the fields checked in
-              the left column and extracts matching text from the selected message.
+              <strong>Extract the search term</strong>. The boxes you check here
+              tell QuickFolders where to look in the current email. It applies
+              your pattern (wildcard or regular expression) and uses the matching
+              text as the search term.
             </li>
             <li id="findRelatedFilterStep"
               class="related-hover-trigger related-hover-area" tabindex="0">
-              <strong>Filter the current folder.</strong> QuickFolders puts the
-              extracted text into Thunderbird&rsquo;s Quick Filter search box.
-              In each message, Thunderbird looks for that text in the parts you
-              checked in the right column.
+              <strong>Filter the current folder</strong>. Click
+              <kbd class="keystroke">Find related mails</kbd> to put the
+              extracted text into Thunderbird&rsquo;s Quick Filter. Thunderbird
+              looks for that text in the fields you’ve checked here.
             </li>
           </ol>
           <p id="findRelatedPatternHelp"

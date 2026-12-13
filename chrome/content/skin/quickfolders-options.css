@@ -924,13 +924,13 @@ input[type="checkbox"] {
 
 .findRelatedGlobalOptions {
   --border-color: color-mix(in srgb, currentColor 32%, transparent);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--qf-settings-checkbox-row-gap) 1.5em;
   margin-block-start: 1em;
   margin-inline: 0;
   padding: 0.4em 0.75em 0.65em;
-
-  label + label {
-    margin-block-start: var(--qf-settings-checkbox-row-gap);
-  }
 }
 
 .findRelatedLayout .sectionlegend {
@@ -944,8 +944,90 @@ input[type="checkbox"] {
   align-items: center;
 }
 
+.findRelatedHelpDivider {
+  margin-block: 1.15em 0.9em;
+  /* Extend past the section padding and settings panel margin. */
+  margin-inline: calc(-12px - 1em);
+}
+.findRelatedHelp {
+  line-height: 1.5;
+}
+.findRelatedHelpHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.15em 1em;
+  margin-block-end: 0.3em;
+}
+.findRelatedHelp h2 {
+  margin-block: 0;
+  font-size: 1em;
+}
+.findRelatedHelpHint {
+  color: light-dark(#4b5870, #aebdd1);
+  font-size: 0.85em;
+}
+.findRelatedHelp kbd.keystroke {
+  padding: 0.05em 0.35em;
+  border: 1px solid var(--qf-settings-control-border);
+  border-radius: 0.3em;
+  background-color: var(--button-background-color, light-dark(#ededf0, #34353d));
+  color: var(--button-text-color, inherit);
+  box-shadow: 0 1px 0 var(--qf-settings-control-border);
+  font: inherit;
+  white-space: nowrap;
+}
+#findRelatedFilterStep kbd.keystroke::before {
+  content: "";
+  display: inline-block;
+  inline-size: 1em;
+  block-size: 1em;
+  margin-inline-end: 0.3em;
+  vertical-align: -0.15em;
+  background: url("ico/wildcard_filters.svg") center / contain no-repeat;
+  -moz-context-properties: fill;
+  fill: currentColor;
+}
+.findRelatedHelp ol {
+  margin-block: 0 0.55em;
+  padding-inline-start: 1.5em;
+}
+.findRelatedHelp .related-hover-trigger {
+  width: fit-content;
+}
+.findRelatedHelp li + li {
+  margin-block-start: 0.2em;
+}
+#QuickFolders-Options-findRelated:has(#findRelatedExtractStep:is(:hover, :focus-visible))
+  #searchSelectedFields,
+#QuickFolders-Options-findRelated:has(#findRelatedFilterStep:is(:hover, :focus-visible))
+  #searchCriteriaFields,
+#QuickFolders-Options-findRelated:has(#findRelatedPatternHelp:is(:hover, :focus-visible))
+  #findRelatedPatternRow,
+#QuickFolders-Options-findRelated:has(#findRelatedGroupHelp:is(:hover, :focus-visible))
+  #findRelatedGroupRow,
+#QuickFolders-Options-findRelated:has(#selectFieldsDesc:hover) #findRelatedExtractStep,
+#QuickFolders-Options-findRelated:has(#searchCritDesc:hover) #findRelatedFilterStep,
+#QuickFolders-Options-findRelated:has(#findRelatedPatternRow > label:hover)
+  #findRelatedPatternHelp,
+#QuickFolders-Options-findRelated:has(#findRelatedGroupRow > label:hover)
+  #findRelatedGroupHelp {
+  --related-hover-active: var(--related-hover-color);
+}
+.findRelatedHelp p {
+  margin-block: 0 0.4em;
+}
+
+#QuickFolders-Panels:has(> #QuickFolders-Options-findRelated.active) + hr {
+  display: none;
+}
 
 @media (max-width: 56rem) {
+  .findRelatedGlobalOptions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   html:root {
     font-size: calc(var(--font-size-root, 15px) * 0.85);
   }

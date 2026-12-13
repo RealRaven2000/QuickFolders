@@ -228,11 +228,32 @@
   "findRelated.entries": {
     "message": "Wzorce wyszukiwania"
   },
+  "findRelated.help.extract": {
+    "message": "**Wyodrębnij szukany tekst**. Zaznaczone tutaj pola określają, w których częściach bieżącej wiadomości QuickFolders ma szukać. QuickFolders stosuje Twój wzorzec (ze znakami wieloznacznymi lub wyrażenie regularne) i używa pasującego tekstu jako szukanego terminu."
+  },
+  "findRelated.help.filter": {
+    "message": "**Filtruj bieżący folder**. Kliknij [[{+findRelated.btn.label}]], aby przekazać wyodrębniony tekst do szybkiego filtra Thunderbirda. Thunderbird szuka tego tekstu w zaznaczonych tutaj polach."
+  },
+  "findRelated.help.hint": {
+    "message": "Najedź kursorem na tekst pomocy lub etykietę pola, aby zobaczyć, które elementy do siebie pasują."
+  },
+  "findRelated.help.regex": {
+    "message": "Utwórz wzorzec wyszukiwania za pomocą wyrażenia regularnego. Użyj przycisku z ołówkiem 🖉, aby wypróbować wzorzec w regex101, lub poproś asystenta AI o pomoc w jego napisaniu."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "W polu **Grupa wyszukiwania** wpisz numer grupy przechwytującej, aby użyć tylko przechwyconej części. Pozostaw 0, aby użyć pełnego dopasowania."
+  },
+  "findRelated.help.title": {
+    "message": "Jak działa funkcja „Znajdź powiązane maile”"
+  },
   "findRelated.menu.configure": {
     "message": "Skonfiguruj wzorce wyszukiwania…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "Przycisk 'Przejdź do następnego e-maila' usuwa bieżące wyszukiwanie."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "Zachowuj ręcznie zmieniony tekst w szybkim filtrze"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Usuń znaki interpunkcyjne i symbole z wyodrębnionych terminów wyszukiwania"
@@ -477,6 +498,12 @@
   },
   "ongoing-work.order": {
     "message": "Licencję możesz zamówić w dowolnym momencie bezpośrednio w ustawieniach QuickFolders na stronie Licencja."
+  },
+  "preview.hide": {
+    "message": "Ukryj podgląd"
+  },
+  "preview.show": {
+    "message": "Pokaż podgląd"
   },
   "preview": {
     "message": "Tryb podglądu"

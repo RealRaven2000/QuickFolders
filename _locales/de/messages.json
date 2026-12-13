@@ -229,11 +229,32 @@
   "findRelated.entries": {
     "message": "Suchmuster"
   },
+  "findRelated.help.extract": {
+    "message": "**Suchbegriff ermitteln**. QuickFolders verwendet Ihr Suchmuster (mit Platzhaltern oder als regulärer Ausdruck), um aus den hier aktivierten Feldern passenden Text der markierten E-Mail zu übernehmen."
+  },
+  "findRelated.help.filter": {
+    "message": "**Aktuellen Ordner filtern**. Klicken Sie auf [[{+findRelated.btn.label}]], um den gefundenen Text in den Thunderbird-Schnellfilter zu übernehmen. Thunderbird sucht in den hier aktivierten Feldern nach diesem Text."
+  },
+  "findRelated.help.hint": {
+    "message": "Bewegen Sie den Mauszeiger über den Hilfetext oder eine Beschriftung, um zu sehen, was zusammengehört."
+  },
+  "findRelated.help.regex": {
+    "message": "Erstellen Sie ein Suchmuster mit regulären Ausdrücken. Testen Sie Ihr Muster mit der 🖉 Stift-Schaltfläche auf regex101 oder lassen Sie sich beim Schreiben von einem KI-Assistenten helfen."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "Geben Sie unter **Suchgruppe** die Nummer der gewünschten Erfassungsgruppe ein. Mit 0 verwendet QuickFolders die vollständige Übereinstimmung."
+  },
+  "findRelated.help.title": {
+    "message": "So funktioniert „Verwandte E-Mails finden“"
+  },
   "findRelated.menu.configure": {
     "message": "Suchmuster konfigurieren…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "Die Schaltfläche 'Gehe zur nächsten E-Mail' löscht die vorherige Suche."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "Manuell bearbeiteten Text im Schnellfilter beibehalten"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Satzzeichen und Symbole aus den extrahierten Suchbegriffen entfernen"
@@ -481,6 +502,12 @@
   },
   "ongoing-work.order": {
     "message": "Eine Lizenz kann jederzeit direkt über die QuickFolders-Einstellungen auf der Lizenz-Seite erworben werden."
+  },
+  "preview.hide": {
+    "message": "Vorschau ausblenden"
+  },
+  "preview.show": {
+    "message": "Vorschau einblenden"
   },
   "preview": {
     "message": "Vorschau-Modus"

@@ -235,11 +235,32 @@
   "findRelated.entries": {
     "message": "Søkemønstre"
   },
+  "findRelated.help.extract": {
+    "message": "**Hent ut søkeordet**. Avkryssingsboksene du merker her, forteller QuickFolders hvilke deler av den gjeldende e-posten det skal lete i. QuickFolders søker med mønsteret ditt (med jokertegn eller et regulært uttrykk) og gjør treffet til søkeordet."
+  },
+  "findRelated.help.filter": {
+    "message": "**Filtrer den gjeldende mappen**. Klikk på [[{+findRelated.btn.label}]] for å sette inn teksten i hurtigfilteret i Thunderbird. Thunderbird leter etter teksten i feltene du har merket her."
+  },
+  "findRelated.help.hint": {
+    "message": "Hold musepekeren over hjelpeteksten eller en feltetikett for å se hva som hører sammen."
+  },
+  "findRelated.help.regex": {
+    "message": "Lag et søkemønster med et regulært uttrykk. Bruk blyantknappen 🖉 for å prøve mønsteret på regex101, eller be en KI-assistent om hjelp til å skrive det."
+  },
+  "findRelated.help.searchGroup": {
+    "message": "Oppgi nummeret til en fangstgruppe i **Søkegruppe** for å bruke bare den delen av treffet. La verdien stå på 0 for å bruke hele treffet."
+  },
+  "findRelated.help.title": {
+    "message": "Slik fungerer «Finn relaterte e-poster»"
+  },
   "findRelated.menu.configure": {
     "message": "Konfigurer søkemønstre…"
   },
   "findRelated.options.goNextResetsSearch": {
     "message": "Knappen 'Gå til neste e-post' tilbakestiller forrige søk."
+  },
+  "findRelated.options.keepEditedQuickFilterText": {
+    "message": "Behold manuelt redigert tekst i hurtigfilteret"
   },
   "findRelated.options.stripSpecialCharacters": {
     "message": "Fjern tegnsetting og symboler fra de uttrukne søkeordene"
@@ -487,6 +508,12 @@
   },
   "ongoing-work.order": {
     "message": "Du kan bestille lisens når som helst direkte fra QuickFolders-innstillingene på lisenssiden."
+  },
+  "preview.hide": {
+    "message": "Skjul forhåndsvisning"
+  },
+  "preview.show": {
+    "message": "Vis forhåndsvisning"
   },
   "preview": {
     "message": "Forhåndsvisningsmodus"

@@ -115,6 +115,10 @@ var Utilities = class extends ExtensionCommon.ExtensionAPI {
   
   getAPI(context) {    
     let self = this;
+    const getQuickFilterSearchBox = (tabId) => {
+      const { nativeTab } = context.extension.tabManager.get(tabId);
+      return nativeTab.chromeBrowser?.contentDocument?.getElementById("qfb-qs-textbox");
+    };
     const folderPasteSessions = new Map();
     const cloneFolders = entries => JSON.parse(JSON.stringify(entries));
     const renderFolderPreview = (win, entries, inOptions = true) => {
@@ -155,6 +159,12 @@ var Utilities = class extends ExtensionCommon.ExtensionAPI {
 
     return {
       Utilities: {
+        async getQuickFilterSearchText(tabId) {
+          return getQuickFilterSearchBox(tabId)?.value ?? "";
+        },
+        async blurQuickFilterSearch(tabId) {
+          getQuickFilterSearchBox(tabId)?.shadowRoot?.activeElement?.blur();
+        },
         async folderPaste(action, windowId, entries) {
           if (action === "begin") {
             const settingsWindow = context.extension.windowManager.get(windowId, context).window;
@@ -500,7 +510,18 @@ var Utilities = class extends ExtensionCommon.ExtensionAPI {
         },
 
         // simplified function to toggle QF toolbar when settings tab is shown
-        displayMainToolbar: function (visible, inOptions = false) {
+        displayMainToolbar: function (visible, inOptions = false, settingsTab = null) {
+          if (settingsTab && inOptions) {
+            const win = context.extension.windowManager.get(settingsTab.windowId, context).window;
+            const { nativeTab } = context.extension.tabManager.get(settingsTab.id);
+            const url = nativeTab.browser?.currentURI?.spec;
+            const qf = win.QuickFolders;
+            if (qf && win.gTabmail?.currentTabInfo === nativeTab && url &&
+                qf.Util.getBaseURI(url) === settingsTab.url) {
+              qf.Interface.showSettingsPreview(nativeTab, settingsTab.url, visible);
+            }
+            return;
+          }
           const win = Services.wm.getMostRecentWindow("mail:3pane");
           win.QuickFolders.Interface.toggleToolbar({
             forceVisible: visible,

@@ -69,7 +69,12 @@ async function onLoad(activatedWhileWindowOpen) {
             <toolbarbutton id="QuickFolders-title-label" 
               label="__MSG_qf.label.quickfolders__" 
               tabindex="0"/>
-            <span id="QuickFolders-PreviewToolbar" visible="false" collapsed="true">(__MSG_preview__)</span>
+            <span id="QuickFolders-PreviewToolbar" visible="false" collapsed="true" hidden="true" tabindex="-1">
+              <html:button id="QuickFolders-HidePreview" class="quickFolders-preview-toggle"
+                type="button" aria-controls="QuickFolders-Toolbar" aria-expanded="true">
+                __MSG_preview.hide__
+              </html:button>
+            </span>
           </vbox>
         </div>
         
@@ -292,9 +297,22 @@ async function onLoad(activatedWhileWindowOpen) {
           </box>
         </vbox>
       </toolbar>
+      <html:button id="QuickFolders-ShowPreview" class="quickFolders-preview-toggle"
+        type="button" hidden="true" aria-controls="QuickFolders-Toolbar" aria-expanded="false">
+        __MSG_preview.show__
+      </html:button>
     </vbox>
   </toolbox>
   `);
+
+  document.getElementById("QuickFolders-HidePreview").addEventListener("click", (event) => {
+    event.stopPropagation();
+    window.QuickFolders.Interface.setSettingsPreviewHidden(true);
+  });
+  document.getElementById("QuickFolders-ShowPreview").addEventListener("click", (event) => {
+    event.stopPropagation();
+    window.QuickFolders.Interface.setSettingsPreviewHidden(false);
+  });
 
   // The static toolbar is safe to show while storage starts. Do not inject or
   // initialize any functional UI until both preference caches are available.

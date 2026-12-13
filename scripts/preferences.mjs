@@ -89,6 +89,7 @@ export const Preferences = {
     "findRelated.searchCriteria": '["subject","sender","recipients"]',
     "findRelated.lastSearchVal": "",
     "findRelated.behavior.goNextResetsSearch": false,
+    "findRelated.behavior.keepEditedQuickFilterText": true,
     "findRelated.behavior.selectPrevious": false,
     "findRelated.behavior.stripSpecialCharacters": false,
     "findRelated.lastIdx": -1,

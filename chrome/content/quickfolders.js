@@ -386,9 +386,18 @@ var { MailServices } = ChromeUtils.importESModule("resource:///modules/MailServi
     ## [issue 724] Fixed contextual Search Messages opening an empty window in Thunderbird 160.
     ## [issue 722] Keep Current Folder Toolbar visibility controls synchronized. Make the main-menu command a show/hide toggle, and clarify that the Advanced setting controls startup visibility while applying changes immediately.
 
-  6.19.1 QuickFolders Pro - WIP
+  6.19.1 QuickFolders Pro - 10/12/2026
     ## [issue 728] Fixed: Dragging messages to a QuickFolders tab fails in Thunderbird 162.0
     ## Pass the target window to getCurrentSession() so Thunderbird resolves the drag session for that window.
+
+  6.20 QuickFolders Pro - WIP
+    ## [issue 729] Fixed and renamed the IMAP Download Folder command.
+       Download missing message bodies for offline use in the folder whose menu was opened.
+    ## [issue 731] Converted quickMove to new folder to html, added optional category picker
+    ## [issue 733] Find Related mail options for dealing with punctuation
+    ## [issue 732] Added interactive help and an option to preserve edited Quick Filter text.
+    ## [issue 734] Restored Settings styling after Thunderbird 162 restricted built-in stylesheets.
+    ## Added a switch to hide the QuickFolders toolbar on the settings tab
 
 
 	TO DO next

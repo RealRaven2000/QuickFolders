@@ -299,37 +299,68 @@
     </li>
     
     -->
+    <li id="6.20">
+      <a name="6.19.2">&nbsp;</a>
+      <h4>QuickFolders Version 6.20 - WIP</h4>
+      <p>
+        <strong>QuickFolders 6.20 fixes regressions caused by recent
+        Thunderbird changes.</strong> Its main focus is restoring the layout
+        of the QuickFolders Settings tab in
+        Thunderbird 162 and 163. This update improves responsiveness for
+        smaller screens and adds new search options and interactive help to
+        <em>Find related mails</em>.
+      </p>
+      <ul>
+        <li>
+          QuickFolders is compatible with Thunderbird 163. The Settings
+          tab uses its own theme-aware styling after Thunderbird 162
+          restricted access to shared <code>chrome://</code> stylesheets.
+          <a href="https://github.com/RealRaven2000/QuickFolders/issues/734">
+            [issue 734]</a>
+        </li>
+        <li>
+          When you create a folder with quickMove and add it as a
+          QuickFolders tab, you can choose the tab's category and keep
+          your current category selected. quickMove also removes duplicate
+          <strong>Create subfolder</strong> suggestions for the same destination.
+          <a href="https://github.com/RealRaven2000/QuickFolders/issues/731">
+            [issue 731]</a>
+        </li>
+        <li>
+          Fixed <strong>Download Folder</strong> for IMAP folders. It downloads
+          missing message bodies for offline use in the selected folder.
+          <a href="https://github.com/RealRaven2000/QuickFolders/issues/729">
+            [issue 729]</a>
+        </li>
+      </ul>
+      <h4 class="inList">Improvements: <em>Find related mails</em></h4>
+      <ul>
+        <li>
+          Added interactive help, with tips for patterns and capture groups.
+          <a href="https://github.com/RealRaven2000/QuickFolders/issues/732">
+            [issue 732]</a>
+        </li>
+        <li>
+          Added options to remove punctuation from extracted search terms
+          and preserve punctuation in individual capture groups.
+          <a href="https://github.com/RealRaven2000/QuickFolders/issues/733">
+            [issue 733]</a>
+        </li>
+        <li>
+          Find related mails preserves manually edited Quick Filter text by
+          default. You can turn this off in Global options.
+        </li>
+      </ul>
+    </li>
 		<a name="latest">&nbsp;</a>
 		<a name="6.19">&nbsp;</a>
 		<a name="6.19.1">&nbsp;</a>
-		<a name="6.19.2">&nbsp;</a>
 		<li>
 			<h4>
 				<a href="https://addons.thunderbird.net/en-US/thunderbird/addon/quickfolders-tabbed-folders/versions/#version-6.19.1">
 					Version 6.19.1 - 10/12/2026
 				</a>
 			</h4>
-			<ul>
-				<h4 id="6.19.2" class="inList">Maintenance Version 6.19.2 - WIP</h4>
-				<li>
-					Fixed the menu command <i>Download Folder</i> for IMAP folders. It downloads
-					missing message bodies for offline use in the folder whose menu you
-					opened.
-					<a href="https://github.com/RealRaven2000/QuickFolders/issues/729">
-						[issue 729]</a>
-				</li>
-				<li>
-					quickMove now uses an HTML dialog to create folders and lets you choose
-					a category when you also create a QuickFolders tab. It waits for
-					Thunderbird's MailExtension API to create the folder and verifies the
-					destination before moving or copying messages. If a folder and its
-					QuickFolders tab both match, quickMove shows one
-					<strong>Create subfolder</strong> suggestion.
-					<a href="https://github.com/RealRaven2000/QuickFolders/issues/731">
-						[issue 731]</a>
-				</li>
-			</ul>
-
 		  <ul>
 				<h4 class="inList">Maintenance Version 6.19.1</h4>
 				<li>

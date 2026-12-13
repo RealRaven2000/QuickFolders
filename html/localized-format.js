@@ -1,6 +1,6 @@
 /* Shared localized markup formatter for extension HTML pages. */
 /* globals getSaleEndLabel */
-/* exported formatAll, parseHTMLFragment */
+/* exported formatAll, parseHTMLFragment, replaceNested */
 "use strict";
 
 /**
@@ -22,10 +22,7 @@ function replaceNested(text) {
     let changed = false;
 
     result = result.replace(/\{\+([\w.]+)\}/g, (_, id) => {
-      // replace is streaming results from 1st capturing group:
-      // (fullMatch, group1, index, originalString)
       const replacement = messenger.i18n.getMessage(id) || `{+${id}}`;
-      console.log("replaceNested callback called:", { id, replacement });
       if (replacement !== `{+${id}}`) {
         changed = true;
       }
@@ -71,28 +68,45 @@ function specialAttributes(str, content) {
 }
 
 // eslint-disable-next-line no-unused-vars
-function formatAll(txt) {
-  let localizedMsg = replaceNested(txt)
-    .replace(/<(.*?)>/g, "<span class='htmltag'>&lt;$1&gt;</span>")
+function formatAll(txt, { escapeHtml = false } = {}) {
+  if (!txt) {
+    return "";
+  }
+  let localizedMsg = replaceNested(txt);
+  if (escapeHtml) {
+    localizedMsg = localizedMsg.replace(/<(.*?)>/g, "<span class='htmltag'>&lt;$1&gt;</span>");
+  }
+
+  const salesEnd = localizedMsg.includes("{salesEnd}") && typeof getSaleEndLabel === "function"
+    ? getSaleEndLabel()
+    : "";
+
+  return localizedMsg
     .replace(
       // eslint-disable-next-line no-useless-escape
       /\{support(?: ([\w\-]+))?\}/g,
       (dummy, topic) => `<a class='contactsupport' data-topic='${topic || ""}' href='#'>`
     )
-    .replace(/\{\/support\}/g, "</a>");
-
-  let salesEnd = "";
-  if (typeof getSaleEndLabel === "function") {
-    salesEnd = getSaleEndLabel();
-  }
-
-  // added simple <tag> support
-  return localizedMsg
-    .replace(/\{L(?:\s+([^}]+))?\}/g, (_, attrs) => {
+    .replace(/\{\/support\}/g, "</a>")
+    // "switchtorelease" article link to be replaced with future announcement of compatibility for experimental Add-ons (RC only)
+    // future: add "switchtoESR" link (once official announcement is made)
+    .replace(
+      /\{a (?:release|switchtorelease)\}/g,
+      "<a href='https://blog.thunderbird.net/2025/03/thunderbird-release-channel-update/'>"
+    )
+    .replace(
+      /\{a compatCheck\}/g,
+      "<a href='https://addons.thunderbird.net/thunderbird/addon/addon-compatibility-check/' class='native'>"
+    )
+    .replace(
+      /\{a apiwork\}/g,
+      "<a href='https://blog.thunderbird.net/2026/03/thunderbird-monthly-development-digest-march-2026/'>"
+    )
+    .replace(/\{L(?:\s+([^}]+))?\}/gi, (_, attrs) => {
       // attrs will be undefined if no class specified
       return attrs ? `<li ${attrs}>` : "<li>";
     })
-    .replace(/\{\/L\}/g, "</li>")
+    .replace(/\{\/L\}/gi, "</li>")
     .replace(/\{salesEnd\}/g, salesEnd)
     .replace(/\{h3\}/g, "<h3>")
     .replace(/\{\/h3\}/g, "</h3>")
@@ -105,15 +119,15 @@ function formatAll(txt) {
     .replace(/\{hr\}/g, "<hr>")
     .replace(/\{pre\}/g, "<pre>")
     .replace(/\{preEnd\}/g, "</pre>")
-    .replace(/\{i\}/g, "<i>")
-    .replace(/\{\/i\}/g, "</i>")
+    .replace(/\{(?:i|italic)\}/g, "<i>")
+    .replace(/\{\/(?:i|italic)\}/g, "</i>")
     .replace(/\{emph\}/g, "<span class='important'>")
     .replace(/\{\/emph\}/g, "</span>")
     .replace(/\{\{(%.*?%)\}\}/g, "<code>$1</code>")
     .replace(/\{\{(.*?)\}\}/g, "<code param>$1</code>")
-    .replace(/\{U\}/g, "<ul>")
-    .replace(/\{\/U\}/g, "</ul>")
-    .replace(/\{P(?:\s+([^}]+))?\}/g, (_, attrs) => {
+    .replace(/\{U\}/gi, "<ul>")
+    .replace(/\{\/U\}/gi, "</ul>")
+    .replace(/\{P(?:\s+([^}]+))?\}/gi, (_, attrs) => {
       // attrs will be undefined if no class specified
       return attrs ? `<p ${attrs}>` : "<p>";
     })
@@ -125,19 +139,20 @@ function formatAll(txt) {
       /\{AcompatCheck\}/g,
       "<a href='https://addons.thunderbird.net/thunderbird/addon/addon-compatibility-check/' class='native'>"
     )
-    .replace("$news.minimal$", messenger.i18n.getMessage("news.minimal"))
+    .replace("$news.minimal$", () => messenger.i18n.getMessage("news.minimal"))
     .replace(/\{\/A\}/g, "</a>")
-    .replace(/\{\/P\}/g, "</p>")
+    .replace(/\{\/P\}/gi, "</p>")
     .replace(/\{aSnippets\}/g, "<a class='snippets-settings' href='#'>")
     .replace(/\{a ([^}]+?)\}/g, "<a $1>")
     .replace(/\{\/a\}/gi, "</a>")
-    .replace(/\{br\}/g, "<br>")
+    .replace(/\{br\}/gi, "<br>")
     .replace(/\{sect\}/g, "</ul> <h3 class='section'>")
     .replace(/\{\/sect\}/g, "</h3> <ul>")
     .replace(/\[issue (\d*)\]/g, "<a class='issue' no='$1' href='#'>[issue $1]</a>")
     .replace(/\[Bugzilla (\d*)\]/g, "<a class='bugzilla' no='$1' href='#'>[Bugzilla $1]</a>")
-    .replace(/\[(.)\]/g, "<code class='keystroke'>$1</code>") // single keys [A] [1]
-    .replace(/\[\[([^\]]+)\]\]/g, "<code class='keystroke'>$1</code>"); // larger keys [[Cancel]] [[Ctrl]]
+    .replace(/\[\[([^\]]+)\]\]/g, "<code class='keystroke'>$1</code>")
+    .replace(/\[(.|F\d*|CTRL|ALT)\]/g, "<code class='keystroke'>$1</code>")
+    .replace(/\{code\}(.*?)\{\/code\}/g, "<code>$1</code>");
   // DANGEROUS .replaceAll("''", '"');
   // {sect}Section title{/sect} starts a new section and list.
 }

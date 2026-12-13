@@ -162,7 +162,8 @@ addEventListener("load", async (_event) => {
 
   let whatsNewLst = document.getElementById("whatsNewList");
   if (whatsNewLst) {
-    insertHtmlSafely(whatsNewLst, formatAll(messenger.i18n.getMessage("whats-new-list")), true);
+    const changes = messenger.i18n.getMessage("whats-new-list");
+    insertHtmlSafely(whatsNewLst, formatAll(`{U}${changes}{/U}`), true);
   }
 
   const newsSection = document.getElementById("newsSection");

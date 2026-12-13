@@ -147,6 +147,18 @@ canvas[collapsed=true] {
   background-color: transparent;
 }
 
+#whatsNewList {
+  background-color: transparent;
+}
+
+#whatsNewList h3.section {
+  background-color: transparent;
+  color: #8ade29 !important;
+  font: 600 0.9em/1.4 "Segoe UI", Arial, sans-serif;
+  margin-block: 1.15em 0.6em;
+  text-shadow: none;
+}
+
 #changesList ul hr {
   color: lightyellow !important;
 }

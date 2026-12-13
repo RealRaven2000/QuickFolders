@@ -10,7 +10,8 @@ END LICENSE BLOCK */
 /*
   globals
     SALE_END_DATE,
-    formatAll
+    formatAll,
+    parseHTMLFragment
 */
 
 
@@ -67,20 +68,6 @@ async function insertLocalizedMessage(element, rawMessage) {
     console.error("Failed to parse localized message:", ex);
     element.textContent = rawMessage; // Fallback: insert raw text only
   }
-}
-
-// replace unsafe innerHTML injections
-// note: this will add closing tags and other markup ,e.g. <tr> or <table>
-function parseHTMLFragment(htmlString) {
-  const parser = new DOMParser();
-  const doc = parser.parseFromString(htmlString, "text/html");
-
-  // Spread childNodes to an array to avoid live list mutation issues
-  const nodes = [...doc.body.childNodes];
-  const fragment = document.createDocumentFragment();
-  // appendChild moves nodes from doc.body to fragment (not cloned)
-  nodes.forEach((node) => fragment.appendChild(node));
-  return fragment;
 }
 
 // copy a html structure into [multiple] elements

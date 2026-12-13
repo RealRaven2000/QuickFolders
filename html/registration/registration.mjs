@@ -281,7 +281,9 @@ document.querySelectorAll(".purchase").forEach((button) => {
       if (opened) {
         const guidance = document.createElement("p");
         guidance.className = "checkout-guidance";
-        guidance.appendChild(parseHTMLFragment(formatAll(message("checkout.guidance"))));
+        guidance.appendChild(parseHTMLFragment(
+          formatAll(message("checkout.guidance"), { escapeHtml: true })
+        ));
         noticeContent.appendChild(guidance);
       }
       feedback.hidden = true;

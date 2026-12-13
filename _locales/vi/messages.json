@@ -204,8 +204,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "Nút 'Chuyển đến email tiếp theo' sẽ xóa tìm kiếm hiện tại."
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "Xóa dấu câu và ký hiệu khỏi các cụm từ tìm kiếm đã trích xuất"
+  },
   "findRelated.options.title": {
-    "message": "Tùy chọn"
+    "message": "Tùy chọn chung"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "Giữ dấu câu trong các nhóm bắt"
   },
   "findRelated.prompt.enterPattern": {
     "message": "Để sử dụng tính năng này, hãy thiết lập ít nhất một mẫu tìm kiếm."

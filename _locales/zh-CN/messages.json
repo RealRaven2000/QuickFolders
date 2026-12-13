@@ -238,8 +238,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "'前往下一个邮件'按钮会清除当前搜索。"
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "移除提取出的搜索词中的标点和符号"
+  },
   "findRelated.options.title": {
-    "message": "选项"
+    "message": "全局选项"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "保留捕获组中的标点符号"
   },
   "findRelated.prompt.enterPattern": {
     "message": "要使用此功能，您只需设置至少一个搜索模式。"

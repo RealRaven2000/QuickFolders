@@ -74,7 +74,10 @@
 
         <fieldset class="hbox multiCol keyboard-shortcuts">
           <legend>__MSG_qf.label.keyboard__</legend>
-          <label class="keynote">__MSG_keyshortcuts.news__ <button class="helpLink" id="tbkeys"></button></label>
+          <label class="keynote">__MSG_keyshortcuts.news__
+            <button type="button" class="helpLink settingsAction settingsIconAction"
+              id="tbkeys"></button>
+          </label>
           <div class="vbox">
             <label><input type="checkbox" 
               data-pref-name="useKeyboardShortcuts"
@@ -131,7 +134,9 @@
               instantApply="true" 
               >__MSG_qf.checkbox.showCountInSubFolders__</label>
             <div class="hbox" pack="end">
-              <button id="btnConfigureTooltips">__MSG_qf.button.configureTooltips__</button>
+              <button type="button" class="settingsAction" id="btnConfigureTooltips">
+                __MSG_qf.button.configureTooltips__
+              </button>
             </div>
           </div>
         </fieldset>
@@ -373,15 +378,19 @@
             <div class="hbox align_center" flex="1" id="currentFolderStyle">
               <input type="text" autocomplete="off" id="currentFolderBackground" preference="qfpa-CurrentFolder-Background"
                 data-pref-name="currentFolderBar.background" />
-              <select id="QuickFolders-CurrentFolder-Background-Select">
+              <div class="currentFolderBackgroundActions">
+                <select id="QuickFolders-CurrentFolder-Background-Select">
                   <!-- list order must correspond with BGCHOICE enum -->
                   <option value="default">__MSG_qf.currentFolderBackground.default__</option>
                   <option value="dark">__MSG_qf.currentFolderBackground.dark__</option>
                   <option value="translucent">__MSG_qf.currentFolderBackground.translucent__</option>
                   <option value="custom">__MSG_qf.currentFolderBackground.custom__</option>
                   <option value="lightweight">__MSG_qf.currentFolderBackground.lightweight__</option>
-              </select>
-              <button class="narrow" id="applyCurrentBackground">__MSG_qf.button.currentFolderBackground.set__</button>
+                </select>
+                <button class="narrow settingsAction" id="applyCurrentBackground">
+                  __MSG_qf.button.currentFolderBackground.set__
+                </button>
+              </div>
             </div>
             <div class="hbox align_center" flex="1">
               <label><input type="checkbox"
@@ -509,8 +518,10 @@
           </span>
           <label for="initdelay" style="vertical-align:baseline;border: 1px gray dotted;padding:0px 5px;">__MSG_qf.label.initdelay__</label>
           <input type="text" autocomplete="off" autocomplete="off" id="initdelay" preference="QuickFolders-init-delay" data-pref-name="initDelay" />
-          <button id="copyFolders" tooltiptext="__MSG_qf.copyfolders.tooltip__" class="iconButton">__MSG_qf.copyfolders__</button>
-          <button id="pasteFolders" tooltiptext="__MSG_qf.pastefolders.tooltip__"  class="iconButton">__MSG_qf.pastefolders__</button>
+          <button id="copyFolders" class="iconButton settingsAction"
+            tooltiptext="__MSG_qf.copyfolders.tooltip__">__MSG_qf.copyfolders__</button>
+          <button id="pasteFolders" class="iconButton settingsAction"
+            tooltiptext="__MSG_qf.pastefolders.tooltip__">__MSG_qf.pastefolders__</button>
         </div>
       </section>
 
@@ -600,7 +611,9 @@
                   data-pref-name="style.corners.customizedBottomRadiusN" />
               </label>
               <label class="pixelAppendix">px</label>
-              <button id="btnDefaultRadius">__MSG_qf.button.default__</button>
+              <button id="btnDefaultRadius" class="settingsAction">
+                __MSG_qf.button.default__
+              </button>
             </div>
           </div>
         </fieldset>
@@ -620,7 +633,7 @@
                   class="num1digit" preference="qfpl-ToolbarBottom"
                   data-pref-name="style.Toolbar.bottomLineWidth" >
               </label>
-              <label value="px" />
+              <label>px</label>
             </div>
             <div class="hbox align_center">
               <label 
@@ -658,7 +671,7 @@
                 <!-- pretend toolbar -->
                 <div class="hbox" style="margin-top: .2em;" id="qf-StandardColors" lwtheme-image="true">
                   <div class="vbox">
-                    <div class="hbox align_center">
+                    <div class="grid-container tabColorPickerRow">
                       <label id="inactivetabs-label" class="qfTabPreview" stylePrefKey="InactiveTab"
                         tooltiptext="__MSG_qf.label.UncoloredTab.tooltip__"
                         context="QuickFolders-Options-PalettePopup" tabindex="0">__MSG_qf.label.UncoloredTab__</label>
@@ -677,7 +690,7 @@
                       </select>
                     </div>
                     <span class="separator thin"> </span>
-                    <div class="hbox align_center">
+                    <div class="hbox align_center tabColorPaletteRow">
                       <br class="spacer" flex="1">
                       <label id="coloredtabs-label" tabindex="0"
                         tooltiptext="__MSG_qf.label.ColoredTabPalette.tooltip__" stylePrefKey="ColoredTab"
@@ -716,7 +729,7 @@
                   </div>
                 </div>
                 <span class="separator thin"> </span>
-                <div class="hbox">
+                <div class="hbox tabColorEffects">
                   <label><input type="checkbox" id="qf-options-shadow" preference="qfpl-Shadows"
                     data-pref-name="buttonShadows">__MSG_qf.checkbox.shadows__</label>
                   <label><input type="checkbox" id="buttonTransparency"
@@ -724,7 +737,6 @@
                     data-pref-name="transparentButtons">__MSG_qf.checkbox.transparent__</label>
                 </div>
               </div>
-              <br class="spacer">
               <div class="vbox" id="qf-stateColors">
 
 
@@ -795,7 +807,9 @@
                 <span class="separator thin"> </span>
                 
                 <div class="hbox" id="qf-stateColors-defaultButton" pack="end">
-                  <button id="defaultColors">__MSG_qf.button.defaultcolors__</button>
+                  <button id="defaultColors" class="settingsAction">
+                    __MSG_qf.button.defaultcolors__
+                  </button>
                 </div>
               </div>
             </div>
@@ -805,60 +819,99 @@
       </section>
       
       <section id="QuickFolders-Options-findRelated" orient="vertical">
-        <div class="description hbox" id="mail-description" aria-labelledby="mail-description">
-          <p style="display:inline;" tabindex="0">__MSG_findRelated.btn.tooltip__</p>
-          <button class="findRelatedSite" 
-          title="more info on our support site (English)"></button></div>
-        <hr>
-        <div class="hbox">
-          <div class="vbox">
-            <label class="sectionlegend" for="findRelatedList">__MSG_findRelated.entries__</label>
-            <select id="findRelatedList" size="6" style="field-sizing: content; min-height: 6em; max-height: 12em;">
-            </select>
+        <div class="description findRelatedIntro" id="mail-description">
+          <p tabindex="0">
+            __MSG_findRelated.btn.tooltip__
+          </p>
+          <button type="button" class="findRelatedSite settingsAction settingsIconAction"
+            title="more info on our support site (English)"></button>
+        </div>
+        <div class="findRelatedLayout">
+          <div class="findRelatedPatterns">
+            <label class="sectionlegend" for="findRelatedList">
+              __MSG_findRelated.entries__
+            </label>
+            <select id="findRelatedList" size="6"></select>
           </div>
-          <div class="vbox">
-            <button id="updateFindRelated">__MSG_findRelated.btnUpdate__</button>
-            <button id="addFindRelated">__MSG_findRelated.btnAdd__</button>
-            <button id="deleteFindRelated">__MSG_findRelated.btnDelete__</button>
+          <div class="findRelatedActions">
+            <button type="button" class="settingsAction" id="updateFindRelated">
+              __MSG_findRelated.btnUpdate__
+            </button>
+            <button type="button" class="settingsAction" id="addFindRelated">
+              __MSG_findRelated.btnAdd__
+            </button>
+            <button type="button" class="settingsAction" id="deleteFindRelated">
+              __MSG_findRelated.btnDelete__
+            </button>
           </div>
-          <div class="vbox" style="flex-grow:2;">
+          <div class="findRelatedEditor">
+            <div class="findRelatedTextFields">
+              <label for="findRelatedTitle">__MSG_findRelated.term.menutitle__</label>
+              <input type="text" autocomplete="off" id="findRelatedTitle">
+              <div id="findRelatedPatternRow" class="related-hover-area">
+                <label for="findRelatedPattern"
+                  class="related-hover-trigger related-hover-area">
+                  __MSG_findRelated.searchPattern__
+                </label>
+                <div class="findRelatedRegex">
+                  <input type="text" autocomplete="off" id="findRelatedPattern">
+                  <button type="button" class="editRegex settingsAction settingsIconAction"
+                    title="test your patterns on regex101.com"></button>
+                </div>
+              </div>
+            </div>
+            <div id="findRelatedGroupRow" class="findRelatedCapture related-hover-area">
+              <label for="findRelatedGroup"
+                class="related-hover-trigger related-hover-area">
+                __MSG_findRelated.searchGroup__
+              </label>
+              <input type="number" id="findRelatedGroup">
+            </div>
             <label>
-              __MSG_findRelated.term.menutitle__ <input type="text" autocomplete="off" id="findRelatedTitle">
+              <input type="checkbox" class="manual" id="findRelatedPreservePunctuation">
+              __MSG_findRelated.preservePunctuation__
             </label>
-            <label>
-              __MSG_findRelated.searchPattern__ <input type="text" autocomplete="off" id="findRelatedPattern" style="flex-grow: 1;">
-              <button class="editRegex" title="test your patterns on regex101.com"></button>
-            </label>
-            </label>
-            <label>
-              __MSG_findRelated.searchGroup__ <input type="number" id="findRelatedGroup"></label>
-            </label>
-            <div class="hbox">
-              <vbox id="searchSelectedFields">
-                <label class="sectionlegend" id="selectFieldsDesc">__MSG_findRelated.terms.selectedFields__</label>
+            <div class="findRelatedSearchFields">
+              <div id="searchSelectedFields" class="related-hover-area"
+                role="group" aria-labelledby="selectFieldsDesc">
+                <label id="selectFieldsDesc"
+                  class="sectionlegend related-hover-trigger related-hover-area">
+                  __MSG_findRelated.terms.selectedFields__
+                </label>
                 <label><input type="checkbox" class="manual" term="subject" aria-describedby="selectFieldsDesc"> __MSG_findRelated.term.subject__</label>
                 <label><input type="checkbox" class="manual" term="sender" aria-describedby="selectFieldsDesc"> __MSG_findRelated.term.sender__</label>
                 <label><input type="checkbox" class="manual" term="recipients" aria-describedby="selectFieldsDesc"> __MSG_findRelated.term.recipients__</label>
                 <label><input type="checkbox" class="manual" term="body" aria-describedby="selectFieldsDesc"> __MSG_findRelated.term.body__</label>
-              </vbox>
-              <vbox id="searchCriteriaFields">
-                <label class="sectionlegend" id="searchCritDesc">__MSG_findRelated.terms.searchCriteriaFields__</label>
+              </div>
+              <div id="searchCriteriaFields" class="related-hover-area"
+                role="group" aria-labelledby="searchCritDesc">
+                <label id="searchCritDesc"
+                  class="sectionlegend related-hover-trigger related-hover-area">
+                  __MSG_findRelated.terms.searchCriteriaFields__
+                </label>
                 <label><input type="checkbox" class="manual" term="subject" aria-describedby="searchCritDesc"> __MSG_findRelated.term.subject__</label>
                 <label><input type="checkbox" class="manual" term="sender" aria-describedby="searchCritDesc"> __MSG_findRelated.term.sender__</label>
                 <label><input type="checkbox" class="manual" term="recipients" aria-describedby="searchCritDesc"> __MSG_findRelated.term.recipients__</label>
                 <label><input type="checkbox" class="manual" term="body" aria-describedby="searchCritDesc"> __MSG_findRelated.term.body__</label>
-              </vbox>
+              </div>
             </div>
           </div>
         </div>
-        <hr>
-        <legend>__MSG_findRelated.options.title__</legend>
-        <label>
-          <input type="checkbox" 
-            preference="qfpp-findRelated-goNext"
-            data-pref-name="findRelated.behavior.goNextResetsSearch"> 
+        <fieldset class="findRelatedGlobalOptions">
+          <legend>__MSG_findRelated.options.title__</legend>
+          <label>
+            <input type="checkbox"
+              preference="qfpp-findRelated-goNext"
+              data-pref-name="findRelated.behavior.goNextResetsSearch">
             __MSG_findRelated.options.goNextResetsSearch__
           </label>
+          <label>
+            <input type="checkbox"
+              preference="qfpp-findRelated-stripSpecialCharacters"
+              data-pref-name="findRelated.behavior.stripSpecialCharacters">
+            __MSG_findRelated.options.stripSpecialCharacters__
+          </label>
+        </fieldset>
       </section>
 
 
@@ -1133,6 +1186,7 @@
   <script src="options-styles.js"></script>
   <script src="options.js"></script>
   <script src="../popup/popup-util.js"></script>
+  <script src="license-key-layout.js"></script>
   
 
 </body>

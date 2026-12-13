@@ -222,8 +222,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "'次のメールへ移動'ボタンは現在の検索をクリアします。"
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "抽出した検索語から句読点や記号を取り除く"
+  },
   "findRelated.options.title": {
-    "message": "オプション"
+    "message": "全体の設定"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "キャプチャグループ内の句読点や記号を保持する"
   },
   "findRelated.prompt.enterPattern": {
     "message": "この機能を使用するには、少なくとも1つの検索パターンを設定する必要があります。"

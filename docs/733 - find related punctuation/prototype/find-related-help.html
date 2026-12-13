@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html>
+
+<head><base href="../../../html/">
+  <meta charset="UTF-8">
+  <!-- theme support -->
+  <meta name="color-scheme" content="light">
+  
+  
+  
+  
+  
+  <!-- new rules for xul conversion -->
+  <link rel="stylesheet" href="../chrome/content/skin/qf-compatibility.css">
+  
+  <link rel="stylesheet" href="../chrome/content/skin/quickfolders-options.css">
+  <link rel="stylesheet" href="../chrome/content/skin/quickfolders-palettes.css" title="QuickFolderPalettes">
+  <link rel="stylesheet" href="../chrome/content/skin/quickfolders-widgets.css">
+  <link rel="stylesheet" href="../chrome/content/skin/quickfolders-widgets64.css">
+  <link rel="stylesheet" href="../chrome/content/skin/quickfolders-layout.css">
+  <link rel="stylesheet" href="registration/settings-license.css">
+  <!-- this is OS specific and needs to be modified! -->
+  <link rel="stylesheet" href="../chrome/content/skin/tb91/qf-options.css">
+  <link rel="stylesheet" href="../chrome/content/skin/related-hover.css">
+  <link rel="stylesheet" href="../docs/prototype-theme.css">
+  
+  <title>Find Related Mails Help Prototype</title>
+<style>
+
+.prototypeRegexButton {
+  display: inline-grid;
+  place-items: center;
+  background-color: transparent;
+  border-color: transparent;
+  color: light-dark(#204030, #d0a0b0);
+}
+
+</style>
+</head>
+
+<body>
+  <div id="qf-options-prefpane" orient="vertical">
+    <div class="hbox" id="qf-header-container">
+      <div class="vbox centered">
+        <img id="qf-options-icon" src="../chrome/content/skin/ico/quickfolders-Icon.png">
+      </div>
+      <div class="hbox align_center paneSelector" id="qf-options-header" flex="1">
+        <label id="dialogProductTitle" class="dialogheader-title">QuickFolders:</label>
+        <img id="qf-youtube" src="../chrome/content/skin/ico/youtube.png" title="Visit Thunderbird Daily - YouTube Channel for tips and tutorials for using QuickFolders">
+        <div class="spacer" flex="1"></div>
+        <label class="prototypeThemeToggle">
+          <input type="checkbox" role="switch" id="prototypeDarkMode"
+            aria-label="Dark mode">
+          <span class="prototypeThemeTrack" aria-hidden="true"></span>
+          <span class="prototypeThemeState" aria-hidden="true">
+            <span data-theme="light">Light mode</span>
+            <span data-theme="dark">Dark mode</span>
+          </span>
+        </label>
+        <input type="button" id="qf-options-header-description" value="6.19.2"
+          title="QuickFolders version">
+      </div>
+    </div>
+
+    <!-- created in Interface code -->
+    <!--popupset>
+      <menupopup id="QuickFolders-Options-PalettePopup" class="QuickFolders-folder-popup">
+      </menupopup>
+    </popupset-->
+
+    <nav class="tabs" id="QuickFolders-Options-Tabbox" orient="vertical">
+      <ul role="tablist">
+        <li class="quickFoldersGeneral" role="tab"  aria-selected="true">
+          <button id="QuickFolders-General" value="QuickFolders-Options-general" isTab="true" tabId="general" tabindex="0">General</button></li>
+        <li class="quickFoldersAdvanced" role="tab">
+          <button value="QuickFolders-Options-advanced" isTab="true" tabId="advanced" tabindex="0">Advanced</button></li>
+        <li class="qfLayout" role="tab">
+          <button value="QuickFolders-Options-layout" isTab="true" tabId="layout" tabindex="0">Bling My Tabs!</button></li>
+        <li class="qfFindRelated" role="tab">
+          <button value="QuickFolders-Options-findRelated" isTab="true" class="active" tabId="findRelated" tabindex="0">Find related mails</button></li>
+        <li class="qfHelp" role="tab">
+          <button value="QuickFolders-Options-quickhelp" isTab="true" tabId="help" tabindex="0">Quick Help</button></li>
+        <li class="qfSupport" role="tab">
+          <button value="QuickFolders-Options-support" isTab="true" tabId="support" tabindex="0">Support</button></li>
+        <li class="qfLicenses" role="tab">
+          <button id="QuickFolders-Pro" value="QuickFolders-Options-goPro" class="free" isTab="true" tabId="license" tabindex="0">Licenses</button></li>
+      </ul>
+    </nav>
+
+    <div id="QuickFolders-Panels" class="tabcontent-container">
+      <section id="QuickFolders-Options-general" orient="vertical">
+      <!--
+        <preferences id="prefsGeneral">
+        </preferences>
+      -->
+
+
+        <fieldset class="hbox multiCol keyboard-shortcuts">
+          <legend>Keyboard Shortcuts</legend>
+          <label class="keynote">Currently Thunderbird uses these as built-in shortcuts, but you can free them using the Add-on tbkeys lite. Click the (?) button for more information:
+            <button type="button" class="helpLink settingsAction settingsIconAction"
+              id="tbkeys"></button>
+          </label>
+          <div class="vbox">
+            <label><input type="checkbox" 
+              data-pref-name="useKeyboardShortcuts"
+              preference="qfpg-UseKeyboardShortcuts">Use keyboard shortcuts (Alt + 1 through Alt + 9)</label>
+            <label><input type="checkbox" class="indent" 
+              data-pref-name="showShortcutNumber"
+              preference="qfpg-ShowShortcutNumber">Display shortcut number on folder labels</label>
+            <label><input type="checkbox" class="indent"
+              data-pref-name="useKeyboardShortcutCTRL"
+              preference="qfpg-UseKeyboardShortcutCTRL" instantApply="true">Use Ctrl instead of Alt</label>
+          </div>
+          <div class="vbox">
+            <div class="hbox">
+              <label class="rebuildFolders themeable"><input type="checkbox" 
+                data-pref-name="useRebuildShortcut"
+                preference="qfpg-RebuildShortcut" instantApply="true">Rebuild Tabs with Shortcut: Ctrl + Alt +
+                <input type="text" autocomplete="off" id="QuickFolders-Options-RebuildShortcutKey" 
+                  preference="qfpg-RebuildShortcutKey"
+                  data-pref-name="rebuildShortcutKey" 
+                  data-pref-type="string"
+                  class="shortCutKey"/>
+              </label>
+            </div>
+            <label><input type="checkbox" preference="qfpg-NavigateShortcut"
+              data-pref-name="useNavigateShortcuts">ALT-Left / ALT-Right for previous / next Tab</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="hbox multiCol">
+          <legend>Tab Content</legend>
+          <div class="vbox">
+            <label><input type="checkbox" preference="qfpg-ShowUnreadFoldersBold"
+              data-pref-name="showUnreadFoldersBold">Display tabs with unread messages in bold</label>
+            <label><input type="checkbox" preference="qfpg-ShowFoldersWithMessagesItalic"
+              data-pref-name="showFoldersWithMessagesItalic">Display tabs which contain messages italic</label>
+            <label><input type="checkbox" preference="qfpg-ShowFoldersWithNewMailItalic"
+              data-pref-name="showFoldersWithNewMailItalic">Display tabs with newly arrived mail italic</label>
+            <label><input type="checkbox" preference="qfpg-ShowNewMail"
+              data-pref-name="showNewMailHighlight">Highlight folders with new mail</label>
+            <label class="indent"><input type="checkbox" preference="qfpg-ShowNewMailOutline"
+              data-pref-name="showNewMailHighlight.outline">Also outline the name (best with dark / colored backgrounds)</label>
+  
+          </div>
+          <div class="vbox">
+            <label><input type="checkbox" preference="qfpg-ShowUnread"
+              data-pref-name="showUnreadOnButtons" 
+              data-pref-type="bool">Display the number of unread messages</label>
+            <label><input type="checkbox" 
+              preference="qfpg-ShowTotalNumber"
+              data-pref-name="showTotalNumber"
+              instantApply="true">Display the total number of messages</label>
+            <label title="These are displayed separated by a '+' beside their main counts; contained unread mail will also make tab bold if option above is active"><input type="checkbox" preference="qfpg-ShowCountInSubFolders"
+              data-pref-name="showCountInSubFolders"
+              instantApply="true" 
+              >Also display totals of subfolders</label>
+            <div class="hbox" pack="end">
+              <button type="button" class="settingsAction" id="btnConfigureTooltips">
+                Configure tooltips…
+              </button>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="hbox general-behavior-groups">
+          <fieldset orient="vertical" flex="1">
+            <legend>Behavior</legend>
+            <div class="vbox">
+              <label><input type="checkbox" preference="qfpg-FocusPreview"
+                data-pref-name="autoFocusPreview" instantApply="true">Focus on message list when clicking on tab</label>
+              <label><input type="checkbox" preference="qfpg-ShowSubFolders"
+                data-pref-name="showSubfolders"
+                instantApply="true">Expand Subfolders in popup menus</label>
+              <label title="Only use this option if your mail client doesn't sort the subfolders correctly."><input type="checkbox" 
+                preference="qfpg-EnableMenuSorting"
+                data-pref-name="enableMenuAlphaSorting"
+                instantApply="true">Force alphabetic sorting of menus with subfolders.</label>
+              <label><input type="checkbox" 
+                preference="qfpg-MenuSortReverse"
+                data-pref-name="alphaSortFoldersReverse"
+                instantApply="true">Reverse Sorting.</label>
+              <span class="hasConfigEvent hbox">
+                <label title="Removes the QuickFolders toolbar in tabs that show a single message."><input type="checkbox"
+                  preference="qfpg-HideToolbarSingleMsg"
+                  data-pref-name="toolbar.hideInSingleMessage"
+                  instantApply="true">Hide QuickFolders in single message tabs
+                </label>
+                <button class="configSettings" aria-label="Advanced configuration - for additional settings."></button>
+              </span>
+              <label><input type="checkbox"
+                preference="qfpg-OptionsInTab"
+                data-pref-name="optionsInTab"
+                instantApply="true">Always display options in a tab
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset orient="vertical" flex="2">
+            <legend>Main Toolbar Elements</legend>
+            <div class="vbox">
+              <label class="toolbarMenu themeable" title="This menu can also be invoked by right-clicking the toolbar itself"><input type="checkbox"
+                preference="qfpg-ShowToolbarMenuIcon"
+                data-pref-name="showToolIcon"
+                instantApply="true">Toolbar Menu Icon</label>
+              <span class="hasConfigEvent hbox">
+                <label class="quickMove themeable" title="The quickMove button can be used to drag emails to a named destination folder. You can gather mails from multiple folders. Once you have the desired mails in it, enter the destination folder name in the search box.">
+                  <input type="checkbox" id="chkQuickMove" 
+                    preference="qfpg-ShowQuickMove"
+                    data-pref-name="showQuickMove" 
+                    instantApply="true">
+                  quickMove Button
+                </label>
+                <button class="configSettings" aria-label="Advanced configuration - for additional settings."></button>
+              </span>
+              <span class="hasConfigEvent hbox">
+                <label class="bookmarks themeable" title="A list for mails that should be read later. Drag your important emails on this button."><input type="checkbox" 
+                  preference="qfpg-ShowBookmarks"
+                  data-pref-name="bookmarks.showButton"
+                  instantApply="true">Reading List</label>
+                <button class="configSettings" aria-label="Advanced configuration - for additional settings."></button>
+              </span>
+              <span class="hasConfigEvent hbox">
+              <label class="recentTab themeable" title="Click the config wheel for more configuration options"><input type="checkbox" 
+                preference="qfpg-ShowRecentTab"
+                data-pref-name="showRecentTab"
+                instantApply="true">Recent Folders Tab</label>
+                <button class="configSettings" aria-label="Advanced configuration - for additional settings."></button>
+              </span>
+            </div>
+          </fieldset>
+        </div>
+        <div class="hbox general-secondary-groups">
+          <fieldset orient="vertical" flex="2">
+            <legend>Moved Mail Status</legend>
+            
+            <label for="moveMailOptions" class="proFeature text">When moving mail to a QuickFolder:</label>
+            
+            <select sizetopopup="none" id="moveMailOptions" preference="qfpg-moveMailStatus"
+              data-pref-name="moveMailStatus.set"
+              instantApply="true">
+                <option value="0">Do nothing</option>
+                <option value="1">Mark mail as unread</option>
+                <option value="2">Mark mail as read</option>
+            </select>
+
+            <label><input type="checkbox" 
+                id="moveMailOptions-quickMove"
+                preference="qfpg-moveMailStatus-quickMove"
+                disabled="true"
+                instantApply="true"
+                data-pref-name="moveMailStatus.quickMove">Also apply to mails when using quickMove.</label>
+              
+          </fieldset>
+          <fieldset flex="2">
+            <legend>Message Navigation</legend>
+            <div class="hbox align_center">
+              <label for="folderCrossing" tooltiptext="Usually Thunderbird asks when you go to next unread mail if it needs to jump to a different folder.">Go to next unread email:</label>
+              <select sizetopopup="none" id="folderCrossing" preference="qfpg-Thunderbird-Preference-FolderCrossing"
+                data-pref-name="mailnews.nav_crosses_folders"
+                instantApply="true">
+                  <option value="0">Go to next folder without asking (recommended)</option>
+                  <option value="1">Ask to go to next unread folder</option>
+                  <option value="2">Do nothing if no unread email is left in folder</option>
+              </select>
+            </div>
+          </fieldset>
+        </div>
+      </section>
+
+      <section id="QuickFolders-Options-advanced" orient="vertical">
+      <!--
+        <preferences id="prefsAdvanced">
+        </preferences>
+      -->
+
+        <div class="hbox" id="advancedConfig">
+          <fieldset>
+            <legend>Current Folder Toolbar</legend>
+            <div class="vbox" id="currentFolderCustomize">
+              <label class="navigationBar themeable"><input type="checkbox" 
+                preference="qfpa-ShowCurrentFolderBar" 
+                data-pref-name="showCurrentFolderToolbar">Display on Startup</label>
+              <label class="navigationBar themeable"><input type="checkbox" class="indent"
+                preference="qfpa-ShowCurrentFolderBar-MsgTab"
+                data-pref-name="showCurrentFolderToolbar.singleMailTab">Toolbar in Single Message Tabs</label>
+              <label class="navigationBar themeable" title="Show current folder toolbar in the window that opens when you select to open an Email in a new window"><input type="checkbox" class="indent"
+                preference="qfpa-ShowCurrentFolderBar-SingleMessage"
+                data-pref-name="showCurrentFolderToolbar.messageWindow">…also in Single Message windows</label>
+              <span class="hasConfigEvent hbox">
+                <label class="recentNavigation themeable" title="Click the config wheel for more configuration options"><input type="checkbox" 
+                  preference="qfpa-ShowRecentButton"
+                  data-pref-name="currentFolderBar.showRecentButton">Recent Folders Button
+                </label>
+                <button class="configSettings" aria-label="Advanced configuration - for additional settings."></button>
+              </span>
+              <span class="hasConfigEvent hbox">
+                <label class="findRelated proFeature themeable" title="Find similar mails based on the selected mail and user-defined search patterns"><input type="checkbox" 
+                  id="chkFindRelated"
+                  disabled="true"
+                  preference="qfpa-ShowFindRelatedButton"
+                  data-pref-name="currentFolderBar.showFindRelated">Find related mails
+                </label>
+                <button class="configSettings" aria-label="Advanced configuration - for additional settings."></button>
+              </span>
+              <span class="hasConfigEvent hbox">
+                <label class="msgNavigation themeable" title="Click the config wheel for more configuration options"><input type="checkbox"
+                  preference="qfpa-ShowMsgNavButton"
+                  data-pref-name="currentFolderBar.navigation.showButtons">Message Navigation buttons
+                </label>
+                <button class="configSettings" aria-label="Advanced configuration - for additional settings."></button>
+              </span>
+
+              <label class="skipFolder stdFeature themeable"><input type="checkbox" 
+                     class="indent"
+                     preference="qfpa-ShowSkipButton"
+                     data-pref-name="currentFolderBar.skipUnreadFolder"
+                >Skip unread mails
+              </label>
+              
+              <label class="folderNavigation themeable" title="Click the config wheel for more configuration options"><input type="checkbox"
+                preference="qfpa-ShowFolderNavButton"
+                data-pref-name="currentFolderBar.folderNavigation.showButtons">Folder Navigation buttons
+              </label>
+              <label class="showFolderMenuButton themeable"><input type="checkbox"
+                preference="qfpa-ShowFolderMenuButton" 
+                data-pref-name="currentFolderBar.showFolderMenuButton">Mail Folder Commands</label>
+              <label class="repairFolder themeable"><input type="checkbox" preference="qfpa-ShowRepairFolderButton"
+                data-pref-name="currentFolderBar.showRepairFolderButton">Repair folder</label>
+              <label class="showIconButton themeable"><input type="checkbox" 
+                data-pref-name="currentFolderBar.showIconButtons"
+                preference="qfpa-ShowIconButtons">Customize Icon button</label>
+              <label class="createFilter themeable" title="You can also create Filters using the QuickFolders context menu."><input type="checkbox"
+                preference="qfpa-ShowFilterButton"
+                data-pref-name="currentFolderBar.showFilterButton">'Create Filters' Button</label>
+              <label class="closeButton themeable"><input type="checkbox"
+                preference="qfpa-ShowCloseButton" data-pref-name="currentFolderBar.showClose">Close Button</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="hbox">
+            <legend>Menu Configuration</legend>
+            <div class="hbox">
+              <fieldset id="mailCommandsCustomize" flex="1">
+                <legend>Mail Commands</legend>
+                <div class="vbox">
+                  <label><input type="checkbox" id="qfHideMailcommandsUnlessCTRL"
+                    preference="qfpa-FolderMenu-CTRL" data-pref-name="folderMenu.CTRL">Only display with CTRL key held</label>
+                  <label class=" themeable"><input type="checkbox" id="qfOpenInNewTab" preference="qfpa-FolderMenu-openNewTab" data-pref-name="folderMenu.openNewTab">Open in New Tab</label>
+                  <label><input type="checkbox" id="qfGetMail"
+                    preference="qfpa-FolderMenu-getMailForInbox" data-pref-name="folderMenu.getMessagesForInbox">Get Messages (Mail Accounts)</label>
+                  <label><input type="checkbox" id="qfGetMail"
+                    preference="qfpa-FolderMenu-getMailForNews" data-pref-name="folderMenu.getMessagesForNews">Get Messages (News Accounts)</label>
+                  <label><input type="checkbox" preference="qfpa-FolderMenu-markAllRead" data-pref-name="folderMenu.markAllRead">Mark Folder Read</label>
+                  <label><input type="checkbox" 
+                    preference="qfpa-FolderMenu-markAllReadRecursive" data-pref-name="folderMenu.markAllReadRecursive">Mark Folder Read (recursive)</label>
+                  <label><input type="checkbox" preference="qfpa-FolderMenu-emptyJunk" data-pref-name="folderMenu.emptyJunk">Empty Junk</label>
+                  <label><input type="checkbox" preference="qfpa-FolderMenu-emptyTrash" data-pref-name="folderMenu.emptyTrash">Empty Trash</label>
+                  <span class="hasConfigEvent hbox">
+                    <label title="Click the config wheel for more configuration options"><input type="checkbox" id="qfNewFolder" 
+                      preference="qfpa-FolderMenu-newFolder"
+                      data-pref-name="folderMenu.dragToNew">Drag to new Subfolder
+                    </label>
+                    <button class="configSettings" aria-label="Advanced configuration - for additional settings."></button>
+                  </span> 
+                </div>
+              </fieldset>
+
+              <fieldset id="contextMenuCommandsCustomize">
+                <legend>QuickFolders Commands</legend>
+                <div class="vbox">
+                  <label><input type="checkbox" id="qfHideQFcommandsUnlessCTRL"
+                    preference="qfpa-CommandMenu-CTRL" data-pref-name="commandMenu.CTRL">Only display with CTRL key held</label>
+                  <label class="proFeature noIcon"><input type="checkbox" 
+                    id="qfInsertSeparator"
+                    disabled="true"
+                    preference="qfpa-CommandMenu-Separator" data-pref-name="commandMenu.separator">Insert Separator</label>
+                  <label class="proFeature noIcon">
+                    <input type="checkbox" 
+                    id="qfInsertLineBreak"
+                    disabled="true"
+                    preference="qfpa-CommandMenu-LineBreak" 
+                    data-pref-name="commandMenu.lineBreak">Insert Line Break</label>
+                  <label><input type="checkbox" id="qfCustomizeIcon"
+                    preference="qfpa-CommandMenu-Icons" data-pref-name="commandMenu.icon">Customize Icon</label>
+                  <label><input type="checkbox" id="qfMenuHelp" preference="qfpa-CommandMenu-Help" data-pref-name="commandMenu.help">QuickFolders Help</label>
+                  <label><input type="checkbox" id="qfMenuSupport"
+                    preference="qfpa-CommandMenu-Support" data-pref-name="commandMenu.support">QuickFolders Support</label>
+                  <label><input type="checkbox" id="qfMenuOptions"
+                    preference="qfpa-CommandMenu-Options" data-pref-name="commandMenu.options">Options</label>
+                </div>
+              </fieldset>
+            </div>
+          </fieldset>
+        </div>
+
+        <fieldset class="hbox" id="grpCurrentFolderBackground">
+          <legend>Current Folder Toolbar background</legend>
+          <div class="vbox" id="currentFolderBackgroundContainer">
+            <div class="hbox align_center" flex="1" id="currentFolderStyle">
+              <input type="text" autocomplete="off" id="currentFolderBackground" preference="qfpa-CurrentFolder-Background"
+                data-pref-name="currentFolderBar.background" />
+              <div class="currentFolderBackgroundActions">
+                <select id="QuickFolders-CurrentFolder-Background-Select">
+                  <!-- list order must correspond with BGCHOICE enum -->
+                  <option value="default">silver</option>
+                  <option value="dark">dark</option>
+                  <option value="translucent">translucent</option>
+                  <option value="custom">custom</option>
+                  <option value="lightweight">Thunderbird theme</option>
+                </select>
+                <button class="narrow settingsAction" id="applyCurrentBackground">apply</button>
+              </div>
+            </div>
+            <div class="hbox align_center" flex="1">
+              <label><input type="checkbox"
+                preference="qfpa-CurrentFolder-Lightweight"
+                data-pref-name="currentFolderBar.background.lightweight">integrate with lightweight theme</label>
+              <div class="spacer" style="flex:1%;"></div>
+              <label>Left Spacer:
+                <input id="leftSpacer" type="number" class="num1digit" preference="qfpa-flexLeft"
+                  data-pref-name="currentFolderBar.flexLeft" 
+                  data-pref-type="int" />
+              </label>
+              <label>Right Spacer:
+                <input id="rightSpacer" type="number" class="num1digit" preference="qfpa-flexRight"
+                  data-pref-name="currentFolderBar.flexRight" 
+                  data-pref-type="int" />
+              </label>
+              <div class="spacer" style="flex:20%"></div>
+              <label id="customCurrentIconColor"><input type="checkbox"
+                preference="qfpa-CurrentFolder-CustomIconColor"
+                data-pref-name="currentFolderBar.iconcolor.custom">icon color</label>
+              <input id="currentfolder-icons-colorpicker" type="color" style="vertical-align:middle" elementInfo="Toolbar.icon-color"
+                data-pref-name="currentFolderBar.iconcolor">
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="hbox misc">
+          <fieldset class="vbox">
+            <legend>Accessibility</legend>
+            <label><input type="checkbox"
+              preference="qfpa-priorityQFtabs"
+              data-pref-name="quickMove.priorityTabs">Prioritize QuickFolders bookmarks in search results.</label>            
+            <label><input type="checkbox"
+              preference="qfpa-hideIconMenu"
+              data-pref-name="accessibility.hideIconMenu">Remove the 'Customize Icon' command from the folder context menu.</label>            
+            <label><input type="checkbox"
+              preference="qfpa-hideTooltips"
+              data-pref-name="tooltips.screenReaderSuppress">Hide tooltips on tabs</label>       
+            <label><input type="checkbox"
+              preference="qfpa-subFolderParentEntry"
+              data-pref-name="accessibility.subFolderParentEntry">Show separate item for parent folder in submenu</label>       
+          </fieldset>
+
+          <fieldset class="vbox">
+            <legend>Miscellaneous</legend>
+            <span class="hasConfigEvent hbox">
+              <label><input type="checkbox" 
+                preference="qfpa-ShowQuickFoldersLabel"
+                data-pref-name="showQuickfoldersLabel">Display the 'QuickFolders' label in the toolbar
+              </label>
+              <span class="configSettingsAnchor">
+                <button class="configSettings configSettingsPopup"
+                        aria-haspopup="true"
+                        aria-expanded="false"
+                        aria-label="Advanced configuration - for additional settings.">
+                </button>
+
+                <div class="config-panel" hidden>
+
+                  <label>
+                    Custom label text:
+                    <input type="text"
+                      preference="qfpa-ShowQuickFoldersLabel-customText"
+                      data-pref-name="textQuickfoldersLabel">
+                  </label>
+                  
+
+                  <label class="proFeature noIcon">
+                    <input type="checkbox"
+                      class="proFeature"
+                      preference="qfpa-ShowQuickFoldersLabel-displayServer"
+                      data-pref-name="textQuickfoldersLabel.displayServer">
+                    Display mail server of the current folder
+                  </label>
+
+                  <label class="nobreak proFeature text">
+                    Text delimiter:
+                    <input type="text" 
+                      id="chkQFLabelDelimiter"
+                      class="delimiter proFeature"
+                      preference="qfpa-ShowQuickFoldersLabel-delimiter"
+                      data-pref-name="textQuickfoldersLabel.delimiter"
+                      value=": ">
+                  </label>
+                </div>
+              </span>
+
+            </span>
+            <label title="Minimizes the Categories menu to take up less space."><input type="checkbox"
+              preference="qfpa-CollapseCategory"
+              data-pref-name="collapseCategories">Collapse Categories</label>
+            <label title="Shows smooth transitions between several aspects of tab coloring."><input type="checkbox"
+              preference="qfpa-Transitions"
+              data-pref-name="style.transitions">Enable CSS transitions</label>
+          </fieldset>
+
+          <fieldset class="vbox" style="flex: 1 1 max-content;">
+            <legend>Updates</legend>
+            <label><input type="checkbox" 
+              preference="qfpa-hideVersionHistory"
+              data-pref-name="hideVersionOnUpdate">Do not open tab with version history</label>
+            <label><input type="checkbox" 
+              preference="qfpa-markInvalidTabsOnUpdate"
+              data-pref-name="validityCheck.onUpdate">Highlight invalid tabs 🧹</label>
+          </fieldset>
+
+        </div>
+          <fieldset class="vbox">
+            <legend>Notifications</legend>
+            <label><input type="checkbox"
+              preference="qfpa-notifyCompact"
+              data-pref-name="notifications.compactComplete">
+              Notify after folder has been compacted
+            </label>
+          </fieldset>        
+
+        <span class="separator thin"> </span>
+        <div class="hbox quickhelp-dbg align_center">
+          <span class="hasConfigEvent hbox">
+            <label title="Click the settings wheel for advanced debug options"><input type="checkbox" 
+              preference="qfpa-Debug" data-pref-name="debug">
+              Debug Mode
+            </label>
+            <button class="configSettings" aria-label="Advanced configuration - for additional settings." title="Advanced configuration - for additional settings."></button>
+          </span>
+          <label for="initdelay" style="vertical-align:baseline;border: 1px gray dotted;padding:0px 5px;">[ms] init delay {1000 is standard}:</label>
+          <input type="text" autocomplete="off" autocomplete="off" id="initdelay" preference="QuickFolders-init-delay" data-pref-name="initDelay" />
+          <button id="copyFolders" class="iconButton settingsAction"
+            tooltiptext="Copy the QuickFolders Tabs configuration to the clipboard">Copy Tabs</button>
+          <button id="pasteFolders" class="iconButton settingsAction"
+            tooltiptext="Delete all QuickFolders and read new configuration from clipboard">Paste Tabs</button>
+        </div>
+      </section>
+
+      
+      <section id="QuickFolders-Options-layout" orient="vertical">
+        <fieldset>
+          <legend>Appearance</legend>
+          <div class="vbox">
+            <div class="hbox toowide">
+              <div class="vbox">
+                <div class="hbox align_center">
+                  <label for="QuickFolders-Theme-Selector" class="textBoxLabel">Themes:</label>
+                  <select id="QuickFolders-Theme-Selector" 
+                    preference="qfpl-Theme"
+                    data-pref-type="string"
+                    data-pref-name="style.theme"
+                    >
+                    <option id="QuickFolders-Theme-FlatStyle"
+                      originalName="Flat Style" value="flatTabs">Flat Style</option>
+                    <option id="QuickFolders-Theme-Pills"
+                      originalName="Apple Pills" value="applePills">Apple Pills</option>
+                    <option id="QuickFolders-Theme-NativeTabs"
+                      originalName="Native Tabs" value="nativeTabs">Thunderbird Tabs</option>
+                    <option id="QuickFolders-Theme-ButtonStyle"
+                      originalName="Flat Style" value="realButtons">Pushbuttons</option>
+                    <option id="QuickFolders-Theme-FlatButtons"
+                      originalName="Toolbar Buttons" value="flatButtons">Toolbar Buttons</option>
+                  </select>
+                </div>
+              </div>
+              <div class="vbox">
+                <div class="hbox">
+                  <label id="Quickfolders-Theme-Author-Label" class="textBoxLabel">Theme Author:</label>
+                  <label id="Quickfolders-Theme-Author" value=""></label>
+                </div>
+                <div class="description" id="Quickfolders-Theme-Description" flex="1"
+                  style="margin-left:6px !important;max-width:46em;">...</div>
+              </div>
+            </div>
+            <label><input type="checkbox" id="qf-options-icons" preference="qfpl-ShowIcons"
+              data-pref-name="showIcons">Display Icons (Inbox, Sent, Junk, Trash, Drafts, Archived, Templates)</label>
+            <div class="hbox toowide align_center">
+              <label id="button-font-size-label">Button font size (0 for default):
+                <input id="button-font-size" type="number" class="num2digits" preference="qfpl-ButtonFontSize"
+                  data-min-positive-value="10"
+                  data-pref-name="buttonFontSizeN" />
+               </label>
+              <label>px</label>
+
+              <span style="width: 30px;" class="separator">&nbsp;</span>
+
+              <div class="hbox align_center" id="btnHeightTweaks">
+                <label>Minimum height:
+                  <input type="number" id="buttonMinHeight" preference="qfpl-ButtonMinimalHeight" 
+                    data-pref-name="style.button.minHeight" class="num2digits"/>
+                </label>
+                <label>px</label>
+                <span style="width:20px;" class="separator">&nbsp;</span>
+                <label>Top Padding:
+                  <input type="number" id="buttonPaddingTop" class="num2digits" preference="qfpl-ButtonTopPadding"
+                    data-pref-name="style.button.paddingTop"/>
+                 </label>
+                <label>px</label>
+              </div>
+            </div>
+            <div class="hbox">
+              <label id="menu-font-size-label">Menu font size (0 for default):
+                <input id="menu-font-size" type="number" class="num2digits" preference="qfpl-MenuFontSize"
+                  data-min-positive-value="10"
+                  data-pref-name="menuFontSize" />
+               </label>
+               <label>px</label>
+            </div>            
+            <span class="separator thin"> </span>
+            <div id="qf-tweakRadius" class="hbox toowide align_center">
+              <label><input type="checkbox" id="chkCustomRadius"
+                preference="qfpl-CustomizedRadius" data-pref-name="style.corners.customizedRadius">Custom Corner Radius</label>
+              <label>Top:
+                <input type="number" id="QuickFolders-Options-CustomTopRadius" class="num1digit"
+                  preference="qfpl-TopRadius" data-pref-name="style.corners.customizedTopRadiusN"
+                  />
+              </label>
+              <label class="pixelAppendix">px</label>
+              <label>Bottom:
+                <input type="number" id="QuickFolders-Options-CustomBottomRadius" class="num1digit"
+                  preference="qfpl-BottomRadius" 
+                  data-pref-name="style.corners.customizedBottomRadiusN" />
+              </label>
+              <label class="pixelAppendix">px</label>
+              <button id="btnDefaultRadius" class="settingsAction">Defaults</button>
+            </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Toolbar</legend>
+          <div class="hbox toowide align_center">
+            <label for="toolbar-colorpicker" id="toolbarBackgroundLbl">Toolbar Background:</label>
+            <input id="toolbar-colorpicker" type="color" palettename="standard" style="vertical-align:middle"
+              elementInfo="Toolbar.background-color" previewLabel="qf-StandardColors" 
+              title="color picker for background" aria-labelledby="toolbarBackgroundLbl">
+            <label><input type="checkbox" preference="qfpl-TransparentToolbar"
+              data-pref-name="transparentToolbar">transparent</label>
+            <br class="spacer" flex="1">
+            <div class="hbox align_center" id="qf-tweakToolbarBorder">
+              <label id="toolbar-bottom-label"> Bottom Line Width:
+                <input type="number" id="toolbar-bottom-size" title="The width of the line under tabs. Change its color with the Active Tab Color picker below."
+                  class="num1digit" preference="qfpl-ToolbarBottom"
+                  data-pref-name="style.Toolbar.bottomLineWidth" >
+              </label>
+              <label>px</label>
+            </div>
+            <div class="hbox align_center">
+              <label 
+                id="minHeightFix" class="url">Minimum height:
+                <input type="number" id="toolbarMinHeight" class="num2digits" title="For Mac systems who encounter [Bug 25021]"
+                  preference="qfpl-ToolbarMinimalHeight" data-pref-name="toolbar.minHeight">
+              </label>
+              <label>px</label>
+            </div>
+          </div>
+          <div class="hbox align_center">
+            <label><input type="checkbox" id="qf-options-shadow" preference="qfpl-ToolbarIconSize"
+              data-pref-name="toolbar.largeIcons">Large Toolbar Icons</label>
+
+            <label style="margin-left: 3em">Custom Icon Size (16-24): 
+              <input type="number" id="customIconSize" class="num2digits" 
+                  preference="qfpl-ToolbarCustomIconSize" data-pref-name="toolbar.customIconSize"
+                  instantApply="true">
+            </label>
+          </div>
+        </fieldset>
+        <fieldset id="qf-tweakColors">
+          <legend>Colors</legend>
+          
+          <!-- new container for  -->
+          <div id="QuickFolders-Options-PalettePopup" class="previewPalette" style="display:none;">
+            <div id="paletteGrid" class="quickfolders-flat QuickFolders-folder-popup">
+            </div>
+          </div>
+          
+          <div class="vbox">
+            <!-- styling hacks, we need these for the rules to apply to our preview 'tabs' -->
+            <div id="qf-flat-toolbar" flex="1" class='hbox quickfolders-flat'>
+              <div class="vbox">
+                <!-- pretend toolbar -->
+                <div class="hbox" style="margin-top: .2em;" id="qf-StandardColors" lwtheme-image="true">
+                  <div class="vbox">
+                    <div class="grid-container tabColorPickerRow">
+                      <label id="inactivetabs-label" class="qfTabPreview" stylePrefKey="InactiveTab"
+                        tooltiptext="Look of (inactive) tabs without a specifically selected color"
+                        context="QuickFolders-Options-PalettePopup" tabindex="0">Default Tab Layout</label>
+                      <input id="inactive-fontcolorpicker" type="color" palettename="standard"
+                        elementInfo="InactiveTab.color" 
+                        title="color picker for text" aria-labelledby="inactivetabs-label">
+                      <input id="inactive-colorpicker" type="color" palettename="standard"
+                        elementInfo="InactiveTab.background-color" 
+                        title="color picker for background" aria-labelledby="inactivetabs-label">
+                      <select id="menuStandardPalette"  preference="qfpl-InactiveTab-PaletteType"
+                        data-pref-name="style.InactiveTab.paletteType">
+                        <option value="0">2 Colors</option>
+                        <option value="1">Standard Palette</option>
+                        <option value="2">Pastel Colors</option>
+                        <option value="3">Night Vision</option>
+                      </select>
+                    </div>
+                    <span class="separator thin"> </span>
+                    <div class="hbox align_center tabColorPaletteRow">
+                      <br class="spacer" flex="1">
+                      <label id="coloredtabs-label" tabindex="0"
+                        tooltiptext="Palette for tabs with a user-assigned color" stylePrefKey="ColoredTab"
+                        class="textBoxLabel" context="QuickFolders-Options-PalettePopup">Palette for Colored Tabs:</label>
+                      <select id="menuColoredPalette"  preference="qfpl-ColoredTab-PaletteType"
+                        data-pref-name="style.ColoredTab.paletteType">
+                        <option value="1">Standard Palette</option>
+                        <option value="2">Pastel Colors</option>
+                        <option value="3">Night Vision</option>
+                      </select>
+                    </div>
+                    <fieldset>
+                      <legend>Individual Tab Color Appearance</legend>
+                        <!-- oncommand handler: options.setColoredTabStyleFromRadioGroup(this);  -->
+                      <div class="hbox quickfolders-flat" id="qf-individualColors" flex="1">
+                        <label class="qfTabPreview plastic col6striped">
+                          <input type="radio" 
+                            id="ExampleStripedColor" 
+                            value="0"
+                            name="tabStyleGroup"
+                            preference="qfpl-ColorTabStyleId"
+                            data-pref-name="colorTabStyle"> 
+                            (striped style)
+                        </label>
+                        <label class="qfTabPreview plastic col6">
+                          <input type="radio" 
+                            id="ExampleFilledColor" label=" (filled style)" 
+                            value="1"
+                            name="tabStyleGroup"
+                            preference="qfpl-ColorTabStyleId"
+                            data-pref-name="colorTabStyle"> 
+                          (filled style)
+                        </label>
+                      </div>
+                    </fieldset>
+                  </div>
+                </div>
+                <span class="separator thin"> </span>
+                <div class="hbox tabColorEffects">
+                  <label><input type="checkbox" id="qf-options-shadow" preference="qfpl-Shadows"
+                    data-pref-name="buttonShadows">shadows</label>
+                  <label><input type="checkbox" id="buttonTransparency"
+                    preference="qfpl-TransparentButtons" 
+                    data-pref-name="transparentButtons">transparent</label>
+                </div>
+              </div>
+              <div class="vbox" id="qf-stateColors">
+
+
+                <div id="colorsGrid" class="grid-container">
+
+                  <label id="activetabs-label" tabindex="0"
+                    tooltiptext="Set [Text Color], [Background Color]" class="qfTabPreview" stylePrefKey="ActiveTab"
+                    context="QuickFolders-Options-PalettePopup">Active Tab Color:</label>
+                  <input id="activetab-fontcolorpicker" type="color" palettename="vibrant"
+                    elementInfo="ActiveTab.color"  
+                    title="color picker for text" aria-labelledby="activetabs-label">
+                  <input id="activetab-colorpicker" type="color" palettename="standard"
+                    elementInfo="ActiveTab.background-color" 
+                    title="color picker for background" aria-labelledby="activetabs-label">
+
+                  <select id="menuActiveTabPalette"  preference="qfpl-ActiveTab-PaletteType"
+                    data-pref-name="style.ActiveTab.paletteType">
+                    <option value="0">2 Colors</option>
+                    <option value="1">Standard Palette</option>
+                    <option value="2">Pastel Colors</option>
+                    <option value="3">Night Vision</option>
+                  </select>
+
+                  <div style="grid-column: 1 / -1; padding-left: 6px;">
+                    <label title="If a tab has its own color, use it for the active tab instead of the global Active Tab color. This will affect the color of the bottom line of the QuickFolders toolbar."><input type="checkbox"
+                      preference="qfpl-CustomColorActive"
+                      data-pref-name="style.activeTabCustomColor">For colored tabs: override Active Tab color</label>
+                  </div>
+
+
+                  <label id="hoveredtabs-label" tabindex="0"
+                    tooltiptext="Set [Text Color], [Background Color]" class="qfTabPreview" stylePrefKey="HoveredTab"
+                    context="QuickFolders-Options-PalettePopup">Hovered Tab Color:</label>
+                  <input id="hover-fontcolorpicker" type="color" palettename="standard"
+                    elementInfo="HoveredTab.color" 
+                    title="color picker for text" aria-labelledby="hoveredtabs-label">
+                  <input id="hover-colorpicker" type="color" palettename="standard"
+                    elementInfo="HoveredTab.background-color" 
+                    title="color picker for background" aria-labelledby="hoveredtabs-label">
+                  <select id="menuHoverPalette"  preference="qfpl-HoveredTab-PaletteType"
+                    data-pref-name="style.HoveredTab.paletteType">
+                    <option value="0">2 Colors</option>
+                    <option value="1">Standard Palette</option>
+                    <option value="2">Pastel Colors</option>
+                    <option value="3">Night Vision</option>
+                  </select>
+
+
+                  <label id="dragovertabs-label" class="qfTabPreview" tabindex="0"
+                    stylePrefKey="DragOver" context="QuickFolders-Options-PalettePopup"
+                    >Drag Over Color:</label>
+                  <input id="dragover-fontcolorpicker" palettename="standard" type="color"
+                    elementInfo="DragTab.color" 
+                    title="color picker for text" aria-labelledby="dragovertabs-label">
+                  <input id="dragover-colorpicker" type="color" palettename="standard"
+                    elementInfo="DragTab.background-color" 
+                    title="color picker for background" aria-labelledby="dragovertabs-label">
+                  <select id="menuDragOverPalette"  preference="qfpl-DragOver-PaletteType"
+                    data-pref-name="style.DragOver.paletteType">
+                    <option value="0">2 Colors</option>
+                    <option value="1">Standard Palette</option>
+                    <option value="2">Pastel Colors</option>
+                    <option value="3">Night Vision</option>
+                  </select>
+
+                </div>
+                
+                <span class="separator thin"> </span>
+                
+                <div class="hbox" id="qf-stateColors-defaultButton" pack="end">
+                  <button id="defaultColors" class="settingsAction">Default Colors</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </fieldset>
+      </section>
+      
+      <section class="active" id="QuickFolders-Options-findRelated" orient="vertical">
+        <div class="description findRelatedIntro" id="mail-description">
+          <p tabindex="0">
+            Find similar mails based on the selected mail and user-defined search patterns
+          </p>
+          <button type="button" class="findRelatedSite settingsAction settingsIconAction"
+            title="more info on our support site (English)"></button>
+        </div>
+        <div class="findRelatedLayout">
+          <div class="findRelatedPatterns">
+            <label class="sectionlegend" for="findRelatedList">
+              Search Patterns
+            </label>
+            <select id="findRelatedList" size="6"><option selected>[Keyword] in Subject or Sender</option><option>Sender First Name</option><option>Keywords with regex and switches</option><option>Sender</option><option>goauto</option></select>
+          </div>
+          <div class="findRelatedActions">
+            <button type="button" class="settingsAction" id="updateFindRelated">
+              Update
+            </button>
+            <button type="button" class="settingsAction" id="addFindRelated">
+              Add
+            </button>
+            <button type="button" class="settingsAction" id="deleteFindRelated">
+              Delete
+            </button>
+          </div>
+          <div class="findRelatedEditor">
+            <div class="findRelatedTextFields">
+              <label for="findRelatedTitle">Title:</label>
+              <input type="text" autocomplete="off" id="findRelatedTitle" value="[Keyword] in Subject or Sender">
+              <div id="findRelatedPatternRow" class="related-hover-area">
+                <label for="findRelatedPattern"
+                  class="related-hover-trigger related-hover-area">Search Pattern:</label>
+                <div class="findRelatedRegex">
+                  <input type="text" autocomplete="off" id="findRelatedPattern"
+                    value="\[.*\]">
+                  <button type="button"
+                    class="prototypeRegexButton settingsAction settingsIconAction"
+                    title="Test your pattern on regex101.com">
+                    <!-- This Source Code Form is subject to the terms of the Mozilla
+                         Public License, v. 2.0. If a copy of the MPL was not
+                         distributed with this file, you can obtain one at
+                         http://mozilla.org/MPL/2.0/. -->
+                    <svg width="16" height="16" viewBox="0 0 16 16"
+                      fill="currentColor" aria-hidden="true" focusable="false">
+                      <path d="M14.35 2.35l-.7-.7a2 2 0 0 0-2.83 0l-.38.38
+                        a.5.5 0 0 0 0 .7l2.83 2.83a.5.5 0 0 0 .7 0l.38-.38
+                        a2 2 0 0 0 0-2.83z M9.73 3.44a.5.5 0 0 0-.7 0L3.24 9.22
+                        a1.99 1.99 0 0 0-.46.71l-1.75 4.39a.5.5 0 0 0 .46.68
+                        .5.5 0 0 0 .19-.04l4.38-1.75a1.97 1.97 0 0 0 .72-.45
+                        l5.77-5.78a.5.5 0 0 0 0-.7z M5.16 12.5l-2.55 1.02
+                        a.1.1 0 0 1-.13-.13l1.02-2.56a.1.1 0 0 1 .16-.03
+                        l1.54 1.53a.1.1 0 0 1-.04.17z"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div id="findRelatedGroupRow" class="findRelatedCapture related-hover-area">
+              <label for="findRelatedGroup"
+                class="related-hover-trigger related-hover-area">
+                Search Group (0 for complete match):
+              </label>
+              <input type="number" id="findRelatedGroup" value="0">
+            </div>
+            <label>
+              <input type="checkbox" class="manual" id="findRelatedPreservePunctuation">
+              Preserve punctuation in capture groups
+            </label>
+            <div class="findRelatedSearchFields">
+              <div id="searchSelectedFields" class="related-hover-area"
+                role="group" aria-labelledby="selectFieldsDesc">
+                <label id="selectFieldsDesc"
+                  class="sectionlegend related-hover-trigger related-hover-area">
+                  Retrieve search string from:
+                </label>
+                <label><input type="checkbox" class="manual" term="subject"
+                  aria-describedby="selectFieldsDesc" checked> Subject</label>
+                <label><input type="checkbox" class="manual" term="sender"
+                  aria-describedby="selectFieldsDesc" checked> Sender</label>
+                <label><input type="checkbox" class="manual" term="recipients" aria-describedby="selectFieldsDesc"> Recipients</label>
+                <label><input type="checkbox" class="manual" term="body" aria-describedby="selectFieldsDesc"> Body</label>
+              </div>
+              <div id="searchCriteriaFields" class="related-hover-area"
+                role="group" aria-labelledby="searchCritDesc">
+                <label id="searchCritDesc"
+                  class="sectionlegend related-hover-trigger related-hover-area">
+                  What to search in related mail:
+                </label>
+                <label><input type="checkbox" class="manual" term="subject"
+                  aria-describedby="searchCritDesc" checked> Subject</label>
+                <label><input type="checkbox" class="manual" term="sender" aria-describedby="searchCritDesc"> Sender</label>
+                <label><input type="checkbox" class="manual" term="recipients"
+                  aria-describedby="searchCritDesc" checked> Recipients</label>
+                <label><input type="checkbox" class="manual" term="body" aria-describedby="searchCritDesc"> Body</label>
+              </div>
+            </div>
+          </div>
+        </div>
+        <fieldset class="findRelatedGlobalOptions">
+          <legend>Global options</legend>
+          <label>
+            <input type="checkbox"
+              preference="qfpp-findRelated-goNext"
+              data-pref-name="findRelated.behavior.goNextResetsSearch" checked>
+            'Move to Next mail' button clears the previous search.
+          </label>
+          <label>
+            <input type="checkbox"
+              preference="qfpp-findRelated-stripSpecialCharacters"
+              data-pref-name="findRelated.behavior.stripSpecialCharacters" checked>
+            Remove punctuation and symbols from extracted search terms
+          </label>
+        </fieldset>
+        <hr class="thin spacer findRelatedHelpDivider">
+        <div class="findRelatedHelp" role="region" aria-labelledby="findRelatedHelpTitle">
+          <div class="findRelatedHelpHeader">
+            <h2 id="findRelatedHelpTitle">How Find Related Mails works</h2>
+            <span class="findRelatedHelpHint">
+              Hover over the help text or a form label to see what goes together.
+            </span>
+          </div>
+          <ol>
+            <li id="findRelatedExtractStep"
+              class="related-hover-trigger related-hover-area" tabindex="0">
+              <strong>Extract the search term.</strong> QuickFolders applies your
+              pattern (wildcard or regular expression) to the fields checked in
+              the left column and extracts matching text from the selected message.
+            </li>
+            <li id="findRelatedFilterStep"
+              class="related-hover-trigger related-hover-area" tabindex="0">
+              <strong>Filter the current folder.</strong> QuickFolders puts the
+              extracted text into Thunderbird&rsquo;s Quick Filter search box.
+              In each message, Thunderbird looks for that text in the parts you
+              checked in the right column.
+            </li>
+          </ol>
+          <p id="findRelatedPatternHelp"
+            class="related-hover-trigger related-hover-area" tabindex="0">
+            Create a search pattern using regular expressions.
+            Use the <span aria-hidden="true">🖉</span> pencil button to test your
+            pattern on regex101, or ask an AI assistant to help write one.
+          </p>
+          <p id="findRelatedGroupHelp"
+            class="related-hover-trigger related-hover-area" tabindex="0">
+            Set <strong>Search Group</strong> to a capture group number to use
+            just that part of the match, or leave it at 0 to use the complete
+            match.
+          </p>
+        </div>
+      </section>
+
+
+      <section id="QuickFolders-Options-quickhelp" orient="vertical" class="align_center">
+        <div id="quickHelpPane" flex="1"  class="vbox niceFont">
+          <div class="vbox" id="quickHelpTextPane">
+            <h2 id="quickHelpHeading" tabindex="0">Quick Help</h2>
+            <p class="description">Drag mail folders onto an empty area of the new toolbar to create a new quickfolder (works like a shortcut/alias). Drag Messages onto quickfolder to move them into the corresponding folder (or Copy with modifier key). Click quickfolder to jump to mail folder.</p>
+            <p class="description">Drag quickfolders sideways to change their positions. Right-click quickfolder for context menu; by selecting you can jump into sub folders. 'Rename tab' changes the label of the quickfolder. 'Remove tab' deletes the quickfolder (not the mail folder).</p>
+            <p class="description">Drag messages onto quickfolder popup menu to move messages into sub folders.</p>
+            <p class="description">Right click a tab to organize it into one or several categories. Creates a filter for categories on the left of the tabs.</p>
+            <p class="description">Right-click an empty area to open the options menu. In options, you can select native style (smaller) or flat style (clearer; supports drag indicator).</p>
+          </div>
+          <div id="quickHelpNotification" role="alert" aria-live="assertive" 
+               style="position: absolute; opacity: 0.01; visibility: hidden;">
+              We are currently reviewing and improving the accessibility of this page. We are working on making the described functionality more keyboard-friendly and screen reader compatible. Thank you for your patience!.
+          </div>
+
+          <br class="separator thin" />
+          <div class="description" id="importantNote">
+            Visit the homepage of QuickFolders for a detailed user guide, Tips and FAQ:
+          </div>
+          <div class="vbox" height="70">
+            <a id="L0" class="button" tooltiptext="quickfolders.org" 
+              aria-labelledby="homePageLbl" aria-describedby="importantNote" href="#">
+              <label width="270" id="homePageLbl">Find detailed information at the QuickFolders homepage at quickfolders.org…</label>
+            </a>
+          </div>
+        </div>
+      </section> 
+
+
+      <section id="QuickFolders-Options-support" orient="vertical">
+        <span class="separator thin"> </span>
+        <div id="supportgrid" class="grid-container niceFont">
+
+          <div class="description" id="desc1">For detailed videos on Thunderbird Add-ons and how to use QuickFolders visit my YouTube channel Thunderbird Daily.</div>
+          <a id="L1" class="button" tooltiptext="https://www.youtube.com/c/thunderbirddaily" 
+             aria-labelledby="L1-label" aria-describedby="desc1" href="#">
+            <label id="L1-label">Watch Videos about QuickFolders…</label>
+          </a>
+
+          <div class="niceFont description" id="desc2">Please use github for all official feature requests and bug reports</div>
+          <a id="L2" class="button" tooltiptext="github.com/RealRaven2000/QuickFolders/issues" 
+            aria-labelledby="L2-label"  aria-describedby="desc2" href="#">
+            <label id="L2-label">Report a bug / Request a feature…</label>
+          </a>
+
+          <div class="niceFont description" id="desc3">Detailed Version History at quickfolders.org</div>
+          <a id="L3" class="button" tooltiptext="https://quickfolders.org/version.html" 
+            aria-labelledby="L3-label" aria-describedby="desc3" href="#">
+            <label id="L3-label">Read Version History…</label>
+          </a>
+
+          <div class="niceFont description" id="desc4">QuickFolders supports localization - you can help by adding a translation in your language on github:</div>
+          <a id="L4" class="button" aria-labelledby="L4-label"  aria-describedby="desc4" href="#">
+            <label id="L4-label">Add Translation…</label>
+          </a>
+
+          <div class="niceFont description" id="contactLabel">You can also contact me personally at $supportMail$:</div>
+          <a id="L5" class="button" aria-labelledby="L5-label"  aria-describedby="contactLabel" href="#">
+            <label id="L5-label">Contact me (English or German)…</label>
+          </a>
+
+        </div>
+      </section>      
+      
+      <!-- Licensing tab -->
+      <section id="QuickFolders-Options-goPro" orient="vertical">
+      <!--
+        <preferences id="prefsPremium">
+        </preferences>
+      -->
+
+        <label for="txtLicenseKey">Insert your personal License key here:</label>
+        <div class="hbox align_center" id="licenseContainer">
+          <textarea id="txtLicenseKey" class="licenseKey" 
+            flex="1" multiline="true" rows="5"
+            title="Your license key is contained in your order confirmation email from Fastspring."></textarea>
+          <div class="vbox">
+            <button id="btnPasteLicense">paste</button>
+            <button id="btnValidateLicense">validate</button>
+          </div>
+        </div>
+        <span class="separator licenseSeparator" > </span>
+        <div class="hbox align_center" id="validationDate" collapsed="true">
+          <label id="licenseDateLabel">Your license is valid until:</label>
+          <br class="spacer" style="width:1em">
+          <input type="text" id="licenseDate" readonly aria-readonly="true" tabindex="0" 
+            aria-describedby="licenseDateLabel" role="representation">
+          <span id="licenseExpiryWarning" role="status" hidden></span>
+        </div>
+        <span id="validationDateSpace" class="separator licenseSeparator" > </span>
+        <div class="license-status-action">
+        <div class="vbox" id="validationResults"  aria-live="assertive" role="region" tabindex="0">
+          <div id="validationPassed" class="niceFont description" collapsed="true">Thanks for registering QuickFolders Pro! All premium features are now unlocked.
+          </div>
+          <div id="validationStandard" class="niceFont description" collapsed="true">
+            Thanks for registering a QuickFolders License - You are helping the Add-on immensely! If you need more features you can always upgrade to the Pro License.</div>
+          <div id="validationFailed" class="niceFont description licenseError" collapsed="true">
+            The license key you entered is not valid. Check your email from FastSpring for instructions. If you still have problems, please contact me from the Support tab.</div>
+          <div id="validationExpired" class="niceFont description licenseWarning" collapsed="true">
+            The license key you entered is expired. Please press the button below to renew your license.</div>
+          <div id="validationRestored" class="niceFont description" collapsed="true">
+            Your key was safely restored. Even though it expired, you can get a fresh key for a discount.</div>
+          <div id="validationKeyBackedUp" class="niceFont description" collapsed="true">
+            You can restore your previous license to get cheaper renewal conditions.</div>
+          <div id="validationInvalidEmail" class="niceFont description licenseWarning" collapsed="true">
+            The email address that is bound to the license key [{1}] is currently not listed in any of your mail accounts. Please contact me from the Support tab for assistance.</div>
+          <div id="validationEmailNoMatch" class="niceFont description licenseWarning" collapsed="true">
+            Encrypted Email address does not match readable one.</div>
+          <div id="validationInvalidAddon" class="niceFont description licenseError" collapsed="true">
+            The license key you entered may be for a different Add-on. License keys for {0} start with {1}.</div>
+          <br class="spacer" flex="1">
+        </div>
+        <div class="vbox" height="40">
+          <box class="btnLicenseContainer">
+            <button class="license register" id="btnLicense">Buy License</button>
+            <button class="license" id="btnSwitchToFree" hidden>Switch to Basic version</button>
+            <button class="license" id="btnRecoverLicense" hidden>Recover license key</button>
+          </box>
+        </div>
+        </div>
+        <span class="separator" flex="1" > </span>
+        <div class="hbox">
+          <fieldset id="premiumConfig" disabled="true">
+            <legend>Premium Features</legend>
+            <div class="vbox">
+              <div class="hbox">
+                <label class="quickJump themeable proFeature" title="Shortcut for clicking the quickJump button for fastest navigation anywhere via name entry."><input type="checkbox" id="chkQuickJumpHotkey"
+                  preference="qfpp-QuickJumpShortcut"
+                  data-pref-name="quickJump.useHotkey"
+                  disabled="true">quickJump - Go to any folder with Shortcut:</label>
+                <label><input type="checkbox" preference="qfpp-QuickJumpShortcutShift" 
+                  data-pref-name="quickJump.Hotkey.Shift" >Shift+
+                  <input type="text" autocomplete="off" id="qf-QuickJumpShortcut" preference="qfpp-QuickJumpShortcutKey"
+                    data-pref-name="quickJump.Hotkey" 
+                    class="shortCutKey" disabled="true" maxLength="1" />
+                </label>
+              </div>
+              <div class="hbox">
+                <span class="hasConfigEvent hbox">
+                  <label class="quickMove themeable proFeature" title="Shortcut for dragging mails to the quickMove button for fastest filing to any folder via name entry."><input type="checkbox" id="chkQuickMoveHotkey"
+                    preference="qfpp-QuickMoveShortcut" disabled="true"
+                    data-pref-name="quickMove.useHotkey">
+                    quickMove - Move mail to any folder with Shortcut:
+                  </label>
+                  <button class="configSettings" aria-label="Advanced configuration - for additional settings."></button>
+                </span> 
+                <label><input type="checkbox" 
+                  preference="qfpp-QuickMoveShortcutShift" 
+                  data-pref-name="quickMove.Hotkey.Shift">Shift+
+                  <input type="text" autocomplete="off" id="qf-QuickMoveShortcut" preference="qfpp-QuickMoveShortcutKey"
+                    data-pref-name="quickMove.Hotkey"
+                    class="shortCutKey" maxLength="1" disabled="true" />
+                </label>
+              </div>
+              <div class="hbox">
+                <label class="quickCopy themeable proFeature" title="Shortcut for dragging mails to the quickCopy button for fastest copying to any folder via name entry."><input type="checkbox" id="chkQuickCopyHotkey"
+                  preference="qfpp-QuickCopyShortcut" 
+                  data-pref-name="quickCopy.useHotkey" disabled="true">quickCopy - Copy mail to any folder with Shortcut:</label>
+                <label><input type="checkbox" preference="qfpp-QuickCopyShortcutShift" 
+                  data-pref-name="quickCopy.Hotkey.Shift">Shift+
+                  <input type="text" autocomplete="off" id="qf-QuickCopyShortcut" preference="qfpp-QuickCopyShortcutKey"
+                    data-pref-name="quickCopy.Hotkey"
+                    class="shortCutKey" maxLength="1" disabled="true" />
+                </label>
+              </div>
+              <div class="hbox">
+                <br class="spacer" style="width: 16px;">
+                <label><input type="checkbox" id="chkQuickMoveAutoFill"
+                  tooltiptext="The last folder successfully used will be inserted. Hit Enter to use it, or simply type over it for other destinations." preference="qfpp-QuickMoveAutoFill"
+                  data-pref-name="quickMove.autoFill"
+                  disabled="true">Insert last folder name executed</label>
+              </div>
+              <br class="spacer" style="height: 0.5em;">
+              <div class="hbox">
+                <label class="skipFolder themeable proFeature"><input type="checkbox" id="chkSkipFolderHotkey"
+                  tooltiptext="Shortcut for jumping to the next unread folder." preference="qfpp-skipFolderShortcut"
+                  data-pref-name="skipFolder.useHotkey"
+                  disabled="true">Skip Unread Folder - use Shortcut: SHIFT +
+                  <input type="text" autocomplete="off" id="qf-SkipFolderShortcut" preference="qfpp-skipFolderShortcutKey"
+                    data-pref-name="skipFolder.Hotkey"
+                    class="shortCutKey" maxLength="1" disabled="true" />
+                </label>
+              </div>
+
+              <span class="separator" > </span>
+              <div class="hbox align_center">
+                <label> Display Format:
+                  <select id="menuQuickMoveFormat" sizetopopup="none" preference="qfpp-QuickMove-PathType"
+                    data-pref-name="premium.findFolder.folderPathDetail"
+                    disabled="true">
+                    <option value="0">Folder Name</option>
+                    <option value="1">Folder Name - Mail Account</option>
+                    <option value="2">Account - Folder Path</option>
+                    <option value="3">Folder Path</option>
+                    <option value="4">Folder URI</option>
+                  </select>
+                </label>
+                <label>Maximum path depth:
+                  <input type="number" id="quickmove-path-depth" title="Maximum number of folders displayed in folder path."
+                    class="num1digit" preference="qfpp-QuickMove-PathDepth"
+                    data-pref-name="premium.findFolder.maxPathItems" disabled="true" />
+                </label>
+              </div>
+
+              <div class="hbox">
+                <button id="quickMoveAdvanced" disabled="true">Advanced search settings…</button>
+              </div>
+              <div class="hbox">
+                <label class="categories themeable proFeature" title="Use the SHIFT key in order to select more than one category on the dropdown."><input type="checkbox" id="chkCategories"
+                  preference="qfpp-MultiCategory"
+                  data-pref-name="premium.categories.multiSelect"
+                  disabled="true">Support selecting multiple tab categories</label>
+              </div>
+            </div>
+          </fieldset>
+          <fieldset id="backupRestore" disabled="true">
+            <legend>Backup / Restore</legend>
+            <div class="vbox">
+              <div class="hbox">
+                <button id="btnSaveConfig">Save Configuration…</button>
+                <br class="spacer" flex="1">
+              </div>
+              <div class="hbox">
+                <button id="btnLoadConfig" disabled="true">Load Configuration…</button>
+                <br class="spacer" flex="1">
+              </div>
+              <label><input type="checkbox" id="chkConfigIncludeTabs"
+                preference="restoreConfigTabs" 
+                data-pref-name="restoreConfig.tabs"
+                disabled="true">Include QuickFolders Tabs</label>
+              <label><input type="checkbox" id="chkConfigIncludeGeneral"
+                preference="restoreConfigGeneral" 
+                data-pref-name="restoreConfig.general" 
+                disabled="true">Include general settings</label>
+              <label><input type="checkbox" id="chkConfigIncludeLayout"
+                preference="restoreConfigLayout" 
+                data-pref-name="restoreConfig.layout"
+                disabled="true">Include advanced and layout</label>
+            </div>
+          </fieldset>
+        </div>
+        <span class="separator" flex="1" > </span>
+
+      </section>      
+
+    </div>
+  </div>
+
+  <dialog id="confirmationDialog">
+    <form method="dialog">
+      <div id="confirmMessage"></div>
+      <menu>
+        <button value="cancel">Cancel</button>
+        <button id="confirmOk" value="ok">OK</button>
+      </menu>
+    </form>
+  </dialog>
+
+
+  
+  
+  
+  <!--  try to load preferences.mjs dynamically using import! -->
+  
+  
+  
+  
+  
+  
+  
+  
+
+  <script src="license-key-layout.js"></script>
+</body>
+
+</html>

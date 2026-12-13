@@ -222,8 +222,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "Gumb 'Premakni na naslednji e-poštni naslov' izbriše trenutno iskanje."
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "Odstrani ločila in simbole iz pridobljenih iskalnih izrazov"
+  },
   "findRelated.options.title": {
-    "message": "Параметры"
+    "message": "Globalne možnosti"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "Ohrani ločila v zajemnih skupinah"
   },
   "findRelated.prompt.enterPattern": {
     "message": "Za uporabo te funkcije je dovolj, da nastavite vsaj en iskalni vzorec."

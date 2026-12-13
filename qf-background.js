@@ -4,6 +4,7 @@ import { Licenser } from "./scripts/Licenser.mjs.js";
 import { openRegistrationTab } from "./html/registration/open-tab.mjs";
 import { resolveFeatureRequirement } from "./scripts/feature-licensing.mjs";
 import { createFolderFromDialog } from "./scripts/new-folder.mjs";
+import { cleanFindRelatedMatch } from "./scripts/find-related.mjs";
 // very nice config editor by John B:
 import * as webExtensionStorageEditor from "./scripts/webExtensionStorageEditor.mjs";
 
@@ -595,7 +596,13 @@ async function filterMailsRegex(searchOptions, tabId = null) {
     }
   }
 
-  const oldSearchVal = await Preferences.get("findRelated.lastSearchVal");
+  if (searchVal && Preferences.get("findRelated.behavior.stripSpecialCharacters")) {
+    const capture = searchOptions.preservePunctuation === true
+      ? { pattern: searchValue, group: Number(group), unicodeSets: regex.unicodeSets }
+      : undefined;
+    searchVal = cleanFindRelatedMatch(searchVal, capture);
+  }
+
   if (searchVal) {
     // Remember last extracted search term, so we can use this for a search reset
     // when user clicks "next unread message"

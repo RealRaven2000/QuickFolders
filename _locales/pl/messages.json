@@ -234,8 +234,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "Przycisk 'Przejdź do następnego e-maila' usuwa bieżące wyszukiwanie."
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "Usuń znaki interpunkcyjne i symbole z wyodrębnionych terminów wyszukiwania"
+  },
   "findRelated.options.title": {
-    "message": "Opcje"
+    "message": "Opcje globalne"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "Zachowaj znaki interpunkcyjne w grupach przechwytujących"
   },
   "findRelated.prompt.enterPattern": {
     "message": "Aby skorzystać z tej funkcji, wystarczy ustawić co najmniej jeden wzorzec wyszukiwania."

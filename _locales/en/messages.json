@@ -241,8 +241,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "'Move to Next mail' button clears the previous search."
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "Remove punctuation and symbols from extracted search terms"
+  },
   "findRelated.options.title": {
-    "message": "Options"
+    "message": "Global options"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "Preserve punctuation in capture groups"
   },
   "findRelated.prompt.enterPattern": {
     "message": "To use this feature, set up at least one search pattern."

@@ -207,8 +207,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "Тастер 'Прелази на следећи мејл' брише тренутну претрагу."
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "Уклони интерпункцију и симболе из издвојених појмова за претрагу"
+  },
   "findRelated.options.title": {
-    "message": "Опције"
+    "message": "Глобалне опције"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "Задржи интерпункцију у групама за хватање"
   },
   "findRelated.prompt.enterPattern": {
     "message": "Да бисте користили ову функцију, довољно је подесити бар један образац претраге."

@@ -242,8 +242,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "Le bouton 'Passer au mail suivant' efface la recherche actuelle."
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "Supprimer la ponctuation et les symboles des termes de recherche extraits"
+  },
   "findRelated.options.title": {
-    "message": "Options"
+    "message": "Options globales"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "Conserver la ponctuation dans les groupes de capture"
   },
   "findRelated.prompt.enterPattern": {
     "message": "Pour utiliser cette fonctionnalité, il vous suffit de configurer au moins un modèle de recherche."

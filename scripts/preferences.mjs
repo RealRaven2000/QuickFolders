@@ -84,11 +84,13 @@ export const Preferences = {
     "findRelated.list": "",
     "findRelated.pattern": "",
     "findRelated.group": 0,
+    "findRelated.preservePunctuation": false,
     "findRelated.searchSelected": '["subject"]',
     "findRelated.searchCriteria": '["subject","sender","recipients"]',
     "findRelated.lastSearchVal": "",
     "findRelated.behavior.goNextResetsSearch": false,
     "findRelated.behavior.selectPrevious": false,
+    "findRelated.behavior.stripSpecialCharacters": false,
     "findRelated.lastIdx": -1,
     "api.mailTabs.timeout": 5000,
     // === CURRENT FOLDER TOOLBAR ===

@@ -1424,27 +1424,26 @@ QuickFolders.Options = {
     }
   },
 
+  findRelatedConfigured: false,
+  findRelatedSave: Promise.resolve(),
+
   selectFindRelated_listItem: async function (evt) {
     function parseFields(arrayString) {
       const results = JSON.parse(arrayString || "[]");
 
       return results;
     }
-    let idx = evt.target.selectedIndex;
-    if (idx < 0) {
+    await this.findRelatedSave;
+    const findRelatedList = await this.loadFindRelated();
+    const item = findRelatedList.items[evt.target.selectedIndex];
+    if (!item) {
       return;
     }
-    let selOption = evt.target.selectedOptions[0]; // first in selection!
-    QuickFolders.Util.logDebug("selectFindRelated_listItem", evt, selOption);
-    if (isNaN(selOption.value)) {
-      return;
-    }
-    const selIndex = parseInt(selOption.value, 10);
-    let findRelatedList = await QuickFolders.Options.loadFindRelated();
-    const item = findRelatedList.items[selIndex];
     document.getElementById("findRelatedTitle").value = item.title;
     document.getElementById("findRelatedPattern").value = item.pattern;
     document.getElementById("findRelatedGroup").value = item.group;
+    document.getElementById("findRelatedPreservePunctuation").checked =
+      item.preservePunctuation === true;
     // now fill the checkbox options
     // subject, sender, recipients, body
     // the default term 'author' (wrong!) needs to be replaced with 'sender'
@@ -1483,11 +1482,26 @@ QuickFolders.Options = {
     }
     return findRelatedList;
   },
-  storeFindRelated: async function (findRel) {
+  storeFindRelated: async function (findRel, activeChanges = {}) {
+    await QuickFolders.Preferences.setPrefsGroup({
+      "findRelated.list": JSON.stringify(findRel),
+      ...activeChanges,
+    });
+  },
+
+  saveFindRelatedPunctuation: async function (index, checked) {
+    const findRelatedList = await this.loadFindRelated();
+    const item = findRelatedList.items[index];
+    if (!item) {
+      return;
+    }
+
+    item.preservePunctuation = checked;
     const prefs = QuickFolders.Preferences;
-    // load the different items
-    const jsonList = JSON.stringify(findRel);
-    await prefs.setStringPref("findRelated.list", jsonList);
+    const activeChanges = prefs.getIntPref("findRelated.lastIdx") === index
+      ? { "findRelated.preservePunctuation": checked }
+      : {};
+    await this.storeFindRelated(findRelatedList, activeChanges);
   },
 
   readFindRelatedFromUI: async function () {
@@ -1504,6 +1518,7 @@ QuickFolders.Options = {
       title: document.getElementById("findRelatedTitle").value,
       pattern: document.getElementById("findRelatedPattern").value,
       group: parseInt(document.getElementById("findRelatedGroup").value, 10) || 0,
+      preservePunctuation: document.getElementById("findRelatedPreservePunctuation").checked,
     };
     const searchSelectedFields = document
       .getElementById("searchSelectedFields")
@@ -1519,24 +1534,25 @@ QuickFolders.Options = {
 
   addFindRelated: async function () {
     const listElement = document.getElementById("findRelatedList");
-    const idx = listElement.selectedIndex;
-    if (idx < 0) {return;}
+    if (listElement.selectedIndex < 0) {
+      return;
+    }
 
     const search = await QuickFolders.Options.readFindRelatedFromUI();
+    await this.findRelatedSave;
     let findRelatedList = await QuickFolders.Options.loadFindRelated();
     
     QuickFolders.Util.logDebug("add to findRelated item:", {
       el: search,
     });
     findRelatedList.items.push(search);
-    const option = new Option(search.title, findRelatedList.length); 
-    option.value = listElement.options.length;
+    const option = new Option(search.title, listElement.options.length);
     listElement.options.add(option);
 
     QuickFolders.Util.logDebug("new findRelated item:", { search });
-    this.storeFindRelated(findRelatedList);
+    await this.storeFindRelated(findRelatedList);
     // select new element
-    listElement.value = option.value;
+    listElement.selectedIndex = listElement.options.length - 1;
   },
 
   updateFindRelated: async function () {
@@ -1547,6 +1563,7 @@ QuickFolders.Options = {
     if (idx < 0) {return;}
     const search = await QuickFolders.Options.readFindRelatedFromUI();
 
+    await this.findRelatedSave;
     let findRelatedList = await QuickFolders.Options.loadFindRelated();
     QuickFolders.Util.logDebug("update findRelated item:", { el: findRelatedList.items[idx] });
 
@@ -1576,14 +1593,21 @@ QuickFolders.Options = {
       index: idx,
       findRelatedList,
     });
-    // if current one changed -  force reselecting the menuitem
-    if (idx == (await QuickFolders.Preferences.getIntPref("findRelated.lastIdx"))) {
-      QuickFolders.Preferences.setIntPref("findRelated.lastIdx",-1);
+    const activeChanges = {};
+    if (idx === QuickFolders.Preferences.getIntPref("findRelated.lastIdx")) {
+      Object.assign(activeChanges, {
+        "findRelated.pattern": theElement.pattern,
+        "findRelated.group": theElement.group,
+        "findRelated.searchSelected": theElement.searchSelected,
+        "findRelated.searchCriteria": theElement.searchCriteria,
+        "findRelated.preservePunctuation": theElement.preservePunctuation,
+      });
     }
-    this.storeFindRelated(findRelatedList);
+    await this.storeFindRelated(findRelatedList, activeChanges);
   },
 
   removeFindRelated: async function () {
+    await this.findRelatedSave;
     QuickFolders.Util.logDebug("remove findRelated");
     const findRelatedList = await QuickFolders.Options.loadFindRelated();
     const listElement = document.getElementById("findRelatedList");
@@ -1593,10 +1617,13 @@ QuickFolders.Options = {
     const deleted = findRelatedList.items.splice(idx, 1); // returns array of deleted
     listElement.remove(idx);
     QuickFolders.Util.logDebug("removed item:", { ...deleted });
-    if (idx == (await QuickFolders.Preferences.getIntPref("findRelated.lastIdx"))) {
-      QuickFolders.Preferences.setIntPref("findRelated.lastIdx", -1);
+    const activeChanges = {};
+    const activeIndex = QuickFolders.Preferences.getIntPref("findRelated.lastIdx");
+    if (idx <= activeIndex) {
+      activeChanges["findRelated.lastIdx"] = idx === activeIndex ? -1 : activeIndex - 1;
     }
-    this.storeFindRelated(findRelatedList);
+    await this.storeFindRelated(findRelatedList, activeChanges);
+    await this.selectFindRelated_listItem({ target: listElement });
   },
 
   populateFindRelated: async function (listElement) {
@@ -1617,12 +1644,20 @@ QuickFolders.Options = {
   configureRelatedTab: async function () {
     // load the different items
     let findRelatedTab = document.querySelector(".qfFindRelated");
-    if (!findRelatedTab.getAttribute("collapsed")) {
+    if (!findRelatedTab.getAttribute("collapsed") && !this.findRelatedConfigured) {
+      this.findRelatedConfigured = true;
       let related = document.getElementById("findRelatedList");
       related.addEventListener("change", (evt) => {
         QuickFolders.Options.selectFindRelated_listItem(evt);
       });
       QuickFolders.Options.populateFindRelated(related);
+      document.getElementById("findRelatedPreservePunctuation").addEventListener("change", (evt) => {
+        const index = related.selectedIndex;
+        const checked = evt.target.checked;
+        this.findRelatedSave = this.findRelatedSave
+          .then(() => this.saveFindRelatedPunctuation(index, checked))
+          .catch((error) => QuickFolders.Util.logException("Saving Find Related punctuation", error));
+      });
       document.getElementById("addFindRelated").addEventListener("click", (_evt) => {
         QuickFolders.Options.addFindRelated();
       });

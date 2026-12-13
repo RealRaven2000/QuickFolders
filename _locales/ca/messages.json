@@ -223,8 +223,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "El botó 'Mou a l'email següent' esborra la cerca actual."
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "Elimina la puntuació i els símbols dels termes de cerca extrets"
+  },
   "findRelated.options.title": {
-    "message": "Opcions"
+    "message": "Opcions globals"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "Conserva la puntuació dels grups de captura"
   },
   "findRelated.prompt.enterPattern": {
     "message": "Per utilitzar aquesta funció, només cal que configureu almenys un patró de cerca."

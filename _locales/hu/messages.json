@@ -217,8 +217,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "'Ugrás a következő e-mailre' gomb törli a jelenlegi keresést."
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "Írásjelek és szimbólumok eltávolítása a kinyert keresőkifejezésekből"
+  },
   "findRelated.options.title": {
-    "message": "Beállítások"
+    "message": "Globális beállítások"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "Írásjelek megtartása a rögzítőcsoportokban"
   },
   "findRelated.prompt.enterPattern": {
     "message": "A funkció használatához legalább egy keresési mintát kell beállítani."

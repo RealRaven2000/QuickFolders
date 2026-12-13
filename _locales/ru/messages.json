@@ -234,8 +234,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "Кнопка 'Перейти к следующему письму' очищает текущий поиск."
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "Удалять знаки препинания и символы из извлечённых поисковых слов"
+  },
   "findRelated.options.title": {
-    "message": "Параметры"
+    "message": "Глобальные настройки"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "Сохранять знаки препинания в группах захвата"
   },
   "findRelated.prompt.enterPattern": {
     "message": "Чтобы использовать эту функцию, достаточно настроить хотя бы один шаблон поиска."

@@ -239,8 +239,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "Tlačítko 'Přejít na další e-mail' vymaže vyhledávání."
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "Odstranit interpunkci a symboly ze získaných vyhledávacích výrazů"
+  },
   "findRelated.options.title": {
-    "message": "Možnosti"
+    "message": "Globální nastavení"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "Zachovat interpunkci v zachytávacích skupinách"
   },
   "findRelated.prompt.enterPattern": {
     "message": "Pro použití této funkce nastavte alespoň jeden vyhledávací vzor."

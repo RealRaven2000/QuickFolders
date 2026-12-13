@@ -235,8 +235,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "Die Schaltfläche 'Gehe zur nächsten E-Mail' löscht die vorherige Suche."
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "Satzzeichen und Symbole aus den extrahierten Suchbegriffen entfernen"
+  },
   "findRelated.options.title": {
-    "message": "Optionen"
+    "message": "Globale Einstellungen"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "Satzzeichen in Erfassungsgruppen beibehalten"
   },
   "findRelated.prompt.enterPattern": {
     "message": "Um diese Funktion zu nutzen, richten Sie bitte mindestens ein Suchmuster ein."

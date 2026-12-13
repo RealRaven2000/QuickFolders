@@ -5903,6 +5903,7 @@ QuickFolders.Interface = {
     menuitem.setAttribute("label", search.title);
     menuitem.setAttribute("pattern", search.pattern);
     menuitem.setAttribute("group", search.group);
+    menuitem.setAttribute("preservePunctuation", search.preservePunctuation === true);
     menuitem.setAttribute("searchSelected", search.searchSelected);
     menuitem.setAttribute("searchCriteria", search.searchCriteria);
     // now add an event handler!
@@ -10669,6 +10670,8 @@ QuickFolders.Interface = {
           "findRelated.searchSelected": findRelItem.getAttribute("searchSelected"),
           "findRelated.searchCriteria": findRelItem.getAttribute("searchCriteria"),
           "findRelated.group": parseInt(findRelItem.getAttribute("group")),
+          "findRelated.preservePunctuation":
+            findRelItem.getAttribute("preservePunctuation") === "true",
         });
       }
       regexOption.pattern = QuickFolders.Preferences.getStringPref("findRelated.pattern");
@@ -10707,6 +10710,9 @@ QuickFolders.Interface = {
         QuickFolders.Preferences.getStringPref("findRelated.searchCriteria")
       );
       regexOption.group = QuickFolders.Preferences.getIntPref("findRelated.group");
+      regexOption.preservePunctuation = QuickFolders.Preferences.getBoolPref(
+        "findRelated.preservePunctuation"
+      );
       regexOption.pattern = QuickFolders.Preferences.getStringPref("findRelated.pattern");
     } catch (ex) {
       QuickFolders.Util.logException("invalid regex filter parameter!", ex);

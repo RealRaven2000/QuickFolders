@@ -234,8 +234,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "'前往下一封郵件'按鈕會清除當前搜尋。"
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "移除擷取出的搜尋詞中的標點和符號"
+  },
   "findRelated.options.title": {
-    "message": "選項"
+    "message": "全域選項"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "保留擷取群組中的標點符號"
   },
   "findRelated.prompt.enterPattern": {
     "message": "要使用此功能，您只需設定至少一個搜尋模式。"

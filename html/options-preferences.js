@@ -117,6 +117,10 @@ QuickFolders.Preferences = {
     return await PrefCache.set(key, v);
   },
 
+  setPrefsGroup: async function (settings) {
+    await PrefCache.setSettings(settings);
+  },
+
   setShowCurrentFolderToolbar: async function setShowCurrentFolderToolbar(b, selector) {
     let tag = "showCurrentFolderToolbar";
     if (selector) {
@@ -189,8 +193,8 @@ var PrefCache = {
     return this._data.settings?.[key];
   },
   set: async function (key, val) {
-    await this.syncFromStorage();
     if (key.startsWith("debug")) {
+      await this.syncFromStorage();
       // frontend key "debug" maps to "debugActive" in storage
       const storageKey = key === "debug" ? "debugActive" : key;
       const nextDebug = {
@@ -203,9 +207,13 @@ var PrefCache = {
       });
     }
 
+    return this.setSettings({ [key]: val });
+  },
+  setSettings: async function (settings) {
+    await this.syncFromStorage();
     const nextSettings = {
       ...(this._data.settings ?? {}),
-      [key]: val,
+      ...settings,
     };
     this._data.settings = nextSettings;
     return browser.storage.local.set({ settings: nextSettings });

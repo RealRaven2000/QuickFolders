@@ -234,8 +234,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "El botón 'Ir al siguiente correo' borra la búsqueda actual."
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "Quitar la puntuación y los símbolos de los términos de búsqueda extraídos"
+  },
   "findRelated.options.title": {
-    "message": "Opciones"
+    "message": "Opciones globales"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "Conservar la puntuación en los grupos de captura"
   },
   "findRelated.prompt.enterPattern": {
     "message": "Para usar esta función, solo necesitas configurar al menos un patrón de búsqueda."

@@ -234,8 +234,14 @@
   "findRelated.options.goNextResetsSearch": {
     "message": "Knappen 'Gå till nästa e-post' rensar den aktuella sökningen."
   },
+  "findRelated.options.stripSpecialCharacters": {
+    "message": "Ta bort skiljetecken och symboler från de extraherade söktermerna"
+  },
   "findRelated.options.title": {
-    "message": "Alternativ"
+    "message": "Globala alternativ"
+  },
+  "findRelated.preservePunctuation": {
+    "message": "Behåll skiljetecken i fångstgrupper"
   },
   "findRelated.prompt.enterPattern": {
     "message": "För att använda den här funktionen behöver du bara ställa in minst ett sökmönster."

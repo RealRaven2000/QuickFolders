@@ -105,6 +105,44 @@ QuickFolders.Interface = {
       QuickFolders.Util.$(hidden ? "QuickFolders-ShowPreview" : "QuickFolders-HidePreview")?.focus();
     }
   },
+  setSettingsPreviewRowLimit: function (enabled) {
+    const foldersBox = this.FoldersBox;
+    const pane = foldersBox?.parentElement;
+    if (!enabled) {
+      this.settingsPreviewResizeObserver?.disconnect();
+      this.settingsPreviewResizeObserver = null;
+      pane?.style.removeProperty("--qf-preview-folders-height");
+      return;
+    }
+    if (!pane || this.settingsPreviewResizeObserver) {
+      return;
+    }
+
+    this.settingsPreviewResizeObserver = new ResizeObserver(() => {
+      const boxTop = foldersBox.getBoundingClientRect().top;
+      let rows = 0;
+      let rowTop = -Infinity;
+      for (const item of foldersBox.children) {
+        const rect = item.getBoundingClientRect();
+        if (!rect.height) {
+          continue;
+        }
+        // Flex items in a row share a margin-box top, even with different theme margins.
+        const marginTop = parseFloat(window.getComputedStyle(item).marginTop) || 0;
+        const top = rect.top - marginTop;
+        if (top > rowTop + 0.5) {
+          rowTop = top;
+          rows++;
+          if (rows === 3) {
+            pane.style.setProperty("--qf-preview-folders-height", `${top - boxTop}px`);
+            return;
+          }
+        }
+      }
+      pane.style.removeProperty("--qf-preview-folders-height");
+    });
+    this.settingsPreviewResizeObserver.observe(foldersBox);
+  },
   get FoldersBox() {
     return QuickFolders.Util.$("QuickFolders-FoldersBox");
   },
@@ -2837,6 +2875,7 @@ QuickFolders.Interface = {
       toolbar.removeAttribute("preview");
       toolbar.removeAttribute("data-preview-mode");
     }
+    this.setSettingsPreviewRowLimit(Boolean(settingsPreview) && makeVisible);
     return makeVisible;
   },
 
@@ -9831,6 +9870,7 @@ QuickFolders.Interface = {
   },
 
   removeToolbarHiding: function () {
+    this.setSettingsPreviewRowLimit(false);
     let tabmail = QuickFolders.Util.$("tabmail");
     // we need to undo:
     if (this.TabMonitor) {
@@ -9855,6 +9895,7 @@ QuickFolders.Interface = {
     if (this.getSettingsPreview(util.$("tabmail")?.currentTabInfo)) {
       return this.toggleToolbar({ forceVisible: true, optionsMode: true });
     }
+    this.setSettingsPreviewRowLimit(false);
     this.showElement(this.PreviewLabel, false);
     this.showElement(util.$("QuickFolders-ShowPreview"), false);
     toolbar?.removeAttribute("preview");

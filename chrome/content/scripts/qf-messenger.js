@@ -36,7 +36,7 @@ async function onLoad(activatedWhileWindowOpen) {
     `============INJECT==========\nqf-messenger.js onLoad(${activatedWhileWindowOpen})`
   );
   // eslint-disable-next-line no-unused-vars
-  let layout = WL.injectCSS("chrome://quickfolders/content/quickfolders-layout.css?v=2");
+  let layout = WL.injectCSS("chrome://quickfolders/content/quickfolders-layout.css?v=5");
   // layout.setAttribute("title", "QuickFolderStyles");
   // eslint-disable-next-line no-unused-vars
   let layout2 = WL.injectCSS("chrome://quickfolders/content/quickfolders-tools.css");
@@ -57,7 +57,6 @@ async function onLoad(activatedWhileWindowOpen) {
       <toolbar
         id="QuickFolders-Toolbar"
         accesskey=""
-        style="display: flex !important;"
         toolbarname="QuickFolders Toolbar"
         class="toolbar-primary contentTabToolbar quickFoldersToolbar"
         dragdroparea="QuickFolders-FoldersBox"

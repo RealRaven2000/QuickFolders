@@ -17,3 +17,7 @@ Apply this release rule across the user's legacy Thunderbird add-ons, including 
 - If the live ATN version list cannot be read, report that limitation rather than claiming the highest accepted version was verified.
 - Keep the `preXX` suffix during preparation and testing; remove it only when the release is fully ready, immediately before the final release commits.
 - Across all of the user's add-ons, the user runs the XPI build themselves, typically using `build.bat`. Prepare changes for testing and let the user build; do not run the build or package an XPI unless they explicitly request it.
+
+## HTML prototypes
+
+- Include one compact, keyboard-accessible theme switch immediately before the version badge in future HTML prototypes. Use [`docs/prototype-theme.css`](docs/prototype-theme.css) and the [Find Related Mails prototype](docs/find%20related%20enhancements/prototype/find-related-help.html) as the example. Default to light mode and show the active theme as **Light mode** or **Dark mode** with a readable label in both themes.

@@ -1,0 +1,69 @@
+/*
+ * Settings prototype theme switch. Place its label directly before the version
+ * badge. The checkbox controls the page theme and stays in the keyboard order.
+ */
+:root {
+  color-scheme: light;
+}
+
+:root:has(#prototypeDarkMode:checked) {
+  color-scheme: dark;
+}
+
+#qf-options-header .prototypeThemeToggle {
+  position: relative;
+  gap: 0.4em;
+  margin-inline-end: 0.75em;
+  margin-block-end: 7px;
+  color: light-dark(#28364d, #f0f3f8);
+  font-size: 0.85em;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+#prototypeDarkMode {
+  position: absolute;
+  opacity: 0;
+}
+
+.prototypeThemeTrack {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  inline-size: 1.9em;
+  block-size: 1.1em;
+  padding-inline: 0.14em;
+  border: 1px solid light-dark(#7d8798, #a6c5ff);
+  border-radius: 1em;
+  background-color: light-dark(#e6ebf4, #a6c5ff);
+}
+
+.prototypeThemeTrack::before {
+  content: "";
+  inline-size: 0.65em;
+  block-size: 0.65em;
+  border-radius: 50%;
+  background-color: #3a4c65;
+}
+
+#prototypeDarkMode:checked + .prototypeThemeTrack {
+  justify-content: flex-end;
+}
+
+.prototypeThemeState {
+  display: grid;
+}
+
+.prototypeThemeState > span {
+  grid-area: 1 / 1;
+}
+
+#prototypeDarkMode:not(:checked) ~ .prototypeThemeState [data-theme="dark"],
+#prototypeDarkMode:checked ~ .prototypeThemeState [data-theme="light"] {
+  visibility: hidden;
+}
+
+#prototypeDarkMode:focus-visible + .prototypeThemeTrack {
+  outline: 2px solid light-dark(#416aaa, #9bbaf0);
+  outline-offset: 2px;
+}

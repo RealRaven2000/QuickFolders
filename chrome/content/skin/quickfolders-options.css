@@ -67,8 +67,98 @@ tabpanel input[type="color"] div {
 
 
 /* Options window */
+html:root {
+  font-family: system-ui, sans-serif;
+}
+
+:where(#qf-options-prefpane) :is(button, input, select, textarea) {
+  font-family: inherit;
+}
+
 #qf-options-prefpane {
+  --qf-settings-control-border: light-dark(#9598a3, #747785);
+  --qf-settings-checkbox-font-size: 0.96em;
+  --qf-settings-checkbox-row-gap: 0.15em;
+  --qf-settings-inline-gap: 0.4em;
+  --qf-settings-code-font: Consolas, "Courier New", monospace;
 	min-height: 400px;
+}
+
+#qf-options-prefpane #QuickFolders-Panels label:has(> input[type="checkbox"]) {
+  font-size: var(--qf-settings-checkbox-font-size);
+  line-height: 1.4;
+}
+
+#qf-options-prefpane #QuickFolders-Panels label > input[type="checkbox"] {
+  align-self: flex-start;
+  flex: none;
+  margin-block-start: 0.22em;
+}
+
+#QuickFolders-Panels label > input[type="number"] {
+  margin-inline: var(--qf-settings-inline-gap) 0.25em;
+}
+
+#QuickFolders-Options-Tabbox button[isTab] {
+  border: 1px solid var(--qf-settings-control-border);
+  border-radius: 0.6em 0.6em 0 0;
+}
+
+.settingsAction,
+#QuickFolders-Options-goPro button:not(#btnLicense):not(.configSettings) {
+  box-sizing: border-box;
+  padding: 7px 14px;
+  border: 1px solid #9299a3;
+  border-radius: 5px;
+  font: inherit;
+}
+
+.settingsAction {
+  min-block-size: 2.2em;
+  background-color: var(--button-background-color, light-dark(#ededf0, #34353d));
+  color: var(--button-text-color, inherit);
+  font-weight: normal;
+  cursor: pointer;
+}
+
+.settingsAction:focus-visible,
+#QuickFolders-Options-goPro button:not(#btnLicense):not(.configSettings):focus-visible {
+  outline: 2px solid #087bd8;
+  outline-offset: 2px;
+}
+
+button.settingsIconAction {
+  flex: none;
+  inline-size: 2.2em;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+#QuickFolders-Options-general {
+  --qf-min-block-height: 2.2em;
+
+  fieldset {
+    --border-color: color-mix(in srgb, currentColor 32%, transparent);
+    margin-block: 0.7em;
+    padding: 0.55em 0.9em 0.85em;
+  }
+
+  .vbox {
+    gap: var(--qf-settings-checkbox-row-gap);
+  }
+
+  .keyboard-shortcuts > .keynote {
+    margin-block-end: 0.55em;
+  }
+}
+
+#qf-options-prefpane :is(#QuickFolders-Options-general, #QuickFolders-Options-findRelated) label {
+  column-gap: 0.35em;
+
+  input[type="checkbox"] {
+    flex: none;
+  }
 }
 
 #qf-header-container {
@@ -97,7 +187,6 @@ tabpanel input[type="color"] div {
 	-moz-border-left-colors: ThreeDShadow ThreeDDarkShadow;
 	padding: 1px 8px;
 	color: white;
-	font-family: Calibri,sans-serif;
 	opacity: 0.85;
 }
 
@@ -157,11 +246,6 @@ hbox > textbox:not([multiline="true"]) {
 }
 hbox > button:not([isTab]) {
 	max-height: 3em !important;
-}
-
-#applyCurrentBackground {
-  width: auto;
-  box-sizing: content-box;
 }
 
 #chkCogWheel .checkbox-icon {
@@ -279,26 +363,33 @@ hbox.quickhelp-dbg {
 	max-width: 4em;
 }
 
-#copyFolders {
-	list-style-image: url("ico/copy-tabs.png");
-	-moz-image-region: rect(0px, 16px, 16px, 0px);
+.hbox.quickhelp-dbg {
+  flex-wrap: wrap;
+  gap: 0.35em;
 }
 
-#copyFolders label {
-	margin-left: 2px !important;
+#copyFolders,
+#pasteFolders {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+}
+
+#copyFolders::before,
+#pasteFolders::before {
+  content: "";
+  flex: none;
+  inline-size: 1em;
+  block-size: 1em;
+  background: var(--qf-clipboard-icon) center / contain no-repeat;
+}
+
+#copyFolders {
+  --qf-clipboard-icon: url("ico/copy.svg");
 }
 
 #pasteFolders {
-	min-width: 18px;
-	list-style-image: url("ico/pasteTabs.png");
-}
-
-#pasteFolders label {
-	display: none;
-}
-
-#pasteFolders:hover {
-	list-style-image: url("ico/pasteTabsActive.png");
+  --qf-clipboard-icon: url("ico/paste.svg");
 }
 
 
@@ -340,17 +431,12 @@ hbox.quickhelp-dbg {
   font-size: 10pt;
 	font-family: Consolas, Courier, monospace;
 }
-#txtLicenseKey {
-	height: 5.2em !important;
-	min-width: 45em; /* avoid "shrinking" too much in licenseKey only mode */
-}
-
 .niceFont,
 .niceFont .description,
 .niceFont button,
 .niceFont button label
 {
-  font-family: cambria, Georgia, serif;
+  font-family: inherit;
   font-size: 10.2pt;
 }
 
@@ -531,7 +617,7 @@ hbox.quickhelp-dbg {
 	max-height: 250px;
   margin-right: 1em;
 	overflow-y: scroll;
-	padding-right: 5px;
+  padding-inline: 0.5em 5px;
 }
 
 #mailCommandsCustomize {
@@ -582,10 +668,33 @@ hbox.quickhelp-dbg {
   flex-grow: 0;
 }
 
-#currentFolderBackgroundContainer,
-#currentFolderBackground,
+#currentFolderBackgroundContainer {
+  flex: 1 1 auto;
+  min-inline-size: 0;
+}
+
 #currentFolderStyle {
-	width: -moz-available;
+  flex-wrap: wrap;
+  gap: 0.45em 0.65em;
+}
+
+#currentFolderBackground {
+  flex: 1 1 24em;
+  min-inline-size: 0;
+  font-family: var(--qf-settings-code-font);
+}
+
+.currentFolderBackgroundActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45em 0.65em;
+  min-inline-size: 0;
+}
+
+#QuickFolders-CurrentFolder-Background-Select {
+  min-inline-size: 0;
+  max-inline-size: 100%;
 }
 
 /* from messenger
@@ -609,14 +718,20 @@ textbox[type="number"] .textbox-input {
 	margin: 0;
 }
 
-.num1digit {
-	max-width: 4.5em;
-	width: auto;
+input[type="number"]:is(.num1digit, .num2digits) {
+  box-sizing: border-box;
+  flex: none;
+  min-block-size: 1.8em;
+  padding-inline-start: 0.35em;
+  border: 1px solid var(--qf-settings-control-border);
 }
 
-.num2digits {
-	max-width: 5em;
-	width: auto;
+input[type="number"].num1digit {
+  inline-size: calc(2ch + 1.8rem);
+}
+
+input[type="number"].num2digits {
+  inline-size: calc(3ch + 1.8rem);
 }
 
 .num3digits {
@@ -634,8 +749,34 @@ textbox[type="number"] .textbox-input {
   grid-column-gap: 5px;
 }
 
-#colorsGrid {
-  grid-template-columns: auto 40px 40px auto; /* widths of columns */
+#qf-tweakColors {
+  --qf-color-control-gap: 0.4em;
+}
+
+#colorsGrid,
+#qf-StandardColors .tabColorPickerRow {
+  grid-template-columns: auto 40px 40px auto;
+  column-gap: var(--qf-color-control-gap);
+}
+
+#qf-flat-toolbar {
+  flex-wrap: wrap;
+  gap: 0.75em;
+}
+
+#qf-StandardColors .tabColorPaletteRow,
+#qf-individualColors,
+#qf-tweakColors .tabColorEffects {
+  flex-wrap: wrap;
+  gap: var(--qf-color-control-gap);
+}
+
+#qf-tweakRadius {
+  column-gap: 0.25em;
+}
+
+#qf-tweakToolbarBorder {
+  margin-inline-end: var(--qf-settings-inline-gap);
 }
 
 /* removed preferences.css */
@@ -665,24 +806,205 @@ input[type="checkbox"] {
 	appearance: checkbox !important;
 }
 
-/* listbox */
-#findRelatedList {
-	font-size: 0.9em;
-	padding: 0;
-	min-width: 12em;
+/* Find Related Mails */
+#QuickFolders-Options-findRelated {
+  --qf-min-block-height: 2.2em;
 }
 
-#findRelatedList option {
-	padding-inline: 0.8em;
+.findRelatedIntro {
+  display: flex;
+  align-items: center;
+  gap: 0.65em;
+  margin-block-end: 1em;
+  padding-block: 0.25em 0.85em;
+  border-block-end: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+
+  p {
+    margin: 0;
+    line-height: 1.5;
+  }
+}
+
+.findRelatedLayout {
+  display: grid;
+  grid-template-areas: "patterns actions editor";
+  grid-template-columns: minmax(12em, 1fr) max-content minmax(0, 2.6fr);
+  align-items: start;
+  gap: 1em;
+}
+
+.findRelatedPatterns,
+.findRelatedActions,
+.findRelatedEditor {
+  display: grid;
+  min-inline-size: 0;
+  gap: 0.55em;
+}
+
+.findRelatedPatterns { grid-area: patterns; }
+.findRelatedActions { grid-area: actions; }
+.findRelatedEditor { grid-area: editor; gap: 0.7em; }
+
+.findRelatedTextFields {
+  display: grid;
+  grid-template-columns: fit-content(11em) minmax(0, 1fr);
+  align-items: center;
+  gap: 0.65em;
+}
+
+.findRelatedRegex,
+.findRelatedCapture {
+  display: flex;
+  align-items: center;
+  gap: 0.55em;
+  min-inline-size: 0;
+}
+
+.findRelatedCapture {
+  flex-wrap: wrap;
+}
+
+#findRelatedTitle,
+#findRelatedPattern,
+#findRelatedGroup,
+#findRelatedList {
+  box-sizing: border-box;
+  min-inline-size: 0;
+  border: 1px solid var(--qf-settings-control-border);
+  border-radius: 0.3em;
+  padding-inline: 0.55em;
+}
+
+#findRelatedTitle,
+#findRelatedPattern {
+  inline-size: 100%;
+}
+
+#findRelatedPattern {
+  flex: 1;
+  font-family: var(--qf-settings-code-font);
 }
 
 #findRelatedGroup {
-	width: 7em;
+  inline-size: 6em;
+  min-block-size: var(--qf-min-block-height);
 }
 
-label.sectionlegend {
-	font-weight: bold;
-	margin-right: 1.5em;
+#findRelatedList {
+  inline-size: 100%;
+  padding: 0;
+}
+
+#findRelatedList option {
+  padding: 0.15em 0.65em;
+}
+
+@media (forced-colors: none) {
+  #findRelatedList option:checked {
+    /* Firefox applies its own background-color and color on focused list boxes. */
+    background-image:
+      linear-gradient(var(--selectedbackground, #33f) 0 0),
+      linear-gradient(Field 0 0);
+    -webkit-text-fill-color: var(--activecolor, #fff);
+  }
+}
+
+.findRelatedSearchFields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7em 1.65em;
+
+  > div {
+    display: grid;
+    align-content: start;
+    max-inline-size: 100%;
+    gap: var(--qf-settings-checkbox-row-gap);
+  }
+}
+
+.findRelatedGlobalOptions {
+  --border-color: color-mix(in srgb, currentColor 32%, transparent);
+  margin-block-start: 1em;
+  margin-inline: 0;
+  padding: 0.4em 0.75em 0.65em;
+
+  label + label {
+    margin-block-start: var(--qf-settings-checkbox-row-gap);
+  }
+}
+
+.findRelatedLayout .sectionlegend {
+  font-weight: bold;
+}
+
+#findRelatedPatternRow {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: center;
+}
+
+
+@media (max-width: 56rem) {
+  html:root {
+    font-size: calc(var(--font-size-root, 15px) * 0.85);
+  }
+
+  #qf-options-prefpane :where(
+    input:not([type="button"], [type="checkbox"], [type="color"], [type="radio"], [type="range"]),
+    select,
+    textarea
+  ) {
+    font-size: inherit;
+  }
+
+  #QuickFolders-Options-Tabbox button[isTab] {
+    padding: 5.4px 10.8px 5.4px 22.5px;
+  }
+
+  .settingsAction:not(.settingsIconAction),
+  #QuickFolders-Options-goPro button:not(#btnLicense):not(.configSettings) {
+    padding: 6.3px 12.6px;
+  }
+
+  #qf-options-header-description {
+    padding: 3.6px 7.2px !important;
+  }
+
+  #QuickFolders-Options-goPro button#btnLicense:not([collapsed="true"]) {
+    padding: 9px 18px;
+  }
+
+  #currentFolderBackgroundContainer .hbox:has(#leftSpacer) {
+    flex-wrap: wrap;
+    gap: 0.35em 0.75em;
+  }
+
+  #currentFolderBackgroundContainer .hbox:has(#leftSpacer) > .spacer {
+    display: none;
+  }
+
+  .findRelatedLayout {
+    grid-template-areas: "patterns actions" "editor editor";
+    grid-template-columns: minmax(0, 1fr) max-content;
+  }
+}
+
+@media (max-width: 34rem) {
+  .findRelatedLayout {
+    grid-template-areas: "patterns" "actions" "editor";
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .findRelatedActions {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .findRelatedTextFields {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.3em;
+  }
 }
   
   

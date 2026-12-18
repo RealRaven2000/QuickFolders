@@ -87,19 +87,19 @@ function formatAll(txt, { escapeHtml = false } = {}) {
       /\{support(?: ([\w\-]+))?\}/g,
       (dummy, topic) => `<a class='contactsupport' data-topic='${topic || ""}' href='#'>`
     )
-    .replace(/\{\/support\}/g, "</a>")
+    .replaceAll("{/support}", "</a>")
     // "switchtorelease" article link to be replaced with future announcement of compatibility for experimental Add-ons (RC only)
     // future: add "switchtoESR" link (once official announcement is made)
     .replace(
       /\{a (?:release|switchtorelease)\}/g,
       "<a href='https://blog.thunderbird.net/2025/03/thunderbird-release-channel-update/'>"
     )
-    .replace(
-      /\{a compatCheck\}/g,
+    .replaceAll(
+      "{a compatCheck}",
       "<a href='https://addons.thunderbird.net/thunderbird/addon/addon-compatibility-check/' class='native'>"
     )
-    .replace(
-      /\{a apiwork\}/g,
+    .replaceAll(
+      "{a apiwork}",
       "<a href='https://blog.thunderbird.net/2026/03/thunderbird-monthly-development-digest-march-2026/'>"
     )
     .replace(/\{L(?:\s+([^}]+))?\}/gi, (_, attrs) => {
@@ -107,22 +107,22 @@ function formatAll(txt, { escapeHtml = false } = {}) {
       return attrs ? `<li ${attrs}>` : "<li>";
     })
     .replace(/\{\/L\}/gi, "</li>")
-    .replace(/\{salesEnd\}/g, salesEnd)
-    .replace(/\{h3\}/g, "<h3>")
-    .replace(/\{\/h3\}/g, "</h3>")
-    .replace(/\{bold\}/g, "<b>")
-    .replace(/\{\/bold\}/g, "</b>")
+    .replaceAll("{salesEnd}", salesEnd)
+    .replaceAll("{h3}", "<h3>")
+    .replaceAll("{/h3}", "</h3>")
+    .replaceAll("{bold}", "<b>")
+    .replaceAll("{/bold}", "</b>")
     .replace(/\{b(?:\s+([^}]+))?\}(.*?)\{\/b\}/g, (_, attrs, content) => {
       const attrStr = attrs ? specialAttributes(attrs, content) : "";
       return attrStr ? `<b ${attrStr}>${content}</b>` : `<b>${content}</b>`;
     })
-    .replace(/\{hr\}/g, "<hr>")
-    .replace(/\{pre\}/g, "<pre>")
-    .replace(/\{preEnd\}/g, "</pre>")
+    .replaceAll("{hr}", "<hr>")
+    .replaceAll("{pre}", "<pre>")
+    .replaceAll("{preEnd}", "</pre>")
     .replace(/\{(?:i|italic)\}/g, "<i>")
     .replace(/\{\/(?:i|italic)\}/g, "</i>")
-    .replace(/\{emph\}/g, "<span class='important'>")
-    .replace(/\{\/emph\}/g, "</span>")
+    .replaceAll("{emph}", "<span class='important'>")
+    .replaceAll("{/emph}", "</span>")
     .replace(/\{\{(%.*?%)\}\}/g, "<code>$1</code>")
     .replace(/\{\{(.*?)\}\}/g, "<code param>$1</code>")
     .replace(/\{U\}/gi, "<ul>")
@@ -131,23 +131,23 @@ function formatAll(txt, { escapeHtml = false } = {}) {
       // attrs will be undefined if no class specified
       return attrs ? `<p ${attrs}>` : "<p>";
     })
-    .replace(
-      /\{ARelease\}/g,
+    .replaceAll(
+      "{ARelease}",
       "<a href='https://blog.thunderbird.net/2025/03/thunderbird-release-channel-update/'>"
     )
-    .replace(
-      /\{AcompatCheck\}/g,
+    .replaceAll(
+      "{AcompatCheck}",
       "<a href='https://addons.thunderbird.net/thunderbird/addon/addon-compatibility-check/' class='native'>"
     )
     .replace("$news.minimal$", () => messenger.i18n.getMessage("news.minimal"))
-    .replace(/\{\/A\}/g, "</a>")
+    .replaceAll("{/A}", "</a>")
     .replace(/\{\/P\}/gi, "</p>")
-    .replace(/\{aSnippets\}/g, "<a class='snippets-settings' href='#'>")
+    .replaceAll("{aSnippets}", "<a class='snippets-settings' href='#'>")
     .replace(/\{a ([^}]+?)\}/g, "<a $1>")
     .replace(/\{\/a\}/gi, "</a>")
     .replace(/\{br\}/gi, "<br>")
-    .replace(/\{sect\}/g, "</ul> <h3 class='section'>")
-    .replace(/\{\/sect\}/g, "</h3> <ul>")
+    .replaceAll("{sect}", "</ul> <h3 class='section'>")
+    .replaceAll("{/sect}", "</h3> <ul>")
     .replace(/\[issue (\d*)\]/g, "<a class='issue' no='$1' href='#'>[issue $1]</a>")
     .replace(/\[Bugzilla (\d*)\]/g, "<a class='bugzilla' no='$1' href='#'>[Bugzilla $1]</a>")
     .replace(/\[\[([^\]]+)\]\]/g, "<code class='keystroke'>$1</code>")

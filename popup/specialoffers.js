@@ -64,10 +64,10 @@ async function updateSpecialOffersFields(addonName) {
   let elementsSI = document.querySelectorAll(".specialOfferIntro"),
     txtSI = messenger.i18n
       .getMessage("special-offer-intro", addonName)
-      .replace(/\{bold\}/g, "<b>")
-      .replace(/\{\/bold\}/g, "</b>")
-      .replace(/\{b\}/g, "<b>")
-      .replace(/\{\/b\}/g, "</b>")
+      .replaceAll("{bold}", "<b>")
+      .replaceAll("{/bold}", "</b>")
+      .replaceAll("{b}", "<b>")
+      .replaceAll("{/b}", "</b>")
       .replace("{name}", userName);
   for (let el of elementsSI) {
     insertHtmlSafely(el, txtSI, true);
@@ -76,9 +76,9 @@ async function updateSpecialOffersFields(addonName) {
   let elementsC = document.querySelectorAll(".featureComparison"),
     txtComp = messenger.i18n
       .getMessage("licenseComparison")
-      .replace(/\{link\}/g, "<a id='compLink'>")
-      .replace(/\{link pro\}/g, "<a id='proLink'>")
-      .replace(/\{\/link\}/g, "</a>");
+      .replaceAll("{link}", "<a id='compLink'>")
+      .replaceAll("{link pro}", "<a id='proLink'>")
+      .replaceAll("{/link}", "</a>");
   for (let el of elementsC) {
     insertHtmlSafely(el, txtComp, true);
   }  
@@ -92,13 +92,13 @@ async function updateSpecialOffersFields(addonName) {
       specialOffer,
       messenger.i18n
         .getMessage("special-offer-content", [endSale, reduction])
-        .replace(/\{bold\}/g, "<b>")
-        .replace(/\{\/bold\}/g, "</b>")
-        .replace(/\{b\}/g, "<b>")
-        .replace(/\{\/b\}/g, "</b>")
-        .replace(/\{link\}/g, "<a id='stdLink'>")
-        .replace(/\{\/link\}/g, "</a>")
-        .replace(/\{link pro}/g, "<a id='proLink'>"),
+        .replaceAll("{bold}", "<b>")
+        .replaceAll("{/bold}", "</b>")
+        .replaceAll("{b}", "<b>")
+        .replaceAll("{/b}", "</b>")
+        .replaceAll("{link}", "<a id='stdLink'>")
+        .replaceAll("{/link}", "</a>")
+        .replaceAll("{link pro}", "<a id='proLink'>"),
       true
     );
   }
@@ -111,10 +111,10 @@ async function updateSpecialOffersFields(addonName) {
       specialRenew,
       messenger.i18n
         .getMessage("special-offer-renew", [endSale, reduction])
-        .replace(/\{bold\}/g, "<b>")
-        .replace(/\{\/bold\}/g, "</b>")
-        .replace(/\{b\}/g, "<b>")
-        .replace(/\{\/b\}/g, "</b>"),
+        .replaceAll("{bold}", "<b>")
+        .replaceAll("{/bold}", "</b>")
+        .replaceAll("{b}", "<b>")
+        .replaceAll("{/b}", "</b>"),
       true
     );
   }
@@ -127,12 +127,12 @@ async function updateSpecialOffersFields(addonName) {
       specialOfferUpgrade,
       messenger.i18n
         .getMessage("special-offer-upgrade", [endSale, REDUCTION_UPGRADE])
-        .replace(/\{bold\}/g, "<b>")
-        .replace(/\{\/bold\}/g, "</b>")
-        .replace(/\{b\}/g, "<b>")
-        .replace(/\{\/b\}/g, "</b>")
-        .replace(/\{link\}/g, "<a id='stdLink'>")
-        .replace(/\{\/link\}/g, "</a>"),
+        .replaceAll("{bold}", "<b>")
+        .replaceAll("{/bold}", "</b>")
+        .replaceAll("{b}", "<b>")
+        .replaceAll("{/b}", "</b>")
+        .replaceAll("{link}", "<a id='stdLink'>")
+        .replaceAll("{/link}", "</a>"),
       true
     );
   }

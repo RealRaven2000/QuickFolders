@@ -119,6 +119,134 @@ var Utilities = class extends ExtensionCommon.ExtensionAPI {
       const { nativeTab } = context.extension.tabManager.get(tabId);
       return nativeTab.chromeBrowser?.contentDocument?.getElementById("qfb-qs-textbox");
     };
+    const propertiesWindows = new Set();
+    const findTabOwner = parentContextId =>
+      Array.from(Services.wm.getEnumerator("mail:3pane")).find(
+        win => String(win.browsingContext.id) === parentContextId
+      );
+
+    const trackPropertiesWindow = (parent, popup, sourceTabId, folderURI) => {
+      propertiesWindows.add(popup);
+      const log = (...args) => console.log("QuickFolders [#738] tracking", ...args);
+      const tabmail = parent.document.getElementById("tabmail");
+      const sourceTab = tabmail.tabInfo.find(tab => tab.tabId === sourceTabId);
+      const ui = parent.QuickFolders.Interface;
+      let button = ui.propertiesAnchor?.deref();
+      let hidden = false;
+      let frameScale = null;
+      let inset = 0;
+      let lastPosition = "";
+      let lastProblem = "";
+      const report = problem => {
+        if (lastProblem !== problem) {
+          console.warn("QuickFolders [#738] tracking", problem);
+          lastProblem = problem;
+        }
+      };
+      const followTab = () => {
+        if (hidden || popup.closed || parent.closed || parent.windowState === parent.STATE_MINIMIZED ||
+            popup.windowState === popup.STATE_MINIMIZED || popup.windowState === popup.STATE_MAXIMIZED) {
+          return;
+        }
+        try {
+          if (!button?.isConnected || button.folder?.URI !== folderURI) {
+            button = ui.getButtonByFolder({ URI: folderURI });
+          }
+          if (!button?.isConnected) {
+            report("Waiting for the originating toolbar button");
+            return;
+          }
+          const rect = button.getBoundingClientRect();
+          if (!rect.width || !rect.height) {
+            report("The originating tab has no visible bounds");
+            return;
+          }
+          const owner = button.ownerDocument.defaultView;
+          const { availLeft, availTop, availWidth, availHeight } = owner.screen;
+          const x = Math.round(owner.mozInnerScreenX + rect.left);
+          const y = Math.round(owner.mozInnerScreenY + rect.bottom);
+          // Windows includes an invisible resize border in the outer frame.
+          // Inner and outer coordinates can round differently after moveTo().
+          // Measure once per display scale to avoid a position feedback loop.
+          if (frameScale !== popup.devicePixelRatio) {
+            frameScale = popup.devicePixelRatio;
+            inset = Math.max(0, Math.round(popup.mozInnerScreenX - popup.screenX));
+          }
+          const left = Math.max(availLeft - inset, Math.min(x - inset, availLeft + availWidth - popup.outerWidth));
+          const top = Math.max(availTop, Math.min(y, availTop + availHeight - popup.outerHeight));
+          const position = `${left},${top}`;
+          if (position !== lastPosition) {
+            popup.moveTo(left, top);
+            lastPosition = position;
+            lastProblem = "";
+            log("anchor", x, y, "inset", inset, "requested", left, top,
+              "actual", popup.screenX, popup.screenY);
+          }
+        } catch (error) {
+          report(error.message);
+        }
+      };
+      // Wait until the popup host has replaced its initial about:blank document.
+      // An unload of that temporary document must not detach the tracker.
+      let timer;
+      const start = () => {
+        log("attached", Boolean(button), popup.windowState);
+        followTab();
+        timer = parent.setInterval(followTab, 125);
+        parent.addEventListener("MozWindowPosChanged", followTab);
+        parent.addEventListener("resize", followTab);
+      };
+      const closePopup = () => {
+        if (!popup.closed) {
+          popup.close();
+        }
+      };
+      const monitor = {
+        onTabTitleChanged() {},
+        onTabSwitched(tab) {
+          if (popup.closed || hidden === (tab !== sourceTab)) {
+            return;
+          }
+          const baseWindow = popup.docShell.treeOwner.QueryInterface(Ci.nsIBaseWindow);
+          hidden = tab !== sourceTab;
+          if (!hidden) {
+            lastPosition = "";
+            followTab();
+          }
+          baseWindow.visibility = !hidden;
+        },
+        onTabClosing(tab) {
+          if (tab === sourceTab) {
+            closePopup();
+          }
+        },
+      };
+      parent.addEventListener("unload", closePopup, { once: true });
+      const detach = () => {
+        log("detached");
+        tabmail.unregisterTabMonitor(monitor);
+        parent.clearInterval(timer);
+        parent.removeEventListener("MozWindowPosChanged", followTab);
+        parent.removeEventListener("resize", followTab);
+        parent.removeEventListener("unload", closePopup);
+        propertiesWindows.delete(popup);
+      };
+      const ready = () => {
+        popup.addEventListener("unload", detach, { once: true });
+        if (!sourceTab || !tabmail.tabInfo.includes(sourceTab)) {
+          closePopup();
+          return;
+        }
+        tabmail.registerTabMonitor(monitor);
+        start();
+      };
+      if (popup.document.readyState === "complete" && popup.document.URL !== "about:blank") {
+        ready();
+      } else {
+        popup.addEventListener("load", ready, { once: true });
+      }
+    };
+
     const folderPasteSessions = new Map();
     const cloneFolders = entries => JSON.parse(JSON.stringify(entries));
     const renderFolderPreview = (win, entries, inOptions = true) => {
@@ -143,6 +271,12 @@ var Utilities = class extends ExtensionCommon.ExtensionAPI {
     };
     context.callOnClose({
       close() {
+        for (const popup of propertiesWindows) {
+          if (!popup.closed) {
+            popup.close();
+          }
+        }
+        propertiesWindows.clear();
         for (const windowId of folderPasteSessions.keys()) {
           cancelFolderPaste(windowId, false);
         }
@@ -159,6 +293,64 @@ var Utilities = class extends ExtensionCommon.ExtensionAPI {
 
     return {
       Utilities: {
+        async attachTabProperties(parentContextId, sourceTabId, folderURI, windowId) {
+          const parent = findTabOwner(parentContextId);
+          const popup = context.extension.windowManager.get(windowId, context).window;
+          if (!parent || parent.closed || !popup || popup.closed) {
+            return false;
+          }
+          trackPropertiesWindow(parent, popup, sourceTabId, folderURI);
+          return true;
+        },
+        async refreshTabProperties(entries) {
+          for (const win of Services.wm.getEnumerator("mail:3pane")) {
+            const qf = win.QuickFolders;
+            if (!qf?.Preferences?.cache || !qf.Interface) {
+              continue;
+            }
+            qf.Preferences.cache._model.folders = cloneFolders(entries);
+            renderFolderPreview(win, entries, false);
+          }
+        },
+        async openDependentTabProperties(
+          parentContextId, sourceTabId, folderURI, fragment, left, top, width, height
+        ) {
+          const parent = findTabOwner(parentContextId);
+          if (!parent || parent.closed) {
+            return false;
+          }
+
+          // Use Thunderbird's extension popup host with a non-modal native owner.
+          const url = context.extension.getURL("html/tab-properties.html") + "#" + fragment;
+          const action = {
+            action: "open",
+            allowScriptsToClose: true,
+            triggeringPrincipal: context.extension.principal,
+            tabs: [{ tabType: "contentTab", tabParams: { url, userContextId: 0 } }],
+          };
+          action.wrappedJSObject = action;
+          const options = Cc["@mozilla.org/hash-property-bag;1"].createInstance(
+            Ci.nsIWritablePropertyBag2
+          );
+          options.setPropertyAsBool("web-extension-popup-window", true);
+          const features = [
+            "chrome", "dialog=no", "dependent", "resizable", "titlebar", "close",
+            `left=${left}`, `top=${top}`, `outerWidth=${width}`, `outerHeight=${height}`,
+          ];
+          const popup = parent.openDialog(
+            "chrome://messenger/content/extensionPopup.xhtml",
+            "_blank",
+            features.join(","),
+            null,
+            options,
+            action
+          );
+          if (!popup) {
+            return false;
+          }
+          trackPropertiesWindow(parent, popup, sourceTabId, folderURI);
+          return true;
+        },
         async getQuickFilterSearchText(tabId) {
           return getQuickFilterSearchBox(tabId)?.value ?? "";
         },

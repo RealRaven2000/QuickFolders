@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuickFolders · Tab Specific Properties</title>
+  <link rel="stylesheet" href="../../prototype-theme.css">
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header id="qf-options-header">
+    <img src="../../../chrome/content/skin/ico/quickfolders-Icon.png" alt="">
+    <strong>QuickFolders</strong>
+    <select id="presentation" aria-label="Panel style">
+      <option value="callout">Callout</option>
+      <option value="window">Window caption</option>
+    </select>
+    <label class="prototypeThemeToggle">
+      <input type="checkbox" role="switch" id="prototypeDarkMode"
+             aria-label="Dark mode">
+      <span class="prototypeThemeTrack" aria-hidden="true"></span>
+      <span class="prototypeThemeState" aria-hidden="true">
+        <span data-theme="light">Light mode</span>
+        <span data-theme="dark">Dark mode</span>
+      </span>
+    </label>
+    <small>Prototype 1</small>
+  </header>
+  <nav aria-label="QuickFolders tabs">
+    <button data-category="Mail">Inbox</button>
+    <button data-category="Add-ons">QuickFolders</button>
+    <button data-category="Daily · Mozilla">SmartTemplates</button>
+    <button data-category="Add-ons">FiltaQuilla</button>
+    <button data-category="Social">ZombiekEys</button>
+    <button data-category="Mail">Support</button>
+    <button data-category="Projects">Releases</button>
+  </nav>
+  <main aria-hidden="true">
+    <aside>
+      <b>Folders</b>
+      <p>▾　Personal</p>
+      <div>　 ✉　Inbox</div>
+      <div>　 ➤　Sent</div>
+      <div>　 ▤　Drafts</div>
+      <p>▾　Add-ons</p>
+      <div>　 QuickFolders</div>
+      <div id="folder">　 SmartTemplates</div>
+      <div>　 FiltaQuilla</div>
+      <div>　 Support</div>
+      <div>　 Archives</div>
+    </aside>
+    <section>
+      <h2 id="mailbox">SmartTemplates</h2>
+      <div id="messages"></div>
+    </section>
+    <article>
+      <h2>Feedback on the latest build</h2>
+      <b>Alex Morgan</b>
+      <p>To me</p>
+      <hr>
+      <p>Hi,</p>
+      <p>I tested the latest build in both themes. The updated icons
+        are much easier to recognize now.</p>
+      <p>Thanks,<br>Alex</p>
+    </article>
+  </main>
+  <div id="panel" role="dialog" aria-labelledby="heading" hidden>
+    <header>
+      <div>
+        <strong id="heading">Tab Specific Properties</strong>
+        <div id="context"></div>
+      </div>
+      <button type="button" id="close" aria-label="Close">×</button>
+    </header>
+    <form id="settings">
+      <div class="scroll">
+        <fieldset>
+          <legend>Default Email Fields</legend>
+          <label class="row">From
+            <select name="sender">
+              <option>Account Default Identity</option>
+              <option>Support &lt;support@example.org&gt;</option>
+              <option>Alex &lt;alex@example.org&gt;</option>
+            </select>
+          </label>
+          <label class="row">To
+            <input name="recipient" placeholder="Email address">
+          </label>
+          <label><input type="checkbox" name="recursive">Also apply to subfolders</label>
+        </fieldset>
+        <fieldset>
+          <legend>Advanced Tab Behavior</legend>
+          <div class="pair">
+            <label><input type="checkbox" name="unread">Hide Unread Status</label>
+            <label><input type="checkbox" name="count">Hide Count of Mails</label>
+          </div>
+          <label><input type="checkbox" name="omit">Omit from quickJump / quickMove</label>
+          <label><input type="checkbox" name="mark">Set mail to unread</label>
+        </fieldset>
+        <fieldset>
+          <legend>Tab Appearance</legend>
+          <label><input type="checkbox" name="custom">Custom CSS</label>
+          <label class="row">Background
+            <input name="background" placeholder="e.g. #2366aa">
+          </label>
+          <div class="colors">
+            <label class="row">Text color
+              <input name="ink" value="#ffffff">
+            </label>
+            <input type="color" name="picker" value="#ffffff" aria-label="Pick text color">
+          </div>
+          <div class="pair">
+            <label><input type="checkbox" name="palette">Custom Palette</label>
+            <select name="scheme" aria-label="Palette">
+              <option>Standard Palette</option>
+              <option>2 Colors</option>
+            </select>
+          </div>
+        </fieldset>
+      </div>
+      <footer>
+        <button type="reset">Reset to Defaults</button>
+        <output aria-live="polite"></output>
+        <button type="button" id="apply">Apply</button>
+        <button class="primary">OK</button>
+      </footer>
+    </form>
+  </div>
+  <script src="panel.js"></script>
+</body>
+</html>

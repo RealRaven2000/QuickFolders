@@ -4230,7 +4230,40 @@ QuickFolders.Interface = {
     let forceRaised = false; // for testing alwaysRaised
 
     QuickFolders.Util.logDebug(rect);
-    if (isHTMLprops) {
+    if (QuickFolders.Preferences.isDebugOption("advancedTabProperties.html")) {
+      const owner = button.ownerDocument?.defaultView ?? window;
+      const width = Math.min(480, owner.screen.availWidth);
+      const height = Math.min(650, owner.screen.availHeight);
+      const left = Math.round(owner.mozInnerScreenX + rect.left);
+      const top = Math.round(owner.mozInnerScreenY + rect.bottom);
+      const { availLeft, availTop, availWidth, availHeight } = owner.screen;
+      const style = owner.getComputedStyle(button);
+      // Remember the actual trigger even when the toolbar index omits it.
+      this.propertiesAnchor = new WeakRef(button);
+      util.notifyTools.notifyBackground({
+        func: "previewTabProperties",
+        folderURI,
+        properties: {
+          flags: entry?.flags || 0,
+          fromIdentity: entry?.fromIdentity || "default",
+          toAddress: entry?.toAddress || "",
+          cssBack: entry?.cssBack || "",
+          cssColor: entry?.cssColor || "",
+          customPalette: entry?.customPalette ?? null,
+        },
+        flagMasks: util.ADVANCED_FLAGS,
+        parentContextId: String(owner.browsingContext.top.id),
+        sourceTabId: owner.top.document.getElementById("tabmail").currentTabInfo.tabId,
+        tabColor: style.backgroundColor,
+        tabImage: style.backgroundImage,
+        tabName: entry?.name || folder.prettyName,
+        categories: entry?.category || "",
+        left: Math.max(availLeft, Math.min(left, availLeft + availWidth - width)),
+        top: Math.max(availTop, Math.min(top, availTop + availHeight - height)),
+        width,
+        height,
+      });
+    } else if (isHTMLprops) {
       QuickFolders.Util.notifyTools.notifyBackground({
         func: "openAdvancedProps",
         folderURI,

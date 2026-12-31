@@ -3,6 +3,41 @@
     "namespace": "Utilities",
     "functions": [
       {
+        "name": "attachTabProperties",
+        "type": "function",
+        "async": true,
+        "parameters": [
+          { "name": "parentContextId", "type": "string" },
+          { "name": "sourceTabId", "type": "integer" },
+          { "name": "folderURI", "type": "string" },
+          { "name": "windowId", "type": "integer" }
+        ]
+      },
+      {
+        "name": "refreshTabProperties",
+        "type": "function",
+        "async": true,
+        "parameters": [
+          { "name": "entries", "type": "array", "items": { "type": "object", "additionalProperties": true } }
+        ]
+      },
+      {
+        "name": "openDependentTabProperties",
+        "type": "function",
+        "async": true,
+        "description": "Open the properties preview above the originating mail window.",
+        "parameters": [
+          { "name": "parentContextId", "type": "string" },
+          { "name": "sourceTabId", "type": "integer" },
+          { "name": "folderURI", "type": "string" },
+          { "name": "fragment", "type": "string" },
+          { "name": "left", "type": "integer" },
+          { "name": "top", "type": "integer" },
+          { "name": "width", "type": "integer" },
+          { "name": "height", "type": "integer" }
+        ]
+      },
+      {
         "name": "getQuickFilterSearchText",
         "type": "function",
         "async": true,

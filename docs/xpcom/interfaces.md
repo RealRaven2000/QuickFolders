@@ -114,3 +114,21 @@ In both pinned builds above, `specialTabs.js` assigns the content tab's browser 
 | 7 | `allowUndo` | `boolean` |
 
 [Current declaration](https://searchfox.org/comm-central/source/mailnews/base/public/nsIMsgCopyService.idl#102)
+
+## #738 Tab properties window ownership
+
+The *Tab Specific Properties* experiment in `chrome/content/api/Utilities/implementation.js` uses the native Thunderbird tab captured by `onAdvancedProperties` in `chrome/content/quickfolders-interface.js`. The ID is local to the originating mail window. Zero is a valid tab ID.
+
+| Thunderbird tabmail hook | Arguments and result |
+| --- | --- |
+| `tabmail.registerTabMonitor(monitor)` | JavaScript monitor object, returns void. Registration calls `onTabSwitched(currentTabInfo, null)` immediately when tabs exist. |
+| `monitor.onTabSwitched(tab, oldTab)` | Native tab info and previous native tab info or null, returns void. Compare the first argument with the captured tab object. |
+| `monitor.onTabClosing(tab)` | Native tab info, returns void. Close the popup only for its owner. |
+| `tabmail.unregisterTabMonitor(monitor)` | Same monitor object, returns void. Called on popup unload. |
+
+| Native popup interface | Declaration and use |
+| --- | --- |
+| `popup.docShell.treeOwner.QueryInterface(Ci.nsIBaseWindow)` | `nsISupports.QueryInterface(in nsIIDRef uuid)` returns the requested interface. The receiver is inferred from the popup host. |
+| `nsIBaseWindow.visibility` | Read/write boolean. Assign `!hidden` in `onTabSwitched` to preserve the loaded form and its draft. |
+
+Checked the tab monitor callbacks in the installed Thunderbird 162.0 desktop build 20261203224436, Thunderbird revision `4f1c76d0853703f391527c838ebf861567971702`, Gecko revision `29183ffe834af8f8622376858e079aa4585c2c1f`. The [Gecko declaration](https://searchfox.org/mozilla-central/source/widget/nsIBaseWindow.idl) defines visibility. ESR 140 and native hide/show behavior still need verification. Check switching away, returning with edits intact, and closing the originating tab while the popup is hidden.

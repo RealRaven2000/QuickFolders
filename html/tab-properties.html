@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <title>Advanced Properties</title>
+  <link rel="stylesheet" href="tab-properties.css">
+</head>
+<body>
+  <div id="panel" role="dialog" aria-labelledby="heading">
+    <header>
+      <div>
+        <div id="heading">
+          <strong id="tabName"></strong>
+          <span>– Advanced Properties</span>
+        </div>
+        <div id="context"></div>
+      </div>
+      <button type="button" id="close" aria-label="Close">×</button>
+    </header>
+    <form id="settings" autocomplete="off">
+      <div class="scroll" hidden>
+        <fieldset>
+          <legend>Default Email Fields</legend>
+          <label class="row">From
+            <select name="sender">
+              <option value="default">Account Default Identity</option>
+            </select>
+          </label>
+          <label class="row">To
+            <input name="recipient" placeholder="Email address">
+          </label>
+          <label><input type="checkbox" name="recursive">Also apply to subfolders</label>
+        </fieldset>
+        <fieldset>
+          <legend>Advanced Tab Behavior</legend>
+          <div class="pair">
+            <label><input type="checkbox" name="unread">Hide Unread Status</label>
+            <label><input type="checkbox" name="count">Hide Count of Mails</label>
+          </div>
+          <label><input type="checkbox" name="omit">Omit from quickJump / quickMove</label>
+          <label><input type="checkbox" name="mark">Set mail to unread</label>
+        </fieldset>
+        <fieldset>
+          <legend>Tab Appearance</legend>
+          <label><input type="checkbox" name="custom">Custom CSS</label>
+          <label class="row">Background
+            <input name="background" placeholder="e.g. #2366aa">
+          </label>
+          <div class="colors">
+            <label class="row">Text color
+              <input name="ink" value="#ffffff">
+            </label>
+            <input type="color" name="picker" value="#ffffff" aria-label="Pick text color">
+          </div>
+          <div class="pair">
+            <label><input type="checkbox" name="palette">Custom Palette</label>
+            <select name="scheme" aria-label="Palette">
+              <option value="1">Standard Palette</option>
+              <option value="0">2 Colors</option>
+              <option value="2">Pastel</option>
+              <option value="3">Night</option>
+            </select>
+          </div>
+        </fieldset>
+      </div>
+      <footer>
+        <button type="reset">Reset to Defaults</button>
+        <output aria-live="polite">Loading tab properties…</output>
+        <button type="button" id="apply">Apply</button>
+        <button type="submit" class="primary">OK</button>
+      </footer>
+    </form>
+  </div>
+  <script src="tab-properties.js"></script>
+</body>
+</html>

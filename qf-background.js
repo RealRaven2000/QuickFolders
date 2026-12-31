@@ -1,3 +1,4 @@
+import { mergeTabProperties } from "./scripts/tab-properties.mjs";
 import { Preferences } from "./scripts/preferences.mjs";
 import * as util from "./scripts/qf-util.mjs.js";
 import { Licenser } from "./scripts/Licenser.mjs.js";
@@ -1413,6 +1414,88 @@ async function notificationHandler(data) {
       }
       break;
 
+    case "saveTabProperties": {
+      // Serialize read/merge/write cycles from simultaneous property dialogs.
+      const save = tabPropertyWrite.then(async () => {
+        const { model } = await messenger.storage.local.get("model");
+        const folders = model?.folders;
+        const index = folders?.findIndex(entry => entry.uri === data.folderURI) ?? -1;
+        if (index < 0 || !data.folderURI) {
+          throw new Error("The folder tab was moved or deleted. Reopen its properties.");
+        }
+        const original = Preferences._model.folders;
+        folders[index] = mergeTabProperties(folders[index], data.before, data.after);
+        if (!(await Preferences.setModelFolders(folders))) {
+          Preferences._model.folders = original;
+          throw new Error("Could not save tab properties.");
+        }
+        try {
+          await messenger.Utilities.refreshTabProperties(folders);
+          return { ok: true };
+        } catch (error) {
+          console.error("Could not refresh tab properties", error);
+          return { ok: true, warning: "Saved, but the toolbar refresh failed." };
+        }
+      });
+      tabPropertyWrite = save.catch(error => ({ ok: false, error: error.message }));
+      return tabPropertyWrite;
+    }
+
+    case "getTabPropertiesPreview": {
+      const snapshot = tabPropertyPreviews.get(data.token);
+      if (!snapshot) {
+        return null;
+      }
+      tabPropertyPreviews.delete(data.token);
+      return snapshot;
+    }
+
+    case "previewTabProperties": {
+      const { tabName, categories, left, top, width, height } = data;
+      // Keep the editable values out of the URL and expire unopened previews.
+      const token = crypto.randomUUID();
+      tabPropertyPreviews.set(token, {
+        folderURI: data.folderURI,
+        properties: data.properties,
+        flagMasks: data.flagMasks,
+      });
+      setTimeout(() => {
+        tabPropertyPreviews.delete(token);
+      }, 60000);
+      const params = new URLSearchParams({ tabName, categories, token });
+      params.set("tabColor", data.tabColor);
+      // Keep external and privileged image URLs out of the popup.
+      if (/^(repeating-)?linear-gradient\(/i.test(data.tabImage) && !/url\(/i.test(data.tabImage)) {
+        params.set("tabImage", data.tabImage);
+      }
+      // The standard windows API cannot specify a native owner.
+      try {
+        if (await messenger.Utilities.openDependentTabProperties(
+          data.parentContextId, data.sourceTabId, data.folderURI, params.toString(),
+          left, top, width, height
+        )) {
+          break;
+        }
+      } catch (error) {
+        console.warn("Could not open dependent properties window", error);
+      }
+      const popup = await messenger.windows.create({
+        type: "popup",
+        url: `/html/tab-properties.html#${params}`,
+        left,
+        top,
+        width,
+        height,
+        allowScriptsToClose: true,
+      });
+      if (!(await messenger.Utilities.attachTabProperties(
+        data.parentContextId, data.sourceTabId, data.folderURI, popup.id
+      ))) {
+        console.warn("QuickFolders: properties popup could not find its originating mail window.");
+      }
+      break;
+    }
+
     case "openAdvancedProps":
       {
         let params = new URLSearchParams();
@@ -1862,7 +1945,11 @@ async function displayUpdateMessage() {
 const prefsReady = Preferences.init(); // pending
 
 // Register before license validation so restored extension tabs can wait for startup.
+let tabPropertyWrite = Promise.resolve();
+const tabPropertyPreviews = new Map();
 const msg_commands = [
+  "getTabPropertiesPreview",
+  "saveTabProperties",
   "currentDeckUpdate",
   "getLicenseInfo",
   "copyFolderEntries",

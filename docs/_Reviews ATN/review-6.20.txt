@@ -1,0 +1,9 @@
+Thank you for your contribution, it will be approved shortly. We kindly ask you to resolve the following issues with your next release:
+
+1) An icon shipped inside this add-on imitates or incorporates a Mozilla trademark (the Thunderbird, Firefox or Mozilla logo), which is not allowed under Mozilla’s Trademark Policy (https://www.mozilla.org/foundation/trademarks/policy/). Please use a distinct icon and submit a new version.
+ - chrome/content/skin/ico/TB-symbolic.svg - Monochrome copy of the Thunderbird bird-and-envelope logo, used as a menu item icon via list-style-image in quickfolders-layout.css.
+
+2) Please add a privacy policy to this add-on, or extend the existing one, so that it details which user data is being sent and to what services. The critical things to describe in the policy are how your extension collects, uses, stores, shares or discloses information about people. If your add-on makes it apparent to websites that it is installed, this must also be mentioned. The policy should be about the extension only, not a copy of the website’s privacy policy. It should also be the actual text, as opposed to a link to a privacy policy on a website. The privacy policy can be added in the add-on settings under "Manage Authors & License" on addons.thunderbird.net. For more information, please check our Review Policies [1], and Mozilla’s own privacy policy [2] as an example.
+[1]: https://thunderbird.github.io/atn-review-policy/#data-disclosure-collection-and-management
+[2]: https://www.mozilla.org/en-US/privacy/
+ - chrome/content/quickfolders-util.js:1667 - Links opened to quickfolders.org (version page, home page and others) get a user=std, user=pro or user=proRenew parameter appended, which tells the developer's site the user's license tier and expiry status.

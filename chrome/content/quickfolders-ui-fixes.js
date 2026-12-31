@@ -32,7 +32,7 @@
   // Deals with [issue 602] Thunderbird 143: all menu icons of all popups broken
   if (isPoly143) {
     Util.logDebug("injecting quickfolders-143.css ...");
-    willy.injectCSS("chrome://quickfolders/content/skin/quickfolders-143.css?v=5");
+    willy.injectCSS("chrome://quickfolders/content/skin/quickfolders-143.css?v=11");
   }
 
   // Future regression patches can be added here

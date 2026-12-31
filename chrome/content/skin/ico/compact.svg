@@ -1,6 +1,24 @@
 <!-- This Source Code Form is subject to the terms of the Mozilla Public
    - License, v. 2.0. If a copy of the MPL was not distributed with this
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="context-fill" fill-opacity="context-fill-opacity">
-  <path d="M5 1v2h1v1H5a3 3 0 00-3 3h2a1 1 0 011-1h6a1 1 0 011 1v5a1 1 0 01-1 1H5a1 1 0 01-1-1H2a3 3 0 003 3h6a3 3 0 003-3V7a3 3 0 00-3-3H8V3h1V1zM0 8v3h6V8z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+     viewBox="0 0 16 16" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="frame" x2="0" y2="1">
+      <stop stop-color="#98d9ff"/>
+      <stop offset=".45" stop-color="#509ee3"/>
+      <stop offset="1" stop-color="#3175bd"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#536779" fill="#dce6ef">
+    <path d="M4.5 1.5h2v7h-2z"/>
+    <path d="M2.5 1.5h6" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M3 4.5l4-1M3 6.5l4-1" stroke-width=".8"/>
+  </g>
+  <path fill="url(#frame)" stroke="#205891"
+        d="M2.5 3.5h9a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4h-9v-3h9
+           q1 0 1-1v-4q0-1-1-1h-9Z"/>
+  <path fill="none" stroke="#c3eaff" d="M3 4.5h8.5q3 0 3 3v4"/>
+  <path fill="#ffc44c" stroke="#946018" d="M2.5 8.5h6v2h-6Z"/>
+  <path stroke="#fff1ab" d="M3 9h5"/>
 </svg>

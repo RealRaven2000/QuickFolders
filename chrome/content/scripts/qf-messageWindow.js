@@ -17,13 +17,13 @@ Services.scriptloader.loadSubScript("chrome://quickfolders/content/qf-styles.js"
 var mylisteners = {};
 
 function onLoad(activatedWhileWindowOpen) {
-  let layout = WL.injectCSS("chrome://quickfolders/content/quickfolders-layout.css");
+  let layout = WL.injectCSS("chrome://quickfolders/content/quickfolders-layout.css?v=15");
   layout.setAttribute("title", "QuickFolderStyles");
   WL.injectCSS("chrome://quickfolders/content/quickfolders-tools.css");
   WL.injectCSS("chrome://quickfolders/content/skin/quickfolders-quickMove.css");
   
   // version specific:
-  WL.injectCSS("chrome://quickfolders-skins/content/qf-current.css");
+  WL.injectCSS("chrome://quickfolders-skins/content/qf-current.css?v=1");
   
   let layout1 = WL.injectCSS("chrome://quickfolders/content/quickfolders-palettes.css");
   layout1.setAttribute("title", "QuickFolderPalettes");

@@ -10,7 +10,7 @@
 }
 
 #QF_folderPaneContext-downloadAll {
-  --menuitem-icon: url("chrome://messenger/skin/icons/getmsg.svg") !important;
+  --menuitem-icon: url("chrome://quickfolders/content/skin/ico/download-folder.svg") !important;
   -moz-context-properties: fill, fill-opacity;
   fill: currentColor;
 }
@@ -46,4 +46,20 @@ menuitem.cmd[tagName="qfPreviewToolbar"] {
 
 menuitem.cmd[tagName="qfHidePreviewToolbar"] {
   --menuitem-icon: url("chrome://quickfolders/content/skin/ico/navigation-bar-hide.svg") !important;
+}
+
+menuitem.cmd[tag="qfRename"], menuitem.mailCmd[tag="qfRename"] {
+  --menuitem-icon: url("chrome://quickfolders/content/skin/ico/rename-tab.svg") !important;
+}
+
+menupopup.QuickFolders-folder-popup menuitem#quickFolders-openFolderLocation {
+  --menuitem-icon: url("chrome://quickfolders/content/skin/ico/explore-folder.svg") !important;
+}
+
+#quickFoldersCommands {
+  --menuitem-icon: url("chrome://quickfolders/content/skin/ico/tab-commands.svg") !important;
+}
+
+#quickFoldersMailFolderCommands {
+  --menuitem-icon: url("chrome://quickfolders/content/skin/ico/folder-shortcut.svg") !important;
 }

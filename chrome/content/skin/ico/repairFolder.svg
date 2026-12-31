@@ -1,30 +1,14 @@
-<!-- This Source Code Form is subject to the terms of the Mozilla Public
-   - License, v. 2.0. If a copy of the MPL was not distributed with this
-   - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
-<svg xmlns="http://www.w3.org/2000/svg" height="16" width="16">
-  <style>
-    :root {
-      --fill-opacity: context-fill-opacity;
-    }
-
-    path {
-      --basiccolor: context-fill rgb(20,20,20);
-      --fill: var(--basiccolor);
-      --new-highlight: #9d1604;
-    }
-    @media (prefers-color-scheme: dark) {
-      path {
-        --basiccolor: context-fill rgb(251,251,254);
-        --fill: var(--basiccolor);
-        --new-highlight: #fa026e;
-      }
-    }
-  </style>  
-  <path 
-    style="fill:var(--fill);fill-opacity:var(--fill-opacity);"
-    d="M8 1c-1.79 0-3.58.68-4.95 2.05l2.12 2.12a4.02 4.02 0 015.67 0l2.12-2.12A6.98 6.98 0 008.01.99zm-2.83 9.83l-2.12 2.12a7 7 0 009.9 0l-2.12-2.12a4 4 0 01-5.66 0z"/>
-  <path 
-    style="fill:var(--new-highlight);"
-    d="M3.05 3.05a7 7 0 000 9.9l2.12-2.12a4.01 4.01 0 010-5.66L3.05 3.05zm9.9 0l-2.12 2.12a4 4 0 010 5.66l2.12 2.12a7 7 0 000-9.9z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+     viewBox="0 0 16 16" stroke-linejoin="round">
+  <g transform="rotate(-45 8 8)" stroke="#42576b">
+    <path fill="#dbe5ed" d="M7 8V1L6.6-1 7-2h2l.4 1L9 1v7Z"/>
+    <rect x="5.8" y="8" width="4.4" height="9.8" rx="2" fill="#278fee" stroke="#154d8a"/>
+    <path d="M7.2 10v5.5" stroke="#99e0ff" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(45 8 8)" stroke="#42576b">
+    <path fill="#c6d6e4" fill-rule="evenodd"
+          d="M6.5 4Q3 2 6.4-2v3.6h3.2V-2Q13 2 9.5 4v9
+             a2.5 2.5 0 1 1-3 0Z M7 15a1 1 0 1 0 2 0 1 1 0 1 0-2 0Z"/>
+    <path d="M7.3 4v8.5" stroke="white"/>
+  </g>
 </svg>
-

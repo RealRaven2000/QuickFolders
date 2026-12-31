@@ -36,14 +36,14 @@ async function onLoad(activatedWhileWindowOpen) {
     `============INJECT==========\nqf-messenger.js onLoad(${activatedWhileWindowOpen})`
   );
   // eslint-disable-next-line no-unused-vars
-  let layout = WL.injectCSS("chrome://quickfolders/content/quickfolders-layout.css?v=5");
+  let layout = WL.injectCSS("chrome://quickfolders/content/quickfolders-layout.css?v=15");
   // layout.setAttribute("title", "QuickFolderStyles");
   // eslint-disable-next-line no-unused-vars
   let layout2 = WL.injectCSS("chrome://quickfolders/content/quickfolders-tools.css");
   WL.injectCSS("chrome://quickfolders/content/skin/quickfolders-quickMove.css");
 
   // version specific:
-  WL.injectCSS("chrome://quickfolders-skins/content/qf-current.css");
+  WL.injectCSS("chrome://quickfolders-skins/content/qf-current.css?v=1");
 
   WL.injectCSS("chrome://quickfolders/content/quickfolders-thunderbird.css");
   WL.injectCSS("chrome://quickfolders/content/skin/quickfolders-widgets.css");

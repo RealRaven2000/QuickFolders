@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="226" viewBox="0 0 520 226">
+  <defs>
+    <g id="repair" stroke-linejoin="round">
+      <g transform="rotate(-45 8 8)" stroke="#42576b">
+        <path fill="#dbe5ed" d="M7 8V1L6.6-1 7-2h2l.4 1L9 1v7Z"/>
+        <rect x="5.8" y="8" width="4.4" height="9.8" rx="2" fill="#278fee" stroke="#154d8a"/>
+        <path d="M7.2 10v5.5" stroke="#99e0ff" stroke-linecap="round"/>
+      </g>
+      <g transform="rotate(45 8 8)" stroke="#42576b">
+        <path fill="#c6d6e4" fill-rule="evenodd"
+              d="M6.5 4Q3 2 6.4-2v3.6h3.2V-2Q13 2 9.5 4v9
+                 a2.5 2.5 0 1 1-3 0Z M7 15a1 1 0 1 0 2 0 1 1 0 1 0-2 0Z"/>
+        <path d="M7.3 4v8.5" stroke="white"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="520" height="226" rx="12" fill="#eef1f5"/>
+  <use href="#repair" transform="translate(24 22) scale(10)"/>
+  <g font-family="Segoe UI, sans-serif" font-size="14">
+    <text x="54" y="204" fill="#384455">10× detail</text>
+    <rect x="210" y="24" width="286" height="84" rx="8" fill="white"/>
+    <rect x="210" y="118" width="286" height="84" rx="8" fill="#292c32"/>
+    <g id="sizes">
+      <use href="#repair" transform="translate(248 51)"/>
+      <use href="#repair" transform="translate(342 49) scale(1.25)"/>
+      <use href="#repair" transform="translate(436 47) scale(1.5)"/>
+      <g text-anchor="middle" fill="currentColor">
+        <text x="256" y="92">16 px</text>
+        <text x="352" y="92">20 px</text>
+        <text x="448" y="92">24 px</text>
+      </g>
+    </g>
+    <use href="#sizes" y="94" color="white"/>
+  </g>
+</svg>

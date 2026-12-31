@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+     viewBox="0 0 16 16" stroke-linejoin="round">
+  <linearGradient id="tabBlue" x2="0" y2="1">
+    <stop stop-color="#81d6ff"/>
+    <stop offset="1" stop-color="#1572ce"/>
+  </linearGradient>
+  <path fill="url(#tabBlue)" stroke="#164f89"
+        d="M1.5 13.5v-5q0-2 2-2h8q2 0 2 2v5Z"/>
+  <path fill="none" stroke="#caf1ff" d="M2.5 12V8.5q0-1 1-1H11"/>
+  <path stroke="#105695" stroke-width="2" d="M0 14h16"/>
+  <path stroke="#79caff" d="M0 13.5h16"/>
+  <path stroke="#effaff" stroke-width="1.5" d="M3.5 10.5H7"/>
+  <path fill="#ffb940" stroke="#572e11" stroke-width="1"
+        d="M7.5 1.5H10L11 2.3 12 1.5H14.5V3.5H12V12.5H14.5V14.5
+           H12L11 13.7 10 14.5H7.5V12.5H10V3.5H7.5Z"/>
+  <path stroke="#fff1a4" d="M11 3.5V12.5"/>
+</svg>

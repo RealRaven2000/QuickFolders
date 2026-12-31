@@ -591,7 +591,7 @@ QFInjector.performCurrentFolderBarInjection = async function (activatedWhileWind
         stage = "stylesheet readiness";
         QFInjector.trace(stage);
         const stylesReady = await QFInjector.loadStyleSheets(win, [
-          "chrome://quickfolders/content/quickfolders-layout.css?v=6.15.1",
+          "chrome://quickfolders/content/quickfolders-layout.css?v=15",
           "chrome://quickfolders/content/quickfolders-tools.css?v=2",
           "chrome://quickfolders/content/skin/quickfolders-navigation.css",
           "chrome://quickfolders/content/quickfolders-filters.css",

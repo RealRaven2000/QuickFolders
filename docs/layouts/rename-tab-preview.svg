@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="226" viewBox="0 0 520 226">
+  <defs>
+    <g id="rename-tab" stroke-linejoin="round">
+      <linearGradient id="tabBlue" x2="0" y2="1">
+        <stop stop-color="#81d6ff"/>
+        <stop offset="1" stop-color="#1572ce"/>
+      </linearGradient>
+      <path fill="url(#tabBlue)" stroke="#164f89"
+            d="M1.5 13.5v-5q0-2 2-2h8q2 0 2 2v5Z"/>
+      <path fill="none" stroke="#caf1ff" d="M2.5 12V8.5q0-1 1-1H11"/>
+      <path stroke="#105695" stroke-width="2" d="M0 14h16"/>
+      <path stroke="#79caff" d="M0 13.5h16"/>
+      <path stroke="#effaff" stroke-width="1.5" d="M3.5 10.5H7"/>
+      <path fill="#ffb940" stroke="#572e11" stroke-width="1"
+            d="M7.5 1.5H10L11 2.3 12 1.5H14.5V3.5H12V12.5H14.5V14.5
+               H12L11 13.7 10 14.5H7.5V12.5H10V3.5H7.5Z"/>
+      <path stroke="#fff1a4" d="M11 3.5V12.5"/>
+    </g>
+  </defs>
+  <rect width="520" height="226" rx="12" fill="#eef1f5"/>
+  <use href="#rename-tab" transform="translate(24 22) scale(10)"/>
+  <g font-family="Segoe UI, sans-serif" font-size="14">
+    <text x="54" y="204" fill="#384455">10× detail</text>
+    <rect x="210" y="24" width="286" height="84" rx="8" fill="white"/>
+    <rect x="210" y="118" width="286" height="84" rx="8" fill="#292c32"/>
+    <g id="sizes">
+      <use href="#rename-tab" transform="translate(248 51)"/>
+      <use href="#rename-tab" transform="translate(342 49) scale(1.25)"/>
+      <use href="#rename-tab" transform="translate(436 47) scale(1.5)"/>
+      <g text-anchor="middle" fill="currentColor">
+        <text x="256" y="92">16 px</text>
+        <text x="352" y="92">20 px</text>
+        <text x="448" y="92">24 px</text>
+      </g>
+    </g>
+    <use href="#sizes" y="94" color="white"/>
+  </g>
+</svg>

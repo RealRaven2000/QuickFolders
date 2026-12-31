@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="226" viewBox="0 0 520 226">
+  <defs>
+    <g id="compact" stroke-linejoin="round">
+      <defs>
+        <linearGradient id="frame" x2="0" y2="1">
+          <stop stop-color="#98d9ff"/>
+          <stop offset=".45" stop-color="#509ee3"/>
+          <stop offset="1" stop-color="#3175bd"/>
+        </linearGradient>
+      </defs>
+      <g stroke="#536779" fill="#dce6ef">
+        <path d="M4.5 1.5h2v7h-2z"/>
+        <path d="M2.5 1.5h6" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M3 4.5l4-1M3 6.5l4-1" stroke-width=".8"/>
+      </g>
+      <path fill="url(#frame)" stroke="#205891"
+            d="M2.5 3.5h9a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4h-9v-3h9
+               q1 0 1-1v-4q0-1-1-1h-9Z"/>
+      <path fill="none" stroke="#c3eaff" d="M3 4.5h8.5q3 0 3 3v4"/>
+      <path fill="#ffc44c" stroke="#946018" d="M2.5 8.5h6v2h-6Z"/>
+      <path stroke="#fff1ab" d="M3 9h5"/>
+    </g>
+  </defs>
+  <rect width="520" height="226" rx="12" fill="#eef1f5"/>
+  <use href="#compact" transform="translate(24 22) scale(10)"/>
+  <g font-family="Segoe UI, sans-serif" font-size="14">
+    <text x="54" y="204" fill="#384455">10× detail</text>
+    <rect x="210" y="24" width="286" height="84" rx="8" fill="white"/>
+    <rect x="210" y="118" width="286" height="84" rx="8" fill="#292c32"/>
+    <g id="sizes">
+      <use href="#compact" transform="translate(248 51)"/>
+      <use href="#compact" transform="translate(342 49) scale(1.25)"/>
+      <use href="#compact" transform="translate(436 47) scale(1.5)"/>
+      <g text-anchor="middle" fill="currentColor">
+        <text x="256" y="92">16 px</text>
+        <text x="352" y="92">20 px</text>
+        <text x="448" y="92">24 px</text>
+      </g>
+    </g>
+    <use href="#sizes" y="94" color="white"/>
+  </g>
+</svg>

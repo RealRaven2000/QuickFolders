@@ -1087,11 +1087,12 @@ menuitem.cmd[tag^="qf"], menu[tag^="qf"], menuitem.cmd[tagName^="qf"]{
 	fill: currentColor !important;
 }
 menuitem.cmd[tag="qfRename"], menuitem.mailCmd[tag="qfRename"] {
-    list-style-image: url("chrome://quickfolders/content/skin/ico/rename.gif") !important;
+  list-style-image: url("chrome://quickfolders/content/skin/ico/rename-tab.svg") !important;
+  --menuitem-icon: url("chrome://quickfolders/content/skin/ico/rename-tab.svg") !important;
 }
 menuitem.cmd[tag="qfCompact"], menuitem.mailCmd[tag="qfCompact"] {
-	list-style-image: url("chrome://quickfolders/content/skin/ico/compact.svg") !important;
-	--menuitem-icon: url("chrome://quickfolders/content/skin/ico/compact.svg") !important;
+	list-style-image: url("chrome://quickfolders/content/skin/ico/compact.svg?v=2") !important;
+	--menuitem-icon: url("chrome://quickfolders/content/skin/ico/compact.svg?v=2") !important;
 }
 menuitem.cmd[tag="qfIconAdd"], menuitem.mailCmd[tag="qfIconAdd"] {
     list-style-image: url("chrome://quickfolders/content/skin/ico/image.svg") !important;
@@ -1135,14 +1136,14 @@ menuitem.cmd[tag="qfSeparatorDel"] {
 menuitem.mailCmd[tag="qfFolderRepair"],
 
 #QuickFolders-RepairFolderBtn {
-	list-style-image: url("chrome://quickfolders/content/skin/ico/repairFolder.svg") !important;
-	--menuitem-icon: url("chrome://quickfolders/content/skin/ico/repairFolder.svg") !important;
+	list-style-image: url("chrome://quickfolders/content/skin/ico/repairFolder.svg?v=2") !important;
+	--menuitem-icon: url("chrome://quickfolders/content/skin/ico/repairFolder.svg?v=2") !important;
 	stroke: var(--new-highlight) !important;
 }
 
 .QuickFolders-folder-popup menuitem#quickFolders-folderSearchMessages {
-	list-style-image: url('chrome://messenger/skin/icons/search-folder.svg');
-  --menuitem-icon: url('chrome://messenger/skin/icons/search-folder.svg');
+  list-style-image: url('chrome://quickfolders/content/skin/ico/search-messages.svg');
+  --menuitem-icon: url('chrome://quickfolders/content/skin/ico/search-messages.svg');
 }
 
 #QuickFolders-FoldersBox toolbarseparator {
@@ -1169,7 +1170,10 @@ menuitem.mailCmd[tag="qfFolderRepair"],
 }
 
 
-#quickFoldersCommands,
+#quickFoldersCommands {
+  list-style-image: url("chrome://quickfolders/content/skin/ico/tab-commands.svg") !important;
+}
+
 #quickFoldersMailFolderCommands {
 	list-style-image : url("chrome://quickfolders/content/skin/ico/folderCommand.svg");
   -moz-context-properties: fill, fill-opacity, stroke !important;
@@ -1178,7 +1182,7 @@ menuitem.mailCmd[tag="qfFolderRepair"],
 }
 
 #quickFoldersMailFolderCommands {
-	list-style-image : url("chrome://quickfolders/content/skin/ico/TB-symbolic.svg") !important;	
+  list-style-image: url("chrome://quickfolders/content/skin/ico/folder-shortcut.svg") !important;
 }
 
 #QuickFolders-paintBucketActive menuitem,
@@ -1218,8 +1222,8 @@ menupopup.QuickFolders-folder-popup menuitem:-moz-drag-over > label
 
 #QF_folderPaneContext-downloadAll {
 	-moz-context-properties: fill, fill-opacity;
-  list-style-image: url("chrome://messenger/skin/icons/getmsg.svg");
-  --menuitem-icon: url("chrome://messenger/skin/icons/getmsg.svg");
+  list-style-image: url("chrome://quickfolders/content/skin/ico/download-folder.svg");
+  --menuitem-icon: url("chrome://quickfolders/content/skin/ico/download-folder.svg");
 }
 
 #QF_folderPaneContext-getMessages {
@@ -1278,8 +1282,8 @@ menupopup.QuickFolders-folder-popup menuitem#QF_folderPaneContext-remove {
 menupopup.QuickFolders-folder-popup menuitem#QF_folderPaneContext-rename {
 	-moz-context-properties: fill, fill-opacity, stroke;
   /* to do: convert to svg */
-	list-style-image: url("chrome://quickfolders/content/skin/ico/folder-rename.png");
-	--menuitem-icon: url("chrome://quickfolders/content/skin/ico/folder-rename.png");
+	list-style-image: url("chrome://quickfolders/content/skin/ico/folder-rename.svg");
+	--menuitem-icon: url("chrome://quickfolders/content/skin/ico/folder-rename.svg");
 }
 
 menupopup.QuickFolders-folder-popup menuitem#QF_folderPaneContext-properties {
@@ -1289,9 +1293,8 @@ menupopup.QuickFolders-folder-popup menuitem#QF_folderPaneContext-properties {
 }
 
 menupopup.QuickFolders-folder-popup menuitem#quickFolders-openFolderLocation {
-	-moz-context-properties: fill, fill-opacity, stroke;
-	list-style-image: url("chrome://messenger/skin/icons/folder.svg");
-	--menuitem-icon: url("chrome://messenger/skin/icons/folder.svg");
+  list-style-image: url("chrome://quickfolders/content/skin/ico/explore-folder.svg") !important;
+  --menuitem-icon: url("chrome://quickfolders/content/skin/ico/explore-folder.svg") !important;
 }
 
 .draggable:active {

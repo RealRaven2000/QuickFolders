@@ -8,8 +8,3 @@
 #advancedGrid html|input[type="text"] {
   min-height: 20px;
 }
-
-.QuickFolders-folder-popup menuitem#quickFolders-folderSearchMessages {
-	list-style-image: url('chrome://messenger/skin/icons/search-folder.svg');
-  --menuitem-icon: url('chrome://messenger/skin/icons/search-folder.svg');
-}

@@ -324,7 +324,7 @@ export const Preferences = {
     "debug.recentFolders": false,
     "debug.recentFolders.detail": false,
     "debug.saleDate": "",
-    "debug.advancedTabProperties.html": false,
+    "debug.advancedTabProperties.html": true,
     "debug.advancedTabProperties.forcePopup": false,
     "debug.test.browserLaunchFailure": false,
     "debug.toolbarHiding": false,

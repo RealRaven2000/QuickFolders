@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="1016">
+  <g transform="translate(0 0)">
+    <rect width="520" height="250" rx="12" fill="#eef1f5" />
+    <text x="22" y="23" font-family="Segoe UI, sans-serif" font-size="15" fill="#25364b">Remove from current Category</text>
+    <defs>
+      <g id="icon1" stroke-linejoin="round">
+        <path stroke="#586373" d="M5 8v6m6-7v6" />
+        <ellipse cx="10.5" cy="5" rx="4" ry="5" fill="#ecac00" />
+        <ellipse cx="5" cy="7" rx="4" ry="5" fill="#0085d5" />
+        <path stroke="white" stroke-width="4" d="M8 12h8" />
+        <path stroke="#c32836" stroke-width="2" d="M9 12h6" />
+      </g>
+    </defs>
+    <g transform="translate(0 21)">
+      <use href="#icon1" transform="translate(24 22) scale(10)" />
+      <g font-family="Segoe UI, sans-serif" font-size="14">
+        <text x="54" y="204" fill="#384455">10× detail</text>
+        <rect x="210" y="24" width="286" height="84" rx="8" fill="white" />
+        <rect x="210" y="118" width="286" height="84" rx="8" fill="#292c32" />
+        <g id="sizes1">
+          <use href="#icon1" transform="translate(248 51)" />
+          <use href="#icon1" transform="translate(342 49) scale(1.25)" />
+          <use href="#icon1" transform="translate(436 47) scale(1.5)" />
+          <g text-anchor="middle" fill="currentColor">
+            <text x="256" y="92">16 px</text>
+            <text x="352" y="92">20 px</text>
+            <text x="448" y="92">24 px</text>
+          </g>
+        </g>
+        <use href="#sizes1" y="94" color="white" />
+      </g>
+    </g>
+  </g>
+  <g transform="translate(0 254)">
+    <rect width="520" height="250" rx="12" fill="#eef1f5" />
+    <text x="22" y="23" font-family="Segoe UI, sans-serif" font-size="15" fill="#25364b">Remove tab</text>
+    <defs>
+      <g id="icon2" stroke-linejoin="round">
+        <linearGradient id="tabBlue" x2="0" y2="1">
+          <stop stop-color="#81d6ff" />
+          <stop offset="1" stop-color="#1572ce" />
+        </linearGradient>
+        <path fill="url(#tabBlue)" stroke="#164f89" d="M1.5 13.5v-5q0-2 2-2h8q2 0 2 2v5Z" />
+        <path fill="none" stroke="#caf1ff" d="M2.5 12V8.5q0-1 1-1H11" />
+        <path stroke="#105695" stroke-width="2" d="M0 14h16" />
+        <path stroke="#79caff" d="M0 13.5h16" />
+        <path d="M9 7l6 6m0-6-6 6" stroke="white" stroke-width="4" stroke-linecap="round" />
+        <path d="M9 7l6 6m0-6-6 6" stroke="#bf2735" stroke-width="2.3" stroke-linecap="round" />
+      </g>
+    </defs>
+    <g transform="translate(0 21)">
+      <use href="#icon2" transform="translate(24 22) scale(10)" />
+      <g font-family="Segoe UI, sans-serif" font-size="14">
+        <text x="54" y="204" fill="#384455">10× detail</text>
+        <rect x="210" y="24" width="286" height="84" rx="8" fill="white" />
+        <rect x="210" y="118" width="286" height="84" rx="8" fill="#292c32" />
+        <g id="sizes2">
+          <use href="#icon2" transform="translate(248 51)" />
+          <use href="#icon2" transform="translate(342 49) scale(1.25)" />
+          <use href="#icon2" transform="translate(436 47) scale(1.5)" />
+          <g text-anchor="middle" fill="currentColor">
+            <text x="256" y="92">16 px</text>
+            <text x="352" y="92">20 px</text>
+            <text x="448" y="92">24 px</text>
+          </g>
+        </g>
+        <use href="#sizes2" y="94" color="white" />
+      </g>
+    </g>
+  </g>
+  <g transform="translate(0 508)">
+    <rect width="520" height="250" rx="12" fill="#eef1f5" />
+    <text x="22" y="23" font-family="Segoe UI, sans-serif" font-size="15" fill="#25364b">Tab-specific Properties</text>
+    <defs>
+      <g id="icon3" stroke-linejoin="round">
+        <path fill="url(#tabBlue)" stroke="#164f89" d="M1.5 13.5v-5q0-2 2-2h8q2 0 2 2v5Z" />
+        <path fill="none" stroke="#caf1ff" d="M2.5 12V8.5q0-1 1-1H11" />
+        <path stroke="#105695" stroke-width="2" d="M0 14h16" />
+        <path stroke="#79caff" d="M0 13.5h16" />
+        <g transform="translate(11 9)" stroke="#343c48">
+          <circle r="4" fill="#edf2fa" stroke-width="1.4" />
+          <path stroke-width="2" d="M0-5v2M0 3v2M-5 0h2M3 0h2M-3.6-3.6l1.5 1.5M2.1 2.1l1.5 1.5M-3.6 3.6l1.5-1.5M2.1-2.1l1.5-1.5" />
+          <circle r="1.4" fill="#447ab0" />
+        </g>
+      </g>
+    </defs>
+    <g transform="translate(0 21)">
+      <use href="#icon3" transform="translate(24 22) scale(10)" />
+      <g font-family="Segoe UI, sans-serif" font-size="14">
+        <text x="54" y="204" fill="#384455">10× detail</text>
+        <rect x="210" y="24" width="286" height="84" rx="8" fill="white" />
+        <rect x="210" y="118" width="286" height="84" rx="8" fill="#292c32" />
+        <g id="sizes3">
+          <use href="#icon3" transform="translate(248 51)" />
+          <use href="#icon3" transform="translate(342 49) scale(1.25)" />
+          <use href="#icon3" transform="translate(436 47) scale(1.5)" />
+          <g text-anchor="middle" fill="currentColor">
+            <text x="256" y="92">16 px</text>
+            <text x="352" y="92">20 px</text>
+            <text x="448" y="92">24 px</text>
+          </g>
+        </g>
+        <use href="#sizes3" y="94" color="white" />
+      </g>
+    </g>
+  </g>
+  <g transform="translate(0 762)">
+    <rect width="520" height="250" rx="12" fill="#eef1f5" />
+    <text x="22" y="23" font-family="Segoe UI, sans-serif" font-size="15" fill="#25364b">Tab-specific Properties — custom settings stored</text>
+    <defs>
+      <g id="icon4" stroke-linejoin="round">
+        <path fill="url(#tabBlue)" stroke="#164f89" d="M1.5 13.5v-5q0-2 2-2h8q2 0 2 2v5Z" />
+        <path fill="none" stroke="#caf1ff" d="M2.5 12V8.5q0-1 1-1H11" />
+        <path stroke="#105695" stroke-width="2" d="M0 14h16" />
+        <path stroke="#79caff" d="M0 13.5h16" />
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 6.5 7.5 10 14 2" stroke="#743900" stroke-width="4" />
+          <path d="M4 6.5 7.5 10 14 2" stroke="#ffbf24" stroke-width="2.3" />
+        </g>
+      </g>
+    </defs>
+    <g transform="translate(0 21)">
+      <use href="#icon4" transform="translate(24 22) scale(10)" />
+      <g font-family="Segoe UI, sans-serif" font-size="14">
+        <text x="54" y="204" fill="#384455">10× detail</text>
+        <rect x="210" y="24" width="286" height="84" rx="8" fill="white" />
+        <rect x="210" y="118" width="286" height="84" rx="8" fill="#292c32" />
+        <g id="sizes4">
+          <use href="#icon4" transform="translate(248 51)" />
+          <use href="#icon4" transform="translate(342 49) scale(1.25)" />
+          <use href="#icon4" transform="translate(436 47) scale(1.5)" />
+          <g text-anchor="middle" fill="currentColor">
+            <text x="256" y="92">16 px</text>
+            <text x="352" y="92">20 px</text>
+            <text x="448" y="92">24 px</text>
+          </g>
+        </g>
+        <use href="#sizes4" y="94" color="white" />
+      </g>
+    </g>
+  </g>
+</svg>

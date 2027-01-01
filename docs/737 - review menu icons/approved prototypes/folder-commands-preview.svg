@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="254">
+  <g transform="translate(0 0)">
+    <rect width="520" height="250" rx="12" fill="#eef1f5" />
+    <text x="22" y="23" font-family="Segoe UI, sans-serif" font-size="15" fill="#25364b">Delete Folder</text>
+    <defs>
+      <g id="icon0" stroke-linejoin="round">
+        <path fill="#ffe58c" stroke="#ad6500" d="M1 13V3h5l2 2h6v8Z" />
+        <path fill="#ffca42" stroke="#ad6500" d="M1 7h13v6H1Z" />
+        <path stroke="#fff4b5" d="M2 8h11" />
+        <path d="M9 7l6 6m0-6-6 6" stroke="white" stroke-width="4" stroke-linecap="round" />
+        <path d="M9 7l6 6m0-6-6 6" stroke="#bf2735" stroke-width="2.3" stroke-linecap="round" />
+      </g>
+    </defs>
+    <g transform="translate(0 21)">
+      <use href="#icon0" transform="translate(24 22) scale(10)" />
+      <g font-family="Segoe UI, sans-serif" font-size="14">
+        <text x="54" y="204" fill="#384455">10× detail</text>
+        <rect x="210" y="24" width="286" height="84" rx="8" fill="white" />
+        <rect x="210" y="118" width="286" height="84" rx="8" fill="#292c32" />
+        <g id="sizes0">
+          <use href="#icon0" transform="translate(248 51)" />
+          <use href="#icon0" transform="translate(342 49) scale(1.25)" />
+          <use href="#icon0" transform="translate(436 47) scale(1.5)" />
+          <g text-anchor="middle" fill="currentColor">
+            <text x="256" y="92">16 px</text>
+            <text x="352" y="92">20 px</text>
+            <text x="448" y="92">24 px</text>
+          </g>
+        </g>
+        <use href="#sizes0" y="94" color="white" />
+      </g>
+    </g>
+  </g>
+</svg>

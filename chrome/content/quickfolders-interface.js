@@ -5241,14 +5241,18 @@ QuickFolders.Interface = {
 
     menuitem = this.createIconicElement("menuitem", "cmd menuitem-iconic", doc);
     menuitem.setAttribute("tag", "qfTabAdvanced");
-    menuitem.setAttribute("type", "checkbox"); // some themes need this to display a checkmark
     menuitem.setAttribute("label", this.getUIstring("qfTabAdvancedOptions"));
-    menuitem.type = "checkbox";
-    if (entry.flags || entry.toAddress || entry.fromIdentity) {
-      menuitem.setAttribute("checked", "true");
-    } else {
-      menuitem.setAttribute("checked", "false");
-    }
+    const propertiesItem = menuitem;
+    const propertiesURI = entry.uri;
+    const updatePropertiesIcon = () => {
+      const current = QuickFolders.Model.getFolderEntry(propertiesURI);
+      const active = current && (current.flags || current.toAddress ||
+        (current.fromIdentity && current.fromIdentity !== "default") ||
+        current.cssBack || current.cssColor || current.customPalette != null);
+      propertiesItem.setAttribute("data-custom-properties", active ? "true" : "false");
+    };
+    updatePropertiesIcon();
+    QFcommandPopup.addEventListener("popupshowing", updatePropertiesIcon);
 
     // we want the coordinates, therefore using click event:
     QFcommandPopup.appendChild(menuitem);

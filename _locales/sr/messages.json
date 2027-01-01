@@ -129,16 +129,64 @@
   "buyStandardLicense.instruct": {
     "message": "Не можете приуштити премиум функције? Набавите високо приступачну стандардну лиценцу и наставите да тестирате премиум функције."
   },
-  "chkIgnoreCounts": {
+  "tabProperties.brightness": {
+    "message": "Осветљеност"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Откажи"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Изаберите боју текста"
+  },
+  "tabProperties.close": {
+    "message": "Затвори"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Кликните на „У реду“ да бисте затворили панел боја."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Кликните на поље боје да бисте изабрали боју текста језичка."
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "Примени и на потфасцикле"
+  },
+  "tabProperties.conflict": {
+    "message": "Ово подешавање је промењено у другом прозору. Поново отворите својства језичка."
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "Подразумевани идентитет налога"
+  },
+  "tabProperties.emailFields": {
+    "message": "Подразумевана поља е-поште"
+  },
+  "tabProperties.expired": {
+    "message": "Преглед је истекао. Поново га отворите са језичка QuickFolders."
+  },
+  "tabProperties.fromAddress": {
+    "message": "Од:"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "Подразумевани идентитет за писање порука"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Изостави из quickJump / quickMove"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Изостави ову фасциклу и њене потфасцикле из резултата quickJump / quickMove."
+  },
+  "tabProperties.hue": {
+    "message": "Нијанса"
+  },
+  "tabProperties.ignoreCounts": {
     "message": "Сакриј бројач порука"
   },
-  "chkIgnoreCounts.tooltip": {
+  "tabProperties.ignoreCounts.tip": {
     "message": "Никада не приказуј број садржаних порука"
   },
-  "chkIgnoreUnread": {
+  "tabProperties.ignoreUnread": {
     "message": "Сакриј стање непрочитаних"
   },
-  "chkIgnoreUnread.tooltip": {
+  "tabProperties.ignoreUnread.tip": {
     "message": "Никада не приказуј подебљани или број непрочитаних, чак ни када фасцикла садржи непрочитане поруке."
   },
   "commands.toggleFolderTree": {
@@ -150,16 +198,16 @@
   "cost-of-independence": {
     "message": "Развој софтвера кошта време и новац - за разлику од многих апликација на платформи, додатке не пишу велике корпорације, нити их Мозилла спонзорише на било који начин."
   },
-  "cssBackground": {
+  "tabProperties.cssBackground": {
     "message": "Позадина"
   },
-  "cssBackground.tooltip": {
+  "tabProperties.cssBackground.tip": {
     "message": "Унесите CSS позадину, попут linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
   },
-  "cssColor": {
+  "tabProperties.cssColor": {
     "message": "Боја текста"
   },
-  "cssColor.tooltip": {
+  "tabProperties.cssColor.tip": {
     "message": "Унесите CSS боју, попут rgba(100,20,20,0.8)"
   },
   "donate": {
@@ -282,7 +330,7 @@
   "getQuickFolders": {
     "message": "Лиценце за QuickFolders"
   },
-  "grpCustomCSS": {
+  "tabProperties.customCSS": {
     "message": "Прилагођени CSS"
   },
   "heading-installed": {
@@ -323,7 +371,7 @@
   "lastName.label": {
     "message": "Презиме:"
   },
-  "lblCustomPalette": {
+  "tabProperties.customPalette": {
     "message": "Прилагођена палета:"
   },
   "license_restriced.standard.maxtabs": {
@@ -2314,6 +2362,57 @@
       }
     }
   },
+  "tabProperties.loading": {
+    "message": "Учитавање својстава језичка…"
+  },
+  "tabProperties.moreColors": {
+    "message": "Још боја…"
+  },
+  "tabProperties.moved": {
+    "message": "Језичак фасцикле је премештен или обрисан. Поново отворите његова својства."
+  },
+  "tabProperties.newColor": {
+    "message": "Нова"
+  },
+  "tabProperties.noChanges": {
+    "message": "Нема измена"
+  },
+  "tabProperties.previousColor": {
+    "message": "Претходна"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "Измене су сачуване, али освежавање траке са алаткама није успело."
+  },
+  "tabProperties.saturation": {
+    "message": "Засићеност"
+  },
+  "tabProperties.saved": {
+    "message": "Сачувано"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Није могуће сачувати својства језичка."
+  },
+  "tabProperties.saving": {
+    "message": "Чување…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "Означи поруке као непрочитане"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "Поруке које преместите у ову фасциклу биће означене као непрочитане."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Својства језичка: директно отвори системски бирач боја"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "Напредно понашање језичка"
+  },
+  "tabProperties.toAddress": {
+    "message": "За:"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "Подразумевана адреса примаоца при писању нових порука"
+  },
   "testDrive": {
     "message": "Можете испробати премијум могућности и у бесплатној верзији, али ће бити делимично ограничене."
   },
@@ -2398,8 +2497,16 @@
       }
     }
   },
-  "windowTitle": {
+  "tabProperties.title": {
     "message": "Напредна својства"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Недоступан идентитет ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders Pro пружа вам приступ свим премијум могућностима. Осим тога, биће искључене напомене за донацију, које се приказују након ажурирања бесплатне верзије QuickFolders-а. Неке нове премијум могућности ће бити додаване у том периоду, а и „ексклузивне премијум” могућности, невидљиве за обичне кориснике."

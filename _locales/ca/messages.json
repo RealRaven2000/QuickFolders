@@ -111,33 +111,6 @@
   "buyStandardLicense.instruct": {
     "message": "No us podeu permetre les funcions premium? Obteniu una llicència estàndard molt assequible i continueu provant funcions premium."
   },
-  "chkComposerSubfolders": {
-    "message": "També s'aplica a les subcarpetes"
-  },
-  "chkHideFromQuickJump": {
-    "message": "Omet de quickJump / quickMove"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "Omet aquesta carpeta i els seus fills als resultats de quickJump/quickMove"
-  },
-  "chkIgnoreCounts": {
-    "message": "Amaga el recompte de correus electrònics"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "No mostri mai el nombre de correus continguts."
-  },
-  "chkIgnoreUnread": {
-    "message": "Amaga l'estat no llegit"
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "No mostris mai en negreta o cap recompte no llegit, fins i tot quan la carpeta contingui correu no llegit."
-  },
-  "chkSetMailsUnread": {
-    "message": "Estableix el correu perquè no es llegeixi"
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "Si moveu el correu a aquesta carpeta, estarà configurat com a no llegit."
-  },
   "commands.toggleFolderTree": {
     "message": "Commuta la visibilitat de l'arbre de carpetes"
   },
@@ -146,21 +119,6 @@
   },
   "cost-of-independence": {
     "message": "El desenvolupament de programari costa temps i diners: a diferència de moltes aplicacions de plataformes, els complements no són escrits per grans empreses, ni Mozilla els patrocina de cap manera."
-  },
-  "cssBackground": {
-    "message": "Fons"
-  },
-  "cssBackground.tooltip": {
-    "message": "Introduïu un fons CSS, p. ex. gradient lineal (a baix, rgba (254,252,234,1) 0%, rgba (241,218,54,1) 100%)"
-  },
-  "cssColor": {
-    "message": "Color del text"
-  },
-  "cssColor.tooltip": {
-    "message": "Introduïu un color CSS, p. rgba(100,20,20,0.8)"
-  },
-  "defaultAccountAddress.value": {
-    "message": "Identitat predeterminada del compte"
   },
   "domainLicense.email": {
     "message": "Ens posarem en contacte amb tu mitjançant aquesta adreça de correu electrònic per generar la teva llicència de domini; si us plau, espereu dos dies laborables perquè ens posem en contacte. Introduïu el nom de domini per a la llicència a la pàgina següent."
@@ -295,23 +253,8 @@
   "freeLicense": {
     "message": "Si recentment heu fet una donació al projecte QuickFolders o heu fet una contribució amb la vostra feina, com ara traduïnt, podrieu demanar una llicència gratuita. Contacteu amb mi des de la pestanya de Suport, a les opcions de QuickFolders."
   },
-  "fromAddress": {
-    "message": "De:"
-  },
-  "fromAddress.tooltip": {
-    "message": "Identitat predeterminada en redactar correus electrònics"
-  },
   "getQuickFolders": {
     "message": "Llicències QuickFolders"
-  },
-  "grpComposer": {
-    "message": "Camps de correu electrònic predeterminats"
-  },
-  "grpCustomCSS": {
-    "message": "CSS personalitzat"
-  },
-  "grpTabBehavior": {
-    "message": "Comportament de pestanyes avançades"
   },
   "heading-installed": {
     "description": "page heading. first placeholder will be replaced with Add-on name",
@@ -351,8 +294,9 @@
   "lastName.label": {
     "message": "Cognoms:"
   },
-  "lblCustomPalette": {
-    "message": "Paleta personalitzada:"
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "Gràcies per ampliar recentment la llicència o si heu donat. Com heu ajudat a provar aquest complement en un futur, només podeu tancar aquesta finestra."
   },
   "license_restriced.standard.maxtabs": {
     "message": "QuickFolders necessita una llicència Pro per admetre més de $maxTabs$ pestanyes.",
@@ -377,10 +321,6 @@
         "example": "10"
       }
     }
-  },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "Gràcies per ampliar recentment la llicència o si heu donat. Com heu ajudat a provar aquest complement en un futur, només podeu tancar aquesta finestra."
   },
   "licenseComparison": {
     "message": "Per comparar les funcions de les diferents versions, {link} llegiu aquesta llista {/link}."
@@ -495,14 +435,14 @@
   "ongoing-work.order": {
     "message": "Podeu demanar una llicència en qualsevol moment directament des de la configuració de QuickFolders, a la pàgina de llicència."
   },
+  "preview": {
+    "message": "Mode de previsualització"
+  },
   "preview.hide": {
     "message": "Amaga la previsualització"
   },
   "preview.show": {
     "message": "Mostra la previsualització"
-  },
-  "preview": {
-    "message": "Mode de previsualització"
   },
   "pricing.section": {
     "message": "Per conèixer el teu preu, selecciona primer una de les opcions següents. Això obrirà una finestra del navegador separada on podràs completar la compra a la botiga en línia."
@@ -2420,6 +2360,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "Brillantor"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Cancel·la"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Tria el color del text"
+  },
+  "tabProperties.close": {
+    "message": "Tanca"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Feu clic a D’acord per tancar el tauler de color."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Feu clic a la mostra de color per triar el color del text de la pestanya."
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "També s'aplica a les subcarpetes"
+  },
+  "tabProperties.conflict": {
+    "message": "Aquest paràmetre ha canviat en una altra finestra. Torneu a obrir les propietats de la pestanya."
+  },
+  "tabProperties.cssBackground": {
+    "message": "Fons"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "Introduïu un fons CSS, p. ex. gradient lineal (a baix, rgba (254,252,234,1) 0%, rgba (241,218,54,1) 100%)"
+  },
+  "tabProperties.cssColor": {
+    "message": "Color del text"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "Introduïu un color CSS, p. rgba(100,20,20,0.8)"
+  },
+  "tabProperties.customCSS": {
+    "message": "CSS personalitzat"
+  },
+  "tabProperties.customPalette": {
+    "message": "Paleta personalitzada:"
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "Identitat predeterminada del compte"
+  },
+  "tabProperties.emailFields": {
+    "message": "Camps de correu electrònic predeterminats"
+  },
+  "tabProperties.expired": {
+    "message": "La previsualització ha caducat. Torneu-la a obrir des de la pestanya de QuickFolders."
+  },
+  "tabProperties.fromAddress": {
+    "message": "De:"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "Identitat predeterminada en redactar correus electrònics"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Omet de quickJump / quickMove"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Omet aquesta carpeta i els seus fills als resultats de quickJump/quickMove"
+  },
+  "tabProperties.hue": {
+    "message": "To"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "Amaga el recompte de correus electrònics"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "No mostri mai el nombre de correus continguts."
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "Amaga l'estat no llegit"
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "No mostris mai en negreta o cap recompte no llegit, fins i tot quan la carpeta contingui correu no llegit."
+  },
+  "tabProperties.loading": {
+    "message": "S’estan carregant les propietats de la pestanya…"
+  },
+  "tabProperties.moreColors": {
+    "message": "Més colors…"
+  },
+  "tabProperties.moved": {
+    "message": "La pestanya de la carpeta s’ha mogut o suprimit. Torneu a obrir-ne les propietats."
+  },
+  "tabProperties.newColor": {
+    "message": "Nou"
+  },
+  "tabProperties.noChanges": {
+    "message": "Cap canvi"
+  },
+  "tabProperties.previousColor": {
+    "message": "Anterior"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "S’han desat els canvis, però no s’ha pogut actualitzar la barra d’eines."
+  },
+  "tabProperties.saturation": {
+    "message": "Saturació"
+  },
+  "tabProperties.saved": {
+    "message": "Desat"
+  },
+  "tabProperties.saveFailed": {
+    "message": "No s’han pogut desar les propietats de la pestanya."
+  },
+  "tabProperties.saving": {
+    "message": "S’està desant…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "Estableix el correu perquè no es llegeixi"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "Si moveu el correu a aquesta carpeta, estarà configurat com a no llegit."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Propietats de la pestanya: obre directament el selector de color del sistema"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "Comportament de pestanyes avançades"
+  },
+  "tabProperties.title": {
+    "message": "Propietats avançades"
+  },
+  "tabProperties.toAddress": {
+    "message": "A:"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "Adreça per defecte en redactar correus nous"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Identitat no disponible ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "Podeu provar les característiques premium amb la versió gratuïta, pero alguna pot estar lleugerament limitada."
   },
@@ -2449,12 +2529,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "A:"
-  },
-  "toAddress.tooltip": {
-    "message": "Adreça per defecte en redactar correus nous"
   },
   "translated-by-google": {
     "description": "disclaimer.",
@@ -2503,9 +2577,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "windowTitle": {
-    "message": "Propietats avançades"
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders Pro us permet accedir sense limitacions a totes les característiques Premium."

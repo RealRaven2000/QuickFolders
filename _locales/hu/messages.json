@@ -123,33 +123,6 @@
   "buyStandardLicense.instruct": {
     "message": "Nem engedheti meg magának a prémium funkciókat? Szerezzen be egy igen megfizethető szabványos licencet, és próbálja ki a prémium funkciókat."
   },
-  "chkComposerSubfolders": {
-    "message": "Az almappákra is vonatkozik"
-  },
-  "chkHideFromQuickJump": {
-    "message": "Kihagy a quickJump / quickMove oldalról"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "Hagyja ki ezt a mappát és gyermekeit a quickJump / quickMove találatok között"
-  },
-  "chkIgnoreCounts": {
-    "message": "A levelek számának elrejtése"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "Soha ne jelenítse meg a zárt levelek számát."
-  },
-  "chkIgnoreUnread": {
-    "message": "Olvasatlan állapot elrejtése"
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "Soha ne jelenjen meg félkövér vagy olvasatlan szám, még akkor sem, ha a mappa olvasatlan leveleket tartalmaz."
-  },
-  "chkSetMailsUnread": {
-    "message": "A levelek beállítása olvasatlanná"
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "Ha e-mailt áthelyez ebbe a mappába, az olvasatlan állapotra lesz állítva."
-  },
   "commands.toggleFolderTree": {
     "message": "Kapcsolja be a mappafa láthatóságát"
   },
@@ -158,15 +131,6 @@
   },
   "cost-of-independence": {
     "message": "A szoftverfejlesztés időbe és pénzbe kerül - sok platformalkalmazással ellentétben a bővítményeket nem nagyvállalatok írják, és semmilyen módon nem szponzorálják őket a Mozilla."
-  },
-  "cssBackground": {
-    "message": "Háttér"
-  },
-  "cssColor": {
-    "message": "Szöveg szín"
-  },
-  "defaultAccountAddress.value": {
-    "message": "Fiók alapértelmezett azonosítója"
   },
   "domainLicense.email": {
     "message": "We ezen e-mail cím használatával felveszi Önnel a kapcsolatot a domain licenc létrehozásához; kérjük, hagyjon két munkanapot a kapcsolatfelvételre. A következő oldalon adja meg a licenc domain nevét."
@@ -286,14 +250,8 @@
   "firstName.label": {
     "message": "Keresztnév:"
   },
-  "fromAddress.tooltip": {
-    "message": "Alapértelmezett identitás az e-mailek írása során"
-  },
   "getQuickFolders": {
     "message": "QuickFolders licencek"
-  },
-  "grpComposer": {
-    "message": "Alapértelmezett e-mail mezők"
   },
   "heading-installed": {
     "description": "page heading. first placeholder will be replaced with Add-on name",
@@ -333,8 +291,9 @@
   "lastName.label": {
     "message": "Vezetéknév:"
   },
-  "lblCustomPalette": {
-    "message": "Egyéni paletta:"
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "Köszönjük, hogy nemrég meghosszabbította licencét, vagy ha adományozott. Mivel segített a kiegészítő későbbi bizonyításában, egyszerűen bezárhatja ezt az ablakot."
   },
   "license_restriced.standard.maxtabs": {
     "message": "A QuickFolders Pro licencre van szüksége, hogy több mint $maxTabs$ lapot támogathasson.",
@@ -360,10 +319,6 @@
       }
     }
   },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "Köszönjük, hogy nemrég meghosszabbította licencét, vagy ha adományozott. Mivel segített a kiegészítő későbbi bizonyításában, egyszerűen bezárhatja ezt az ablakot."
-  },
   "licenseComparison": {
     "message": "A különböző verziók jellemzőinek összehasonlításához {link} olvassa el ezt a listát {/link}."
   },
@@ -387,6 +342,9 @@
   },
   "message.browserLaunchFailed.url": {
     "message": "Webcím (Ctrl+C a másoláshoz):"
+  },
+  "message.btn.accept": {
+    "message": "OK"
   },
   "newsHead": {
     "message": "Legfrissebb hírek"
@@ -446,14 +404,14 @@
   "ongoing-work.order": {
     "message": "Bármikor vásárolhatsz licencet közvetlenül a QuickFolders beállításoknál, a Licenc oldalon."
   },
+  "preview": {
+    "message": "Előnézeti mód"
+  },
   "preview.hide": {
     "message": "Előnézet elrejtése"
   },
   "preview.show": {
     "message": "Előnézet megjelenítése"
-  },
-  "preview": {
-    "message": "Előnézeti mód"
   },
   "pricing.section": {
     "message": "Az ár megtekintéséhez kérjük, először válassza ki az alábbi lehetőségek egyikét. Ezzel megnyílik egy külön böngésző ablak, ahol a webáruházban vásárolhat."
@@ -1300,6 +1258,18 @@
   },
   "qf.palette.inactive": {
     "message": "Like inactive Tabs"
+  },
+  "qf.palette.night": {
+    "message": "Éjjellátás"
+  },
+  "qf.palette.pastel": {
+    "message": "Pasztellszínek"
+  },
+  "qf.palette.standard": {
+    "message": "Normál paletta"
+  },
+  "qf.palette.twoColors": {
+    "message": "2 szín"
   },
   "qf.pastefolders.tooltip": {
     "message": "Törölje az összes gyorsmappát, és olvassa el az új konfigurációt a vágólapról"
@@ -2221,6 +2191,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "Fényerő"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Mégse"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Szövegszín kiválasztása"
+  },
+  "tabProperties.close": {
+    "message": "Bezárás"
+  },
+  "tabProperties.colorHelp": {
+    "message": "A színválasztó panel bezárásához kattintson az OK gombra."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Kattintson a színmintára a lap szövegszínének kiválasztásához."
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "Az almappákra is vonatkozik"
+  },
+  "tabProperties.conflict": {
+    "message": "Ez a beállítás megváltozott egy másik ablakban. Nyissa meg újra a lap tulajdonságait."
+  },
+  "tabProperties.cssBackground": {
+    "message": "Háttér"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "Adjon meg egy CSS-hátteret, például: linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
+  },
+  "tabProperties.cssColor": {
+    "message": "Szöveg szín"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "Adjon meg egy CSS-színt, például: rgba(100,20,20,0.8)"
+  },
+  "tabProperties.customCSS": {
+    "message": "Egyéni CSS"
+  },
+  "tabProperties.customPalette": {
+    "message": "Egyéni paletta:"
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "Fiók alapértelmezett azonosítója"
+  },
+  "tabProperties.emailFields": {
+    "message": "Alapértelmezett e-mail mezők"
+  },
+  "tabProperties.expired": {
+    "message": "Az előnézet lejárt. Nyissa meg újra a QuickFolders lapról."
+  },
+  "tabProperties.fromAddress": {
+    "message": "Feladó:"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "Alapértelmezett identitás az e-mailek írása során"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Kihagy a quickJump / quickMove oldalról"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Hagyja ki ezt a mappát és gyermekeit a quickJump / quickMove találatok között"
+  },
+  "tabProperties.hue": {
+    "message": "Árnyalat"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "A levelek számának elrejtése"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "Soha ne jelenítse meg a zárt levelek számát."
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "Olvasatlan állapot elrejtése"
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "Soha ne jelenjen meg félkövér vagy olvasatlan szám, még akkor sem, ha a mappa olvasatlan leveleket tartalmaz."
+  },
+  "tabProperties.loading": {
+    "message": "A lap tulajdonságainak betöltése…"
+  },
+  "tabProperties.moreColors": {
+    "message": "További színek…"
+  },
+  "tabProperties.moved": {
+    "message": "A mappalapot áthelyezték vagy törölték. Nyissa meg újra a tulajdonságait."
+  },
+  "tabProperties.newColor": {
+    "message": "Új"
+  },
+  "tabProperties.noChanges": {
+    "message": "Nincs változás"
+  },
+  "tabProperties.previousColor": {
+    "message": "Eredeti"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "A mentés sikerült, de az eszköztár frissítése nem."
+  },
+  "tabProperties.saturation": {
+    "message": "Telítettség"
+  },
+  "tabProperties.saved": {
+    "message": "Mentve"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Nem sikerült menteni a lap tulajdonságait."
+  },
+  "tabProperties.saving": {
+    "message": "Mentés…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "A levelek beállítása olvasatlanná"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "Ha e-mailt áthelyez ebbe a mappába, az olvasatlan állapotra lesz állítva."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Laptulajdonságok: a rendszer színválasztójának közvetlen megnyitása"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "Speciális lapviselkedés"
+  },
+  "tabProperties.title": {
+    "message": "Speciális tulajdonságok"
+  },
+  "tabProperties.toAddress": {
+    "message": "Nak nek:"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "Alapértelmezett 'Cím' cím új levelek összeállításakor"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Nem elérhető identitás ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "A Szabványos licenc néhány olyan szolgáltatást nyújt, amelyeket korábban prémiumként jelölt meg, és megszünteti a nem finanszírozott verzió korlátozásait. Finanszírozza a karbantartást a következő Thunderbird verzióval és az átalakítást egy modern API alapú levelezőbővítmény -architektúrává."
   },
@@ -2250,12 +2360,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "Nak nek:"
-  },
-  "toAddress.tooltip": {
-    "message": "Alapértelmezett 'Cím' cím új levelek összeállításakor"
   },
   "translated-by-google": {
     "description": "disclaimer.",
@@ -2304,9 +2408,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "windowTitle": {
-    "message": "Speciális tulajdonságok"
   },
   "yearlyLicense.premiumFeatures": {
     "message": "A QuickFolders Pro teljes korlátlan hozzáférést biztosít a prémium funkciókhoz."

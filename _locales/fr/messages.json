@@ -126,33 +126,6 @@
   "buyStandardLicense.instruct": {
     "message": "Vous n'avez pas les moyens de vous offrir les fonctions premium ? Obtenez une licence standard très abordable et continuez à tester les fonctions premium."
   },
-  "chkComposerSubfolders": {
-    "message": "S'applique également aux sous-dossiers"
-  },
-  "chkHideFromQuickJump": {
-    "message": "Omettre de quickJump / quickMove"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "Omettre ce dossier et ses enfants dans les résultats quickJump / quickMove"
-  },
-  "chkIgnoreCounts": {
-    "message": "Masquer le nombre de messages"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "Ne jamais afficher le nombre de messages d'un compte."
-  },
-  "chkIgnoreUnread": {
-    "message": "Masquer l'état non lu"
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "Ne jamais mettre en gras même si le dossier contient des messages non lus."
-  },
-  "chkSetMailsUnread": {
-    "message": "Définir le message sur non lu"
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "Si vous déplacez le message dans ce dossier, il est défini sur non lu."
-  },
   "commands.toggleFolderTree": {
     "message": "Afficher ou masquer l‘arborescence des dossiers"
   },
@@ -161,21 +134,6 @@
   },
   "cost-of-independence": {
     "message": "Le développement de logiciels coûte du temps et de l'argent - contrairement à de nombreuses applications de plate-forme, les modules complémentaires ne sont pas écrits par de grandes entreprises et ne sont en aucun cas sponsorisés par Mozilla."
-  },
-  "cssBackground": {
-    "message": "Arrière-plan"
-  },
-  "cssBackground.tooltip": {
-    "message": "Saisir un arrière-plan CSS, ex. : linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%"
-  },
-  "cssColor": {
-    "message": "Couleur du texte"
-  },
-  "cssColor.tooltip": {
-    "message": "Saisir une couleur CSS, ex. : rgba(100,20,20,0.8)"
-  },
-  "defaultAccountAddress.value": {
-    "message": "Identité par défaut du compte"
   },
   "domainLicense.email": {
     "message": "Nous vous contactons en utilisant ce courriel pour générer votre licence de domaine ; veuillez nous laisser deux jours ouvrés pour vous contacter. Indiquez le nom de domaine pour la licence dans la page suivante."
@@ -314,23 +272,8 @@
   "freeLicense": {
     "message": "Si vous avez fait un don récemment au projet QuickFolders ou y avez contribué en le traduisant ou en écrivant des patchs, vous pourriez être éligible à une clé de licence gratuite. Contactez-moi par l'onglet d'aide dans les options de QuickFolders."
   },
-  "fromAddress": {
-    "message": "De :"
-  },
-  "fromAddress.tooltip": {
-    "message": "Identité par défaut lors de la composition de messages"
-  },
   "getQuickFolders": {
     "message": "Licences QuickFolders"
-  },
-  "grpComposer": {
-    "message": "Champs courriel par défaut"
-  },
-  "grpCustomCSS": {
-    "message": "CSS pesonnalisé"
-  },
-  "grpTabBehavior": {
-    "message": "Comportement avancé des onglets"
   },
   "heading-installed": {
     "description": "page heading. first placeholder will be replaced with Add-on name",
@@ -370,8 +313,9 @@
   "lastName.label": {
     "message": "Nom :"
   },
-  "lblCustomPalette": {
-    "message": "Palette personnalisée :"
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "Merci d'avoir récemment prolongé votre licence ou si vous avez fait un don. Comme vous avez contribué à la pérennité de ce module, vous pouvez simplement fermer cette fenêtre."
   },
   "license_restriced.standard.maxtabs": {
     "message": "QuickFolders a besoin d'une licence Pro pour prendre en charge plus de $maxTabs$ onglets.",
@@ -396,10 +340,6 @@
         "example": "10"
       }
     }
-  },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "Merci d'avoir récemment prolongé votre licence ou si vous avez fait un don. Comme vous avez contribué à la pérennité de ce module, vous pouvez simplement fermer cette fenêtre."
   },
   "licenseComparison": {
     "message": "Pour comparer les fonctionnalités des différentes versions, {link}consultez cette liste {/link}."
@@ -510,14 +450,14 @@
   "ongoing-work.order": {
     "message": "Vous pouvez acheter une licence à tout moment directement dans les paramètres de QuickFolders, sur la page Licence."
   },
+  "preview": {
+    "message": "Mode aperçu"
+  },
   "preview.hide": {
     "message": "Masquer l’aperçu"
   },
   "preview.show": {
     "message": "Afficher l’aperçu"
-  },
-  "preview": {
-    "message": "Mode aperçu"
   },
   "pricing.section": {
     "message": "Pour connaître votre prix, veuillez d'abord sélectionner l'une des options suivantes. Cela ouvre une fenêtre de navigateur séparée dans laquelle vous pouvez finaliser l'achat dans la boutique en ligne."
@@ -2525,6 +2465,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "Luminosité"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Annuler"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Choisir la couleur du texte"
+  },
+  "tabProperties.close": {
+    "message": "Fermer"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Cliquez sur OK pour fermer le panneau de couleur."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Cliquez sur l’échantillon de couleur pour choisir la couleur du texte de l’onglet."
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "S'applique également aux sous-dossiers"
+  },
+  "tabProperties.conflict": {
+    "message": "Ce paramètre a été modifié dans une autre fenêtre. Rouvrez les propriétés de l’onglet."
+  },
+  "tabProperties.cssBackground": {
+    "message": "Arrière-plan"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "Saisir un arrière-plan CSS, ex. : linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%"
+  },
+  "tabProperties.cssColor": {
+    "message": "Couleur du texte"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "Saisir une couleur CSS, ex. : rgba(100,20,20,0.8)"
+  },
+  "tabProperties.customCSS": {
+    "message": "CSS pesonnalisé"
+  },
+  "tabProperties.customPalette": {
+    "message": "Palette personnalisée :"
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "Identité par défaut du compte"
+  },
+  "tabProperties.emailFields": {
+    "message": "Champs courriel par défaut"
+  },
+  "tabProperties.expired": {
+    "message": "L’aperçu a expiré. Rouvrez-le depuis l’onglet QuickFolders."
+  },
+  "tabProperties.fromAddress": {
+    "message": "De :"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "Identité par défaut lors de la composition de messages"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Omettre de quickJump / quickMove"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Omettre ce dossier et ses enfants dans les résultats quickJump / quickMove"
+  },
+  "tabProperties.hue": {
+    "message": "Teinte"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "Masquer le nombre de messages"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "Ne jamais afficher le nombre de messages d'un compte."
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "Masquer l'état non lu"
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "Ne jamais mettre en gras même si le dossier contient des messages non lus."
+  },
+  "tabProperties.loading": {
+    "message": "Chargement des propriétés de l’onglet…"
+  },
+  "tabProperties.moreColors": {
+    "message": "Autres couleurs…"
+  },
+  "tabProperties.moved": {
+    "message": "L’onglet du dossier a été déplacé ou supprimé. Rouvrez ses propriétés."
+  },
+  "tabProperties.newColor": {
+    "message": "Après"
+  },
+  "tabProperties.noChanges": {
+    "message": "Aucune modification"
+  },
+  "tabProperties.previousColor": {
+    "message": "Avant"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "Modifications enregistrées, mais la mise à jour de la barre d’outils a échoué."
+  },
+  "tabProperties.saturation": {
+    "message": "Saturation"
+  },
+  "tabProperties.saved": {
+    "message": "Enregistré"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Impossible d’enregistrer les propriétés de l’onglet."
+  },
+  "tabProperties.saving": {
+    "message": "Enregistrement…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "Définir le message sur non lu"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "Si vous déplacez le message dans ce dossier, il est défini sur non lu."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Propriétés de l’onglet : ouvrir directement le sélecteur de couleurs du système"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "Comportement avancé des onglets"
+  },
+  "tabProperties.title": {
+    "message": "Propriétés avancées"
+  },
+  "tabProperties.toAddress": {
+    "message": "À :"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "Adresse du destinataire par défaut lors de la composition de nouveaux messages"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Identité indisponible ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "Vous pouvez tester les fonctionnalités premium avec la version gratuite, mais elles seront probablement légèrement bridées."
   },
@@ -2554,12 +2634,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "À :"
-  },
-  "toAddress.tooltip": {
-    "message": "Adresse du destinataire par défaut lors de la composition de nouveaux messages"
   },
   "translated-by-google": {
     "description": "disclaimer.",
@@ -2614,9 +2688,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "windowTitle": {
-    "message": "Propriétés avancées"
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders Pro vous donne accès à toutes les fonctionnalités premium sans restriction."

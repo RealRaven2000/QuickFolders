@@ -126,33 +126,6 @@
   "buyStandardLicense.instruct": {
     "message": "Kunt u zich de premiumfuncties niet veroorloven? Koop dan een betaalbare standaardlicentie en blijf de premiumfuncties uitproberen."
   },
-  "chkComposerSubfolders": {
-    "message": "Ook op submappen toepassen"
-  },
-  "chkHideFromQuickJump": {
-    "message": "Weglaten uit quickJump / quickMove"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "Deze map en onderliggende ervan in quickJump- / quickMove-resultaten weglaten"
-  },
-  "chkIgnoreCounts": {
-    "message": "Aantal berichten verbergen"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "Nooit aantal berichten weergeven"
-  },
-  "chkIgnoreUnread": {
-    "message": "Status Ongelezen verbergen"
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "Nooit vette of aantal ongelezen berichten weergeven, zelfs niet als er ongelezen berichten zijn"
-  },
-  "chkSetMailsUnread": {
-    "message": "E-mail markeren als ongelezen"
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "Als u berichten naar deze map verplaatst, worden ze als ongelezen gemarkeerd."
-  },
   "commands.toggleFolderTree": {
     "message": "Schakel de zichtbaarheid van de mappenboom in"
   },
@@ -161,21 +134,6 @@
   },
   "cost-of-independence": {
     "message": "Softwareontwikkeling kost tijd en geld - in tegenstelling tot veel platform-apps worden add-ons niet geschreven door grote bedrijven en worden ze op geen enkele manier gesponsord door Mozilla."
-  },
-  "cssBackground": {
-    "message": "Achtergrond"
-  },
-  "cssBackground.tooltip": {
-    "message": "Voer een CSS-achtergrond in, bv. linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
-  },
-  "cssColor": {
-    "message": "Tekstkleur"
-  },
-  "cssColor.tooltip": {
-    "message": "Voer een CSS-kleur in, bv. rgba(100,20,20,0.8)"
-  },
-  "defaultAccountAddress.value": {
-    "message": "Standaardidentiteit voor account"
   },
   "domainLicense.email": {
     "message": "We nemen via dit e-mailadres binnen twee werkdagen contact met u op om uw domeinlicentie te genereren. Voer de domeinnaam voor de licentie in op de volgende pagina."
@@ -306,23 +264,8 @@
   "freeLicense": {
     "message": "Als u onlangs aan het QuickFolders-project hebt gedoneerd of een bijdrage hebt geleverd, zoals vertalen of patches schrijven, komt u mogelijk in aanmerking voor een gratis licentiesleutel. Neem contact met mij op via het tabblad Ondersteuning in de QuickFolders-opties."
   },
-  "fromAddress": {
-    "message": "Van:"
-  },
-  "fromAddress.tooltip": {
-    "message": "Standaardidentiteit bij het opstellen van e-mails"
-  },
   "getQuickFolders": {
     "message": "QuickFolders-licenties"
-  },
-  "grpComposer": {
-    "message": "Standaard-e-mailvelden"
-  },
-  "grpCustomCSS": {
-    "message": "CSS aanpassen"
-  },
-  "grpTabBehavior": {
-    "message": "Geavanceerd Tabbladgedrag"
   },
   "heading-installed": {
     "description": "page heading. first placeholder will be replaced with Add-on name",
@@ -362,8 +305,9 @@
   "lastName.label": {
     "message": "Achternaam:"
   },
-  "lblCustomPalette": {
-    "message": "Aangepast palet:"
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "Bedankt voor het onlangs verlengen van uw licentie of als u heeft gedoneerd. Omdat u heeft geholpen om deze add-on toekomstbestendig te maken, kunt u dit venster eenvoudig sluiten."
   },
   "license_restriced.standard.maxtabs": {
     "message": "QuickFolders heeft een Pro-licentie nodig om meer dan $maxTabs$ tabbladen te ondersteunen.",
@@ -388,10 +332,6 @@
         "example": "10"
       }
     }
-  },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "Bedankt voor het onlangs verlengen van uw licentie of als u heeft gedoneerd. Omdat u heeft geholpen om deze add-on toekomstbestendig te maken, kunt u dit venster eenvoudig sluiten."
   },
   "licenseComparison": {
     "message": "Om de kenmerken van de verschillende versies te vergelijken, {link}lees deze lijst{/link}."
@@ -502,14 +442,14 @@
   "ongoing-work.order": {
     "message": "Je kunt op elk moment een licentie bestellen via de instellingen van QuickFolders op de Licentie-pagina."
   },
+  "preview": {
+    "message": "Voorbeeldmodus"
+  },
   "preview.hide": {
     "message": "Voorbeeld verbergen"
   },
   "preview.show": {
     "message": "Voorbeeld tonen"
-  },
-  "preview": {
-    "message": "Voorbeeldmodus"
   },
   "pricing.section": {
     "message": "Selecteer eerst een van de volgende opties om uw prijs te weten te komen. Hierdoor wordt een apart browservenster geopend waar u de aankoop in de webshop kunt afronden."
@@ -2487,6 +2427,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "Helderheid"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Annuleren"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Tekstkleur kiezen"
+  },
+  "tabProperties.close": {
+    "message": "Sluiten"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Klik op OK om het kleurenpaneel te sluiten."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Klik op het kleurvak om de tekstkleur van het tabblad te kiezen."
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "Ook op submappen toepassen"
+  },
+  "tabProperties.conflict": {
+    "message": "Deze instelling is in een ander venster gewijzigd. Open de tabeleigenschappen opnieuw."
+  },
+  "tabProperties.cssBackground": {
+    "message": "Achtergrond"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "Voer een CSS-achtergrond in, bv. linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
+  },
+  "tabProperties.cssColor": {
+    "message": "Tekstkleur"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "Voer een CSS-kleur in, bv. rgba(100,20,20,0.8)"
+  },
+  "tabProperties.customCSS": {
+    "message": "CSS aanpassen"
+  },
+  "tabProperties.customPalette": {
+    "message": "Aangepast palet:"
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "Standaardidentiteit voor account"
+  },
+  "tabProperties.emailFields": {
+    "message": "Standaard-e-mailvelden"
+  },
+  "tabProperties.expired": {
+    "message": "Het voorbeeld is verlopen. Open het opnieuw vanuit het QuickFolders-tabblad."
+  },
+  "tabProperties.fromAddress": {
+    "message": "Van:"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "Standaardidentiteit bij het opstellen van e-mails"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Weglaten uit quickJump / quickMove"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Deze map en onderliggende ervan in quickJump- / quickMove-resultaten weglaten"
+  },
+  "tabProperties.hue": {
+    "message": "Tint"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "Aantal berichten verbergen"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "Nooit aantal berichten weergeven"
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "Status Ongelezen verbergen"
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "Nooit vette of aantal ongelezen berichten weergeven, zelfs niet als er ongelezen berichten zijn"
+  },
+  "tabProperties.loading": {
+    "message": "Tabeleigenschappen laden…"
+  },
+  "tabProperties.moreColors": {
+    "message": "Meer kleuren…"
+  },
+  "tabProperties.moved": {
+    "message": "Het maptabblad is verplaatst of verwijderd. Open de eigenschappen opnieuw."
+  },
+  "tabProperties.newColor": {
+    "message": "Nieuw"
+  },
+  "tabProperties.noChanges": {
+    "message": "Geen wijzigingen"
+  },
+  "tabProperties.previousColor": {
+    "message": "Vorige"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "Opgeslagen, maar de werkbalk kon niet worden vernieuwd."
+  },
+  "tabProperties.saturation": {
+    "message": "Verzadiging"
+  },
+  "tabProperties.saved": {
+    "message": "Opgeslagen"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Kan de tabeleigenschappen niet opslaan."
+  },
+  "tabProperties.saving": {
+    "message": "Opslaan…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "E-mail markeren als ongelezen"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "Als u berichten naar deze map verplaatst, worden ze als ongelezen gemarkeerd."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Tabbladeigenschappen: direct de kleurkiezer van het systeem openen"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "Geavanceerd Tabbladgedrag"
+  },
+  "tabProperties.title": {
+    "message": "Geavanceerde eigenschappen"
+  },
+  "tabProperties.toAddress": {
+    "message": "Aan:"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "Standaard ontvangeradres bij het opstellen van e-mailberichten"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Niet-beschikbare identiteit ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "U kunt de premiumfuncties uitproberen met de gratis versie, maar deze zijn mogelijk enigszins beperkt."
   },
@@ -2516,12 +2596,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "Aan:"
-  },
-  "toAddress.tooltip": {
-    "message": "Standaard ontvangeradres bij het opstellen van e-mailberichten"
   },
   "translated-by-google": {
     "description": "disclaimer.",
@@ -2576,9 +2650,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "windowTitle": {
-    "message": "Geavanceerde eigenschappen"
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders Pro geeft u onbeperkt toegang tot de premiumfuncties."

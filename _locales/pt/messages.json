@@ -126,33 +126,6 @@
   "buyStandardLicense.instruct": {
     "message": "Não pode pagar as funções premium? Obtenha uma licença padrão altamente acessível e continue testando funções premium."
   },
-  "chkComposerSubfolders": {
-    "message": "Aplicar também a subpastas"
-  },
-  "chkHideFromQuickJump": {
-    "message": "Omitir do quickJump / quickMove"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "Omita esta pasta e seus filhos nos resultados do quickJump / quickMove"
-  },
-  "chkIgnoreCounts": {
-    "message": "Ocultar contador de emails"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "Nunca exibir número de emails."
-  },
-  "chkIgnoreUnread": {
-    "message": "Ocultar status não lido"
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "Nunca exibir em negrito nem contador de não lidos, mesmo quando uma pasta contiver emails não lidos."
-  },
-  "chkSetMailsUnread": {
-    "message": "Definir email como não lido"
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "Se você mover o email para esta pasta, ele será definido como não lido."
-  },
   "commands.toggleFolderTree": {
     "message": "Alternar a visibilidade da árvore de pastas"
   },
@@ -161,21 +134,6 @@
   },
   "cost-of-independence": {
     "message": "O desenvolvimento de software custa tempo e dinheiro - ao contrário de muitos aplicativos de plataforma, add-ons não são escritos por grandes corporações, nem são patrocinados de forma alguma pela Mozilla."
-  },
-  "cssBackground": {
-    "message": "Fundo"
-  },
-  "cssBackground.tooltip": {
-    "message": "Digite um fundo de CSS, por exemplo: linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
-  },
-  "cssColor": {
-    "message": "Cor de texto"
-  },
-  "cssColor.tooltip": {
-    "message": "Digite uma cor de CSS, por exemplo: rgba(100,20,20,0.8)"
-  },
-  "defaultAccountAddress.value": {
-    "message": "Identidade padrão da conta"
   },
   "domainLicense.email": {
     "message": "Entraremos em contato com você através deste endereço de email para gerar sua licença de domínio. Aguarde dois dias úteis por nosso retorno. Informe o nome de domínio para a licença na próxima página."
@@ -303,23 +261,8 @@
   "freeLicense": {
     "message": "Se você fez uma doação recentemente para o projeto QuickFolders, ou contribuiu com algum trabalho como tradução ou correção, pode ser elegível a receber uma chave de licença gratuita. Entre em contato comigo a partir da aba de suporte na janela de opções do QuickFolders."
   },
-  "fromAddress": {
-    "message": "De:"
-  },
-  "fromAddress.tooltip": {
-    "message": "Identidade padrão ao compor emails"
-  },
   "getQuickFolders": {
     "message": "Licenças QuickFolders"
-  },
-  "grpComposer": {
-    "message": "Campos padrão de email"
-  },
-  "grpCustomCSS": {
-    "message": "CSS personalizado"
-  },
-  "grpTabBehavior": {
-    "message": "Comportamento avançado de abas"
   },
   "heading-installed": {
     "description": "page heading. first placeholder will be replaced with Add-on name",
@@ -359,8 +302,9 @@
   "lastName.label": {
     "message": "Último nome:"
   },
-  "lblCustomPalette": {
-    "message": "Paleta personalizada:"
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "Obrigado por estender recentemente sua licença ou se você fez uma doação. Como você ajudou a preparar este complemento para o futuro, basta fechar esta janela."
   },
   "license_restriced.standard.maxtabs": {
     "message": "QuickFolders precisa de uma licença Pro para suportar mais de $maxTabs$ tabs.",
@@ -385,10 +329,6 @@
         "example": "10"
       }
     }
-  },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "Obrigado por estender recentemente sua licença ou se você fez uma doação. Como você ajudou a preparar este complemento para o futuro, basta fechar esta janela."
   },
   "licenseComparison": {
     "message": "Para comparar os recursos das diferentes versões, {link}leia esta lista{/link}."
@@ -499,14 +439,14 @@
   "ongoing-work.order": {
     "message": "Você pode adquirir uma licença a qualquer momento diretamente nas configurações do QuickFolders, na página de Licença."
   },
+  "preview": {
+    "message": "Modo de pré-visualização"
+  },
   "preview.hide": {
     "message": "Ocultar pré-visualização"
   },
   "preview.show": {
     "message": "Mostrar pré-visualização"
-  },
-  "preview": {
-    "message": "Modo de pré-visualização"
   },
   "pricing.section": {
     "message": "Para saber o seu preço, selecione primeiro uma das seguintes opções. Isso abre uma janela separada do navegador onde você pode concluir a compra na loja virtual."
@@ -2466,6 +2406,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "Brilho"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Cancelar"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Escolher a cor do texto"
+  },
+  "tabProperties.close": {
+    "message": "Fechar"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Clique em OK para fechar o painel de cores."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Clique na amostra de cor para escolher a cor do texto do separador."
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "Aplicar também a subpastas"
+  },
+  "tabProperties.conflict": {
+    "message": "Esta definição foi alterada noutra janela. Volte a abrir as propriedades do separador."
+  },
+  "tabProperties.cssBackground": {
+    "message": "Fundo"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "Digite um fundo de CSS, por exemplo: linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
+  },
+  "tabProperties.cssColor": {
+    "message": "Cor de texto"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "Digite uma cor de CSS, por exemplo: rgba(100,20,20,0.8)"
+  },
+  "tabProperties.customCSS": {
+    "message": "CSS personalizado"
+  },
+  "tabProperties.customPalette": {
+    "message": "Paleta personalizada:"
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "Identidade padrão da conta"
+  },
+  "tabProperties.emailFields": {
+    "message": "Campos padrão de email"
+  },
+  "tabProperties.expired": {
+    "message": "A pré-visualização expirou. Volte a abri-la a partir do separador do QuickFolders."
+  },
+  "tabProperties.fromAddress": {
+    "message": "De:"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "Identidade padrão ao compor emails"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Omitir do quickJump / quickMove"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Omita esta pasta e seus filhos nos resultados do quickJump / quickMove"
+  },
+  "tabProperties.hue": {
+    "message": "Matiz"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "Ocultar contador de emails"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "Nunca exibir número de emails."
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "Ocultar status não lido"
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "Nunca exibir em negrito nem contador de não lidos, mesmo quando uma pasta contiver emails não lidos."
+  },
+  "tabProperties.loading": {
+    "message": "A carregar as propriedades do separador…"
+  },
+  "tabProperties.moreColors": {
+    "message": "Mais cores…"
+  },
+  "tabProperties.moved": {
+    "message": "O separador da pasta foi movido ou eliminado. Volte a abrir as suas propriedades."
+  },
+  "tabProperties.newColor": {
+    "message": "Nova"
+  },
+  "tabProperties.noChanges": {
+    "message": "Sem alterações"
+  },
+  "tabProperties.previousColor": {
+    "message": "Anterior"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "As alterações foram guardadas, mas não foi possível atualizar a barra de ferramentas."
+  },
+  "tabProperties.saturation": {
+    "message": "Saturação"
+  },
+  "tabProperties.saved": {
+    "message": "Guardado"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Não foi possível guardar as propriedades do separador."
+  },
+  "tabProperties.saving": {
+    "message": "A guardar…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "Definir email como não lido"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "Se você mover o email para esta pasta, ele será definido como não lido."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Propriedades do separador: abrir diretamente o seletor de cores do sistema"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "Comportamento avançado de abas"
+  },
+  "tabProperties.title": {
+    "message": "Propriedades avançadas"
+  },
+  "tabProperties.toAddress": {
+    "message": "Para:"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "Endereço de destino padrão ao compor novos emails"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Identidade indisponível ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "Você pode testar os recursos premium com a versão gratuita, mas eles podem estar ligeiramente restringidos."
   },
@@ -2495,12 +2575,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "Para:"
-  },
-  "toAddress.tooltip": {
-    "message": "Endereço de destino padrão ao compor novos emails"
   },
   "translated-by-google": {
     "description": "disclaimer.",
@@ -2555,9 +2629,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "windowTitle": {
-    "message": "Propriedades avançadas"
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders Pro oferece acesso total e irrestrito aos recursos premium. Ele também desativa as páginas de doação que são exibidas durante as atualizações da versão gratuita do QuickFolders. Mais recursos premium podem ser adicionados durante este tempo. Além disso, podem surgir recursos 'exclusivos premium' não visíveis para usuários da versão gratuita."

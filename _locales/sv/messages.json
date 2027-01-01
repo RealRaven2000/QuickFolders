@@ -126,33 +126,6 @@
   "buyStandardLicense.instruct": {
     "message": "Har du inte råd med premiumfunktionerna? Få en mycket prisvärd standardlicens och testa premiumfunktioner."
   },
-  "chkComposerSubfolders": {
-    "message": "Tillämpa även på undermappar"
-  },
-  "chkHideFromQuickJump": {
-    "message": "Uteslut från quickJump / quickMove"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "Utelämna den här mappen och dess barn i quickJump / quickMove-resultat"
-  },
-  "chkIgnoreCounts": {
-    "message": "Dölj antalet olästa meddelanden"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "Visa aldrig antalet olästa meddelanden för mappar."
-  },
-  "chkIgnoreUnread": {
-    "message": "Dölj information om olästa meddelanden"
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "Visa aldrig text i fetstil eller antalet olästa meddelanden även om mappen innehåller sådana."
-  },
-  "chkSetMailsUnread": {
-    "message": "Ställ in e-post till oläst"
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "Om du flyttar e-post till den här mappen är den inställd på oläst."
-  },
   "commands.toggleFolderTree": {
     "message": "Växla mappträdets synlighet"
   },
@@ -161,21 +134,6 @@
   },
   "cost-of-independence": {
     "message": "Mjukvaruutveckling kostar tid och pengar - till skillnad från många plattformsappar är tillägg inte skrivna av stora företag och de sponsras inte heller på något sätt av Mozilla."
-  },
-  "cssBackground": {
-    "message": "Bakgrund"
-  },
-  "cssBackground.tooltip": {
-    "message": "Ange bakgrundsegenskaper i CSS, t.ex. 'linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)'."
-  },
-  "cssColor": {
-    "message": "Textfärg"
-  },
-  "cssColor.tooltip": {
-    "message": "Ange en färg i CSS, t.ex. 'rgba(100,20,20,0.8)'"
-  },
-  "defaultAccountAddress.value": {
-    "message": "Kontots standardidentitet"
   },
   "domainLicense.email": {
     "message": "Vi kommer att kontakta du med denna e-postadress för att generera din domänlicens; det kommer att ta två arbetsdagar för oss att höra av oss. Ange domännamnet för licensen på nästa sida."
@@ -306,23 +264,8 @@
   "freeLicense": {
     "message": "Om du tidigare har donerat till QuickFolders-projektet eller har bidragit med arbetsinsatser inom projektet, t.ex. genom att översätta eller skriva korrigeringskod, så kan du vara berättigad till en gratis licensnyckel. Kontakta oss via supportfliken i QuickFolders inställningar."
   },
-  "fromAddress": {
-    "message": "Från:"
-  },
-  "fromAddress.tooltip": {
-    "message": "Standardidentitet för att skapa e-brev"
-  },
   "getQuickFolders": {
     "message": "QuickFolders-licenser"
-  },
-  "grpComposer": {
-    "message": "Standardfält för e-brev"
-  },
-  "grpCustomCSS": {
-    "message": "Egen CSS"
-  },
-  "grpTabBehavior": {
-    "message": "Avancerat flikbeteende"
   },
   "heading-installed": {
     "description": "page heading. first placeholder will be replaced with Add-on name",
@@ -362,8 +305,9 @@
   "lastName.label": {
     "message": "Efternamn:"
   },
-  "lblCustomPalette": {
-    "message": "Egen palett:"
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "Tack för att du nyligen förlängde din licens eller om du har donerat. Eftersom du har hjälpt till att framtida bevisa detta tillägg kan du helt enkelt stänga det här fönstret."
   },
   "license_restriced.standard.maxtabs": {
     "message": "QuickFolders behöver en Pro -licens för att stödja mer än $maxTabs$ flikar.",
@@ -388,10 +332,6 @@
         "example": "10"
       }
     }
-  },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "Tack för att du nyligen förlängde din licens eller om du har donerat. Eftersom du har hjälpt till att framtida bevisa detta tillägg kan du helt enkelt stänga det här fönstret."
   },
   "licenseComparison": {
     "message": "För att jämföra funktionerna i de olika versionerna, {link}läs den här listan{/link}."
@@ -502,14 +442,14 @@
   "ongoing-work.order": {
     "message": "Du kan beställa en licens när som helst direkt från inställningarna för QuickFolders på licenssidan."
   },
+  "preview": {
+    "message": "Förhandsgranskningsläge"
+  },
   "preview.hide": {
     "message": "Dölj förhandsgranskning"
   },
   "preview.show": {
     "message": "Visa förhandsgranskning"
-  },
-  "preview": {
-    "message": "Förhandsgranskningsläge"
   },
   "pricing.section": {
     "message": "För att ta reda på ditt pris, välj ett av följande alternativ först. Detta öppnar ett separat webbläsarfönster där du kan genomföra köpet i webbshoppen."
@@ -2502,6 +2442,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "Ljusstyrka"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Avbryt"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Välj textfärg"
+  },
+  "tabProperties.close": {
+    "message": "Stäng"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Klicka på OK för att stänga färgpanelen."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Klicka på färgrutan för att välja flikens textfärg."
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "Tillämpa även på undermappar"
+  },
+  "tabProperties.conflict": {
+    "message": "Den här inställningen ändrades i ett annat fönster. Öppna flikens egenskaper igen."
+  },
+  "tabProperties.cssBackground": {
+    "message": "Bakgrund"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "Ange bakgrundsegenskaper i CSS, t.ex. 'linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)'."
+  },
+  "tabProperties.cssColor": {
+    "message": "Textfärg"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "Ange en färg i CSS, t.ex. 'rgba(100,20,20,0.8)'"
+  },
+  "tabProperties.customCSS": {
+    "message": "Egen CSS"
+  },
+  "tabProperties.customPalette": {
+    "message": "Egen palett:"
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "Kontots standardidentitet"
+  },
+  "tabProperties.emailFields": {
+    "message": "Standardfält för e-brev"
+  },
+  "tabProperties.expired": {
+    "message": "Förhandsvisningen har gått ut. Öppna den igen från QuickFolders-fliken."
+  },
+  "tabProperties.fromAddress": {
+    "message": "Från:"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "Standardidentitet för att skapa e-brev"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Uteslut från quickJump / quickMove"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Utelämna den här mappen och dess barn i quickJump / quickMove-resultat"
+  },
+  "tabProperties.hue": {
+    "message": "Nyans"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "Dölj antalet olästa meddelanden"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "Visa aldrig antalet olästa meddelanden för mappar."
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "Dölj information om olästa meddelanden"
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "Visa aldrig text i fetstil eller antalet olästa meddelanden även om mappen innehåller sådana."
+  },
+  "tabProperties.loading": {
+    "message": "Läser in flikegenskaper…"
+  },
+  "tabProperties.moreColors": {
+    "message": "Fler färger…"
+  },
+  "tabProperties.moved": {
+    "message": "Mappfliken har flyttats eller tagits bort. Öppna dess egenskaper igen."
+  },
+  "tabProperties.newColor": {
+    "message": "Ny"
+  },
+  "tabProperties.noChanges": {
+    "message": "Inga ändringar"
+  },
+  "tabProperties.previousColor": {
+    "message": "Tidigare"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "Ändringarna sparades, men verktygsfältet kunde inte uppdateras."
+  },
+  "tabProperties.saturation": {
+    "message": "Mättnad"
+  },
+  "tabProperties.saved": {
+    "message": "Sparat"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Det gick inte att spara flikens egenskaper."
+  },
+  "tabProperties.saving": {
+    "message": "Sparar…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "Ställ in e-post till oläst"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "Om du flyttar e-post till den här mappen är den inställd på oläst."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Flikegenskaper: öppna systemets färgväljare direkt"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "Avancerat flikbeteende"
+  },
+  "tabProperties.title": {
+    "message": "Avancerade egenskaper"
+  },
+  "tabProperties.toAddress": {
+    "message": "Till:"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "Standardmottagaradress för att skapa nya e-brev"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Otillgänglig identitet ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "Du kan testköra de licensbelagda funktionerna i gratisversionen, men de kan vara begränsade."
   },
@@ -2531,12 +2611,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "Till:"
-  },
-  "toAddress.tooltip": {
-    "message": "Standardmottagaradress för att skapa nya e-brev"
   },
   "translated-by-google": {
     "description": "disclaimer.",
@@ -2591,9 +2665,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "windowTitle": {
-    "message": "Avancerade egenskaper"
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders Pro ger dig obegränsad tillgång till de licensbelagda funktionerna."

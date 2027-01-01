@@ -126,33 +126,6 @@
   "buyStandardLicense.instruct": {
     "message": "Non ci si possono permettere tutte le funzioni Premium? Acquistando una licenza Standard è comunque possibile usufruirne in modalità limitata."
   },
-  "chkComposerSubfolders": {
-    "message": "Valido anche per le sottocartelle"
-  },
-  "chkHideFromQuickJump": {
-    "message": "Escludi da quickJump/quickMove"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "Esclude questa cartella e le sue sottocartelle da quickJump/quickMove"
-  },
-  "chkIgnoreCounts": {
-    "message": "Nascondi il numero di messaggi"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "Non mostrare mai il numero dei messaggi presenti."
-  },
-  "chkIgnoreUnread": {
-    "message": "Nascondi stato di \"Messaggio non letto\""
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "Anche se la cartella contiene dei messaggi non letti, non ne mostra mai il numero, né usa il carattere grassetto."
-  },
-  "chkSetMailsUnread": {
-    "message": "Segna i messaggi come \"Non letti\""
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "Se si spostano dei messaggi in questa cartella, vengono segnati come \"Non letti\"."
-  },
   "commands.toggleFolderTree": {
     "message": "Attiva/disattiva visibilità albero delle cartelle"
   },
@@ -161,21 +134,6 @@
   },
   "cost-of-independence": {
     "message": "Lo sviluppo del software costa tempo e denaro: a differenza di molti programmi, i componenti aggiuntivi non sono creati da grandi aziende, né sono sponsorizzati in alcun modo da Mozilla."
-  },
-  "cssBackground": {
-    "message": "Sfondo"
-  },
-  "cssBackground.tooltip": {
-    "message": "Inserisce uno sfondo CSS - per es.: linear-gradient(to bottom, rgba(254,252,234,1) 0%, rgba(241,218,54,1) 100%)"
-  },
-  "cssColor": {
-    "message": "Colore testo"
-  },
-  "cssColor.tooltip": {
-    "message": "Inserisce un colore CSS - per es. rgba(100,20,20,0.8)"
-  },
-  "defaultAccountAddress.value": {
-    "message": "Identità predefinita degli account"
   },
   "domainLicense.email": {
     "message": "Per generare la vostra licenza di dominio, vi contatteremo usando questo indirizzo di posta elettronica; lo faremo entro due giorni lavorativi. Nella pagina successiva inserire il nome del dominio che si vuole collegare alla licenza."
@@ -314,23 +272,8 @@
   "freeLicense": {
     "message": "Se si è effettuata recentemente una donazione a favore del progetto QuickFolders o se si è dato un contributo al suo sviluppo (per es. traducendolo o creando delle patch), si è idonei a ricevere una chiave di registrazione gratuita. Contattatemi tramite la scheda \"Supporto\" presente nelle \"Opzioni di QuickFolders\"."
   },
-  "fromAddress": {
-    "message": "Da:"
-  },
-  "fromAddress.tooltip": {
-    "message": "Identità predefinita quando si compongono i messaggi"
-  },
   "getQuickFolders": {
     "message": "Licenze di QuickFolders"
-  },
-  "grpComposer": {
-    "message": "Campi predefiniti dei messaggi di posta"
-  },
-  "grpCustomCSS": {
-    "message": "CSS personalizzato"
-  },
-  "grpTabBehavior": {
-    "message": "Comportamento avanzato scheda"
   },
   "heading-installed": {
     "description": "page heading. first placeholder will be replaced with Add-on name",
@@ -370,8 +313,9 @@
   "lastName.label": {
     "message": "Cognome:"
   },
-  "lblCustomPalette": {
-    "message": "Tavolozza personalizzata:"
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "Grazie per aver recentemente prolungato la tua licenza o per la tua donazione. Poiché hai contribuito a rendere questa estensione a prova di futuro, puoi semplicemente chiudere questa finestra."
   },
   "license_restriced.standard.maxtabs": {
     "message": "QuickFolders necessita di una licenza Pro per supportare più di $maxTabs$ schede.",
@@ -396,10 +340,6 @@
         "example": "10"
       }
     }
-  },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "Grazie per aver recentemente prolungato la tua licenza o per la tua donazione. Poiché hai contribuito a rendere questa estensione a prova di futuro, puoi semplicemente chiudere questa finestra."
   },
   "licenseComparison": {
     "message": "Si consiglia di consultare {link}questo elenco{/link} per confrontare le caratteristiche delle diverse licenze (in inglese)."
@@ -510,14 +450,14 @@
   "ongoing-work.order": {
     "message": "Puoi acquistare una licenza in qualsiasi momento direttamente dalle impostazioni di QuickFolders nella pagina Licenza."
   },
+  "preview": {
+    "message": "Modalità anteprima"
+  },
   "preview.hide": {
     "message": "Nascondi anteprima"
   },
   "preview.show": {
     "message": "Mostra anteprima"
-  },
-  "preview": {
-    "message": "Modalità anteprima"
   },
   "pricing.section": {
     "message": "Per scoprire il costo della licenza, facendo clic sul pulsante sottostante \"Va alla selezione delle Licenze\" compare l'elenco delle opzioni disponibili. Selezionare quella di vostro interesse. Si apre un'altra finestra del browser ove è possibile completare l'acquisto online."
@@ -2537,6 +2477,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "Luminosità"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Annulla"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Scegli il colore del testo"
+  },
+  "tabProperties.close": {
+    "message": "Chiudi"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Fai clic su OK per chiudere il pannello dei colori."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Fai clic sul campione di colore per scegliere il colore del testo della scheda."
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "Valido anche per le sottocartelle"
+  },
+  "tabProperties.conflict": {
+    "message": "Questa impostazione è stata modificata in un’altra finestra. Riapri le proprietà della scheda."
+  },
+  "tabProperties.cssBackground": {
+    "message": "Sfondo"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "Inserisce uno sfondo CSS - per es.: linear-gradient(to bottom, rgba(254,252,234,1) 0%, rgba(241,218,54,1) 100%)"
+  },
+  "tabProperties.cssColor": {
+    "message": "Colore testo"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "Inserisce un colore CSS - per es. rgba(100,20,20,0.8)"
+  },
+  "tabProperties.customCSS": {
+    "message": "CSS personalizzato"
+  },
+  "tabProperties.customPalette": {
+    "message": "Tavolozza personalizzata:"
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "Identità predefinita degli account"
+  },
+  "tabProperties.emailFields": {
+    "message": "Campi predefiniti dei messaggi di posta"
+  },
+  "tabProperties.expired": {
+    "message": "L’anteprima è scaduta. Riaprila dalla scheda di QuickFolders."
+  },
+  "tabProperties.fromAddress": {
+    "message": "Da:"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "Identità predefinita quando si compongono i messaggi"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Escludi da quickJump/quickMove"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Esclude questa cartella e le sue sottocartelle da quickJump/quickMove"
+  },
+  "tabProperties.hue": {
+    "message": "Tonalità"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "Nascondi il numero di messaggi"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "Non mostrare mai il numero dei messaggi presenti."
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "Nascondi stato di \"Messaggio non letto\""
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "Anche se la cartella contiene dei messaggi non letti, non ne mostra mai il numero, né usa il carattere grassetto."
+  },
+  "tabProperties.loading": {
+    "message": "Caricamento delle proprietà della scheda…"
+  },
+  "tabProperties.moreColors": {
+    "message": "Altri colori…"
+  },
+  "tabProperties.moved": {
+    "message": "La scheda della cartella è stata spostata o eliminata. Riapri le sue proprietà."
+  },
+  "tabProperties.newColor": {
+    "message": "Nuovo"
+  },
+  "tabProperties.noChanges": {
+    "message": "Nessuna modifica"
+  },
+  "tabProperties.previousColor": {
+    "message": "Precedente"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "Modifiche salvate, ma non è stato possibile aggiornare la barra degli strumenti."
+  },
+  "tabProperties.saturation": {
+    "message": "Saturazione"
+  },
+  "tabProperties.saved": {
+    "message": "Salvato"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Impossibile salvare le proprietà della scheda."
+  },
+  "tabProperties.saving": {
+    "message": "Salvataggio…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "Segna i messaggi come \"Non letti\""
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "Se si spostano dei messaggi in questa cartella, vengono segnati come \"Non letti\"."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Proprietà della scheda: apri direttamente il selettore di colori di sistema"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "Comportamento avanzato scheda"
+  },
+  "tabProperties.title": {
+    "message": "Proprietà avanzate"
+  },
+  "tabProperties.toAddress": {
+    "message": "A:"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "Destinatario predefinito quando si compongono nuovi messaggi di posta elettronica"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Identità non disponibile ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "La Licenza Standard fornisce alcune caratteristiche che in precedenza erano considerate Premium, rimuovendo talune delle restrizioni presenti nella versione gratuita. Sottoscrivendo una licenza Standard aiuti a manutenere il prodotto, adeguandolo alle novità che Thunderbird introduce e che mirano ad integrare il programma con le relative estensioni tramite l'uso di un'architettura in continua evoluzione. Ciò richiede alle estensioni di aggiornarsi continuamente per potersi mantenere funzionanti."
   },
@@ -2566,12 +2646,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "A:"
-  },
-  "toAddress.tooltip": {
-    "message": "Destinatario predefinito quando si compongono nuovi messaggi di posta elettronica"
   },
   "translated-by-google": {
     "description": "disclaimer.",
@@ -2626,9 +2700,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "windowTitle": {
-    "message": "Proprietà avanzate"
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders Pro consente un accesso senza restrizioni alle caratteristiche Premium."

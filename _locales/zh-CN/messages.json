@@ -126,33 +126,6 @@
   "buyStandardLicense.instruct": {
     "message": "买不起高级功能？ 获得高价格的标准许可证并继续测试高级功能。"
   },
-  "chkComposerSubfolders": {
-    "message": "也适用于子文件夹"
-  },
-  "chkHideFromQuickJump": {
-    "message": "从quickJump / quickMove中省略"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "在quickJump / quickMove结果中忽略此文件夹及其子项"
-  },
-  "chkIgnoreCounts": {
-    "message": "隐藏邮件数量"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "不显示包含的邮件数量。"
-  },
-  "chkIgnoreUnread": {
-    "message": "隐藏未读状态"
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "文件夹包含未读邮件时，不显示为粗体及显示未读数量。"
-  },
-  "chkSetMailsUnread": {
-    "message": "将邮件设置为未读"
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "如果将邮件移到该文件夹，则将其设置为未读。"
-  },
   "commands.toggleFolderTree": {
     "message": "切换文件夹树可见性"
   },
@@ -161,21 +134,6 @@
   },
   "cost-of-independence": {
     "message": "软件开发花费时间和金钱-与许多平台应用程序不同，附加组件不是由大公司编写的，也不是由Mozilla以任何方式赞助的。"
-  },
-  "cssBackground": {
-    "message": "背景"
-  },
-  "cssBackground.tooltip": {
-    "message": "请输入一个 CSS 背景，例如 linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
-  },
-  "cssColor": {
-    "message": "文字颜色"
-  },
-  "cssColor.tooltip": {
-    "message": "请输入一个 CSS 颜色，例如 rgba(100,20,20,0.8)"
-  },
-  "defaultAccountAddress.value": {
-    "message": "账户默认身份"
   },
   "domainLicense.email": {
     "message": "我们会在两个工作日内使用此电子邮件地址与您联系，以生成您的域授权。请在下一个页面中输入要授权的域名。"
@@ -310,23 +268,8 @@
   "freeLicense": {
     "message": "如果您最近捐助了 QuickFolders 项目或者帮助其完成工作，例如翻译项目或者撰写补丁，您可能有资格获得一个免费的授权密钥。请使用 QuickFolders 选项中的支持选项卡与我联系。"
   },
-  "fromAddress": {
-    "message": "来自:"
-  },
-  "fromAddress.tooltip": {
-    "message": "定义撰写邮件的身份"
-  },
   "getQuickFolders": {
     "message": "QuickFolders 许可证"
-  },
-  "grpComposer": {
-    "message": "定义邮件字段"
-  },
-  "grpCustomCSS": {
-    "message": "自定义 CSS"
-  },
-  "grpTabBehavior": {
-    "message": "导航卡高级行为"
   },
   "heading-installed": {
     "description": "page heading. first placeholder will be replaced with Add-on name",
@@ -366,8 +309,9 @@
   "lastName.label": {
     "message": "姓氏"
   },
-  "lblCustomPalette": {
-    "message": "自定义调色板:"
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "感谢您最近延长许可证或捐赠。 当您帮助将来对该插件进行验证时，只需关闭此窗口即可。"
   },
   "license_restriced.standard.maxtabs": {
     "message": "QuickFolders 需要 Pro 许可证才能支持多个 $maxTabs$ 选项卡。",
@@ -392,10 +336,6 @@
         "example": "10"
       }
     }
-  },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "感谢您最近延长许可证或捐赠。 当您帮助将来对该插件进行验证时，只需关闭此窗口即可。"
   },
   "licenseComparison": {
     "message": "要比较不同版本的功能，请{link}阅读此列表{/link}。"
@@ -506,14 +446,14 @@
   "ongoing-work.order": {
     "message": "您可以随时直接在QuickFolders的设置中的许可证页面订购许可证。"
   },
+  "preview": {
+    "message": "预览模式"
+  },
   "preview.hide": {
     "message": "隐藏预览"
   },
   "preview.show": {
     "message": "显示预览"
-  },
-  "preview": {
-    "message": "预览模式"
   },
   "pricing.section": {
     "message": "要了解您的价格，请先选择以下选项之一。 这将打开一个单独的浏览器窗口，您可以在其中完成网上商店的购买。"
@@ -1405,6 +1345,9 @@
   },
   "qf.palette.standard": {
     "message": "标准调色板"
+  },
+  "qf.palette.twoColors": {
+    "message": "双色"
   },
   "qf.pastefolders": {
     "message": "从剪贴板粘贴标签"
@@ -2428,6 +2371,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "明度"
+  },
+  "tabProperties.cancelColor": {
+    "message": "取消"
+  },
+  "tabProperties.chooseColor": {
+    "message": "选择文字颜色"
+  },
+  "tabProperties.close": {
+    "message": "关闭"
+  },
+  "tabProperties.colorHelp": {
+    "message": "点击“确定”关闭颜色面板。"
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "点击色块选择标签页的文字颜色。"
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "也适用于子文件夹"
+  },
+  "tabProperties.conflict": {
+    "message": "此设置已在另一个窗口中更改。请重新打开标签页属性。"
+  },
+  "tabProperties.cssBackground": {
+    "message": "背景"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "请输入一个 CSS 背景，例如 linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
+  },
+  "tabProperties.cssColor": {
+    "message": "文字颜色"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "请输入一个 CSS 颜色，例如 rgba(100,20,20,0.8)"
+  },
+  "tabProperties.customCSS": {
+    "message": "自定义 CSS"
+  },
+  "tabProperties.customPalette": {
+    "message": "自定义调色板:"
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "账户默认身份"
+  },
+  "tabProperties.emailFields": {
+    "message": "定义邮件字段"
+  },
+  "tabProperties.expired": {
+    "message": "预览已过期。请从 QuickFolders 标签页重新打开。"
+  },
+  "tabProperties.fromAddress": {
+    "message": "来自:"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "定义撰写邮件的身份"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "从quickJump / quickMove中省略"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "在quickJump / quickMove结果中忽略此文件夹及其子项"
+  },
+  "tabProperties.hue": {
+    "message": "色相"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "隐藏邮件数量"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "不显示包含的邮件数量。"
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "隐藏未读状态"
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "文件夹包含未读邮件时，不显示为粗体及显示未读数量。"
+  },
+  "tabProperties.loading": {
+    "message": "正在加载标签页属性…"
+  },
+  "tabProperties.moreColors": {
+    "message": "更多颜色…"
+  },
+  "tabProperties.moved": {
+    "message": "文件夹标签页已被移动或删除。请重新打开其属性。"
+  },
+  "tabProperties.newColor": {
+    "message": "新颜色"
+  },
+  "tabProperties.noChanges": {
+    "message": "无更改"
+  },
+  "tabProperties.previousColor": {
+    "message": "原色"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "已保存，但工具栏刷新失败。"
+  },
+  "tabProperties.saturation": {
+    "message": "饱和度"
+  },
+  "tabProperties.saved": {
+    "message": "已保存"
+  },
+  "tabProperties.saveFailed": {
+    "message": "无法保存标签页属性。"
+  },
+  "tabProperties.saving": {
+    "message": "正在保存…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "将邮件设置为未读"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "如果将邮件移到该文件夹，则将其设置为未读。"
+  },
+  "tabProperties.systemPicker": {
+    "message": "标签页属性：直接打开系统颜色选择器"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "导航卡高级行为"
+  },
+  "tabProperties.title": {
+    "message": "高级属性"
+  },
+  "tabProperties.toAddress": {
+    "message": "至:"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "撰写新邮件时的默认发送到地址"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "不可用的身份（$identity$）",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "您可以用免费版本试用一些高级功能，但部分可能受到限制。"
   },
@@ -2457,12 +2540,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "至:"
-  },
-  "toAddress.tooltip": {
-    "message": "撰写新邮件时的默认发送到地址"
   },
   "translated-by-google": {
     "description": "disclaimer.",
@@ -2517,9 +2594,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "windowTitle": {
-    "message": "高级属性"
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders Pro 可以让您不受限制的使用高级功能。"

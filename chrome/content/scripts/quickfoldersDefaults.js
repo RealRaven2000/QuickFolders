@@ -249,7 +249,6 @@ pref("extensions.quickfolders.debug.quickMove", false);
 pref("extensions.quickfolders.debug.recentFolders", false);
 pref("extensions.quickfolders.debug.recentFolders.detail", false);
 pref("extensions.quickfolders.debug.saleDate","");
-pref("extensions.quickfolders.debug.advancedTabProperties.forcePopup",false);// force popup mode in LInux + Mac
 pref("extensions.quickfolders.debug.toolbarHiding", false);
 pref("extensions.quickfolders.debug.updateFolders", false);
 

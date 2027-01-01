@@ -126,33 +126,6 @@
   "buyStandardLicense.instruct": {
     "message": "Не можете позволить себе премиум функции? Получите очень доступную стандартную лицензию и продолжайте тестировать премиальные функции."
   },
-  "chkComposerSubfolders": {
-    "message": "Также применять к под-папкам"
-  },
-  "chkHideFromQuickJump": {
-    "message": "Пропустить из quickJump / quickMove"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "Опустить эту папку и ее дочерние элементы в результатах quickJump / quickMove"
-  },
-  "chkIgnoreCounts": {
-    "message": "Не показывать количество сообщений"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "Не показывать количество сообщений в папке."
-  },
-  "chkIgnoreUnread": {
-    "message": "Не показывать непрочтённый статус"
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "Не показывать в закладке количество непрочтённых сообщений, в том числе и жирным шрифтом."
-  },
-  "chkSetMailsUnread": {
-    "message": "Установить почту непрочитанной"
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "Если вы перемещаете почту в эту папку, она становится непрочитанной."
-  },
   "commands.toggleFolderTree": {
     "message": "Переключить видимость дерева папок"
   },
@@ -161,21 +134,6 @@
   },
   "cost-of-independence": {
     "message": "Разработка программного обеспечения требует времени и денег - в отличие от многих приложений на платформе, надстройки не разрабатываются крупными корпорациями и никоим образом не спонсируются Mozilla."
-  },
-  "cssBackground": {
-    "message": "Фон"
-  },
-  "cssBackground.tooltip": {
-    "message": "CSS-описание фона, например linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
-  },
-  "cssColor": {
-    "message": "Цвет текста"
-  },
-  "cssColor.tooltip": {
-    "message": "CSS-описание цвета, например rgba(100,20,20,0.8)"
-  },
-  "defaultAccountAddress.value": {
-    "message": "Стандартный адрес учётной записи"
   },
   "domainLicense.email": {
     "message": "Мы свяжемся с вами в течении 2 рабочих дней по указанному адресу электронной почты для генерирования групповой лицензии. Укажите имя домена для лицензии на следующей странице."
@@ -306,23 +264,8 @@
   "freeLicense": {
     "message": "Если вы недавно поддержали проект или помогли переводом или исправлением, возможно вам положен бесплатный лицензионный ключ.  Свяжитесь со мной, контактные данные можно найти в настройках."
   },
-  "fromAddress": {
-    "message": "От:"
-  },
-  "fromAddress.tooltip": {
-    "message": "Стандартный адрес отправителя для новых сообщений"
-  },
   "getQuickFolders": {
     "message": "Лицензии QuickFolders"
-  },
-  "grpComposer": {
-    "message": "Стандартные значения полей сообщения"
-  },
-  "grpCustomCSS": {
-    "message": "Настроить CSS"
-  },
-  "grpTabBehavior": {
-    "message": "Продвинутое поведение закладки"
   },
   "heading-installed": {
     "description": "page heading. first placeholder will be replaced with Add-on name",
@@ -362,8 +305,9 @@
   "lastName.label": {
     "message": "Фамилия:"
   },
-  "lblCustomPalette": {
-    "message": "Настроить палитру:"
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "Спасибо, что недавно продлили лицензию или сделали пожертвование. Поскольку вы помогли подготовить это дополнение к будущему, вы можете просто закрыть это окно."
   },
   "license_restriced.standard.maxtabs": {
     "message": "QuickFolders нужна лицензия Pro для поддержки более чем $maxTabs$ вкладок.",
@@ -388,10 +332,6 @@
         "example": "10"
       }
     }
-  },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "Спасибо, что недавно продлили лицензию или сделали пожертвование. Поскольку вы помогли подготовить это дополнение к будущему, вы можете просто закрыть это окно."
   },
   "licenseComparison": {
     "message": "Чтобы сравнить функции разных версий, {link}прочтите этот список{/link}."
@@ -502,14 +442,14 @@
   "ongoing-work.order": {
     "message": "Вы можете приобрести лицензию в любое время прямо в настройках QuickFolders на странице лицензии."
   },
+  "preview": {
+    "message": "Режим предварительного просмотра"
+  },
   "preview.hide": {
     "message": "Скрыть предпросмотр"
   },
   "preview.show": {
     "message": "Показать предпросмотр"
-  },
-  "preview": {
-    "message": "Режим предварительного просмотра"
   },
   "pricing.section": {
     "message": "Чтобы узнать цену, сначала выберите один из следующих вариантов. Откроется отдельное окно браузера, в котором вы сможете совершить покупку в интернет-магазине."
@@ -2521,6 +2461,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "Яркость"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Отмена"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Выберите цвет текста"
+  },
+  "tabProperties.close": {
+    "message": "Закрыть"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Нажмите «ОК», чтобы закрыть панель выбора цвета."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Нажмите на образец цвета, чтобы выбрать цвет текста вкладки."
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "Также применять к под-папкам"
+  },
+  "tabProperties.conflict": {
+    "message": "Этот параметр изменён в другом окне. Откройте свойства вкладки заново."
+  },
+  "tabProperties.cssBackground": {
+    "message": "Фон"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "CSS-описание фона, например linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
+  },
+  "tabProperties.cssColor": {
+    "message": "Цвет текста"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "CSS-описание цвета, например rgba(100,20,20,0.8)"
+  },
+  "tabProperties.customCSS": {
+    "message": "Настроить CSS"
+  },
+  "tabProperties.customPalette": {
+    "message": "Настроить палитру:"
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "Стандартный адрес учётной записи"
+  },
+  "tabProperties.emailFields": {
+    "message": "Стандартные значения полей сообщения"
+  },
+  "tabProperties.expired": {
+    "message": "Срок действия предпросмотра истёк. Откройте его снова на вкладке QuickFolders."
+  },
+  "tabProperties.fromAddress": {
+    "message": "От:"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "Стандартный адрес отправителя для новых сообщений"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Пропустить из quickJump / quickMove"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Опустить эту папку и ее дочерние элементы в результатах quickJump / quickMove"
+  },
+  "tabProperties.hue": {
+    "message": "Оттенок"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "Не показывать количество сообщений"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "Не показывать количество сообщений в папке."
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "Не показывать непрочтённый статус"
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "Не показывать в закладке количество непрочтённых сообщений, в том числе и жирным шрифтом."
+  },
+  "tabProperties.loading": {
+    "message": "Загрузка свойств вкладки…"
+  },
+  "tabProperties.moreColors": {
+    "message": "Другие цвета…"
+  },
+  "tabProperties.moved": {
+    "message": "Вкладка папки перемещена или удалена. Откройте её свойства заново."
+  },
+  "tabProperties.newColor": {
+    "message": "Новый"
+  },
+  "tabProperties.noChanges": {
+    "message": "Нет изменений"
+  },
+  "tabProperties.previousColor": {
+    "message": "Исходный"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "Изменения сохранены, но обновить панель инструментов не удалось."
+  },
+  "tabProperties.saturation": {
+    "message": "Насыщенность"
+  },
+  "tabProperties.saved": {
+    "message": "Сохранено"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Не удалось сохранить свойства вкладки."
+  },
+  "tabProperties.saving": {
+    "message": "Сохранение…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "Установить почту непрочитанной"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "Если вы перемещаете почту в эту папку, она становится непрочитанной."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Свойства вкладки: сразу открывать системную палитру цветов"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "Продвинутое поведение закладки"
+  },
+  "tabProperties.title": {
+    "message": "Дополнительные свойства"
+  },
+  "tabProperties.toAddress": {
+    "message": "Кому:"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "Стандартный адрес получателя для новых сообщений"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Недоступная личность ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "Можно попробовать премиум-функции и в бесплатной версии, но они могут быть немного ограничены."
   },
@@ -2550,12 +2630,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "Кому:"
-  },
-  "toAddress.tooltip": {
-    "message": "Стандартный адрес получателя для новых сообщений"
   },
   "translated-by-google": {
     "description": "disclaimer.",
@@ -2610,9 +2684,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "windowTitle": {
-    "message": "Дополнительные свойства"
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders Pro позволяет неограниченно пользоваться премиум-функциями."

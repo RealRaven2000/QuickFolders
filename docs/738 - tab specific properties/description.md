@@ -61,3 +61,9 @@ The HTML preview already opens through NotifyTools and shows the originating tab
 - **Failure cases** — Test a deleted or renamed folder URI, two editors changing the same field, a failed storage write and closing after *Apply*. Verify that a stale popup cannot recreate a deleted tab or silently overwrite another edit.
 
 The existing NotifyTools bridge can carry this sequence. The folder paste and restore code in `chrome/content/api/Utilities/implementation.js` already demonstrates the cache-before-redraw order. Its *finish* action depends on a paste session, so keep the properties flow independent of that action.
+
+### Future reuse of the color picker
+
+For *Bling My Tabs*, reuse the color editor from *Tab Properties* in a popup anchored to the clicked or keyboard-focused swatch. Measure the space above, below and beside the swatch, then place the panel on the side with room, keeping the swatch and its tab preview visible. Recalculate on resize and keep the panel within the viewport.
+
+Use the Pedalboard mini swatches for *Previous* and *New* alongside the hex field. Keep *Cancel* and *OK* together in the heading. Preview the draft on the target sample, restore the original on *Cancel* or Escape, and return focus to the swatch. Keep the system picker available through *More Colors…*.

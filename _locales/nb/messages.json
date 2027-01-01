@@ -125,33 +125,6 @@
   "buyStandardLicense.instruct": {
     "message": "Har du ikke råd til premium-funksjonene? Skaff en svært rimelig standardlisens og fortsett å teste premium-funksjoner."
   },
-  "chkComposerSubfolders": {
-    "message": "Bruk også på undermapper"
-  },
-  "chkHideFromQuickJump": {
-    "message": "Utelat fra quickJump / quickMove"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "Utelat denne mappen og dens barn i quickJump / quickMove-resultater"
-  },
-  "chkIgnoreCounts": {
-    "message": "Skjul antall meldinger"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "Vis aldri antall meldinger som er i mappen."
-  },
-  "chkIgnoreUnread": {
-    "message": "Skjul ulest status"
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "Vis aldri fet skrift eller antall uleste, selv om mappen inneholder uleste meldinger."
-  },
-  "chkSetMailsUnread": {
-    "message": "Sett e-post til ulest"
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "Hvis du flytter e-post til denne mappen, settes den til ulest."
-  },
   "commands.toggleFolderTree": {
     "message": "Veksle visning av mappetre"
   },
@@ -160,21 +133,6 @@
   },
   "cost-of-independence": {
     "message": "Programvareutvikling koster tid og penger – i motsetning til mange plattformapper skrives ikke utvidelser av store selskaper, og de sponses heller ikke på noen måte av Mozilla."
-  },
-  "cssBackground": {
-    "message": "Bakgrunn"
-  },
-  "cssBackground.tooltip": {
-    "message": "Skriv inn en CSS-bakgrunn, f.eks. linear-gradient(to bottom, rgba(254,252,234,1) 0%, rgba(241,218,54,1) 100%)"
-  },
-  "cssColor": {
-    "message": "Tekstfarge"
-  },
-  "cssColor.tooltip": {
-    "message": "Skriv inn en CSS-farge, f.eks. rgba(100,20,20,0.8)"
-  },
-  "defaultAccountAddress.value": {
-    "message": "Standard identitet for konto"
   },
   "domainLicense.email": {
     "message": "Vi kontakter deg via denne e-postadressen for å generere domenelisensen; vær vennlig å gi oss to virkedager for å ta kontakt. Skriv inn domenenavnet for lisensen på neste side."
@@ -313,23 +271,8 @@
   "freeLicense": {
     "message": "Hvis du nylig har donert til QuickFolders-prosjektet eller gjort bidragsarbeid, som oversettelser eller patcher, kan du være kvalifisert for en gratis lisensnøkkel. Kontakt meg via support-fanen i QuickFolders-innstillinger."
   },
-  "fromAddress": {
-    "message": "Fra:"
-  },
-  "fromAddress.tooltip": {
-    "message": "Standard identitet ved skriving av e-post"
-  },
   "getQuickFolders": {
     "message": "QuickFolders-lisenser"
-  },
-  "grpComposer": {
-    "message": "Standard e-postfelt"
-  },
-  "grpCustomCSS": {
-    "message": "Egendefinert CSS"
-  },
-  "grpTabBehavior": {
-    "message": "Avansert fanebehavior"
   },
   "heading-installed": {
     "description": "page heading. first placeholder will be replaced with Add-on name",
@@ -369,8 +312,9 @@
   "lastName.label": {
     "message": "Etternavn:"
   },
-  "lblCustomPalette": {
-    "message": "Egendefinert palett:"
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "Takk for at du nylig har forlenget lisensen eller donert. Siden du har hjulpet med å sikre fremtidig støtte for denne utvidelsen, kan du bare lukke dette vinduet."
   },
   "license_restriced.standard.maxtabs": {
     "message": "QuickFolders trenger en Pro-lisens for å støtte mer enn $maxTabs$ faner.",
@@ -395,10 +339,6 @@
         "example": "10"
       }
     }
-  },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "Takk for at du nylig har forlenget lisensen eller donert. Siden du har hjulpet med å sikre fremtidig støtte for denne utvidelsen, kan du bare lukke dette vinduet."
   },
   "licenseComparison": {
     "message": "For å sammenligne funksjonene i de forskjellige lisensene, {link}les denne listen{/link}."
@@ -509,14 +449,14 @@
   "ongoing-work.order": {
     "message": "Du kan bestille lisens når som helst direkte fra QuickFolders-innstillingene på lisenssiden."
   },
+  "preview": {
+    "message": "Forhåndsvisningsmodus"
+  },
   "preview.hide": {
     "message": "Skjul forhåndsvisning"
   },
   "preview.show": {
     "message": "Vis forhåndsvisning"
-  },
-  "preview": {
-    "message": "Forhåndsvisningsmodus"
   },
   "pricing.section": {
     "message": "For å finne din pris, velg først et av alternativene nedenfor. Dette åpner et separat nettleservindu der du kan fullføre kjøpet i nettbutikken."
@@ -2539,6 +2479,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "Lysstyrke"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Avbryt"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Velg tekstfarge"
+  },
+  "tabProperties.close": {
+    "message": "Lukk"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Klikk på OK for å lukke fargepanelet."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Klikk på fargefeltet for å velge tekstfargen på fanen."
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "Bruk også på undermapper"
+  },
+  "tabProperties.conflict": {
+    "message": "Denne innstillingen ble endret i et annet vindu. Åpne faneegenskapene på nytt."
+  },
+  "tabProperties.cssBackground": {
+    "message": "Bakgrunn"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "Skriv inn en CSS-bakgrunn, f.eks. linear-gradient(to bottom, rgba(254,252,234,1) 0%, rgba(241,218,54,1) 100%)"
+  },
+  "tabProperties.cssColor": {
+    "message": "Tekstfarge"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "Skriv inn en CSS-farge, f.eks. rgba(100,20,20,0.8)"
+  },
+  "tabProperties.customCSS": {
+    "message": "Egendefinert CSS"
+  },
+  "tabProperties.customPalette": {
+    "message": "Egendefinert palett:"
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "Standard identitet for konto"
+  },
+  "tabProperties.emailFields": {
+    "message": "Standard e-postfelt"
+  },
+  "tabProperties.expired": {
+    "message": "Forhåndsvisningen er utløpt. Åpne den på nytt fra QuickFolders-fanen."
+  },
+  "tabProperties.fromAddress": {
+    "message": "Fra:"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "Standard identitet ved skriving av e-post"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Utelat fra quickJump / quickMove"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Utelat denne mappen og dens barn i quickJump / quickMove-resultater"
+  },
+  "tabProperties.hue": {
+    "message": "Fargetone"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "Skjul antall meldinger"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "Vis aldri antall meldinger som er i mappen."
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "Skjul ulest status"
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "Vis aldri fet skrift eller antall uleste, selv om mappen inneholder uleste meldinger."
+  },
+  "tabProperties.loading": {
+    "message": "Laster faneegenskaper…"
+  },
+  "tabProperties.moreColors": {
+    "message": "Flere farger…"
+  },
+  "tabProperties.moved": {
+    "message": "Mappefanen ble flyttet eller slettet. Åpne egenskapene på nytt."
+  },
+  "tabProperties.newColor": {
+    "message": "Ny"
+  },
+  "tabProperties.noChanges": {
+    "message": "Ingen endringer"
+  },
+  "tabProperties.previousColor": {
+    "message": "Forrige"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "Endringene ble lagret, men verktøylinjen kunne ikke oppdateres."
+  },
+  "tabProperties.saturation": {
+    "message": "Metning"
+  },
+  "tabProperties.saved": {
+    "message": "Lagret"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Kunne ikke lagre faneegenskapene."
+  },
+  "tabProperties.saving": {
+    "message": "Lagrer…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "Sett e-post til ulest"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "Hvis du flytter e-post til denne mappen, settes den til ulest."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Faneegenskaper: åpne systemets fargevelger direkte"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "Avansert fanebehavior"
+  },
+  "tabProperties.title": {
+    "message": "Avanserte egenskaper"
+  },
+  "tabProperties.toAddress": {
+    "message": "Til:"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "Standard mottakeradresse ved ny e-post"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Utilgjengelig identitet ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "Standard-lisensen gir deg noen funksjoner som tidligere var premium og fjerner begrensningene i den ufinansierte versjonen. Den finansierer vedlikeholdet med neste Thunderbird-versjon og overgangen til moderne API-basert e-postutvidelsesarkitektur."
   },
@@ -2568,12 +2648,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "Til:"
-  },
-  "toAddress.tooltip": {
-    "message": "Standard mottakeradresse ved ny e-post"
   },
   "translated-by-google": {
     "description": "disclaimer.",
@@ -2628,9 +2702,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "windowTitle": {
-    "message": "Avanserte egenskaper"
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders Pro gir deg full, ubegrenset tilgang til premium-funksjonene."

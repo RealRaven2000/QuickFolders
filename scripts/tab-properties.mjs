@@ -1,5 +1,15 @@
-﻿/* Tab property edits are relative to the snapshot the user opened. */
-export function mergeTabProperties(entry, before, after) {
+﻿/* BEGIN LICENSE BLOCK
+
+QuickFolders is released under the Creative Commons (CC BY-ND 4.0)
+Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)
+For details, please refer to license.txt in the root folder of this extension
+
+END LICENSE BLOCK */
+
+/* Tab property edits are relative to the snapshot the user opened. */
+export class TabPropertiesConflictError extends Error {}
+
+export function mergeTabProperties(entry, before, after, reset = false) {
   const next = { ...entry };
   const mask = before.flags ^ after.flags;
   if (mask) {
@@ -17,14 +27,14 @@ export function mergeTabProperties(entry, before, after) {
     customPalette: null,
   };
   for (const [key, fallback] of Object.entries(defaults)) {
-    if (before[key] === after[key]) {
+    if (!reset && before[key] === after[key]) {
       continue;
     }
     const current = entry[key] ?? fallback;
     if (current !== before[key] && current !== after[key]) {
-      throw new Error("This setting changed in another window. Reopen the tab properties.");
+      throw new TabPropertiesConflictError();
     }
-    if (after[key] === fallback) {
+    if (after[key] === fallback || (key === "fromIdentity" && !after[key])) {
       delete next[key];
     } else {
       next[key] = after[key];

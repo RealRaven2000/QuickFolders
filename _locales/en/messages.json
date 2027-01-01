@@ -125,33 +125,6 @@
   "buyStandardLicense.instruct": {
     "message": "Can't afford the premium functions? Get a highly affordable standard license and keep testing premium functions."
   },
-  "chkComposerSubfolders": {
-    "message": "Also apply to subfolders"
-  },
-  "chkHideFromQuickJump": {
-    "message": "Omit from quickJump / quickMove"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "Omit this folder and its children in quickJump / quickMove results"
-  },
-  "chkIgnoreCounts": {
-    "message": "Hide Count of Mails"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "Never display number of contained mails."
-  },
-  "chkIgnoreUnread": {
-    "message": "Hide Unread Status"
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "Never display bold or any unread count even when folder contains unread mail."
-  },
-  "chkSetMailsUnread": {
-    "message": "Set mail to unread"
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "If you move mail into this folder it is set to unread."
-  },
   "commands.toggleFolderTree": {
     "message": "Toggle folder tree visibility"
   },
@@ -160,21 +133,6 @@
   },
   "cost-of-independence": {
     "message": "Software development costs time and money - unlike many platform apps, Add-ons are not written by large corporations, nor are they sponsored in any way by Mozilla."
-  },
-  "cssBackground": {
-    "message": "Background"
-  },
-  "cssBackground.tooltip": {
-    "message": "Enter a CSS background, e.g. linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
-  },
-  "cssColor": {
-    "message": "Text color"
-  },
-  "cssColor.tooltip": {
-    "message": "Enter a CSS color, e.g. rgba(100,20,20,0.8)"
-  },
-  "defaultAccountAddress.value": {
-    "message": "Account Default Identity"
   },
   "domainLicense.email": {
     "message": "We will contact you using this email address to generate your domain license; please allow two business days for us to get in touch. Enter the domain name for the license on the next page."
@@ -313,23 +271,8 @@
   "freeLicense": {
     "message": "If you have recently donated to the QuickFolders project or have done contributory work, such as translating or writing patches, you may be eligible for a free license key. Contact me from the support tab in QuickFolders Options."
   },
-  "fromAddress": {
-    "message": "From:"
-  },
-  "fromAddress.tooltip": {
-    "message": "Default Identity when composing emails"
-  },
   "getQuickFolders": {
     "message": "QuickFolders Licenses"
-  },
-  "grpComposer": {
-    "message": "Default Email Fields"
-  },
-  "grpCustomCSS": {
-    "message": "Custom CSS"
-  },
-  "grpTabBehavior": {
-    "message": "Advanced Tab Behavior"
   },
   "heading-installed": {
     "description": "page heading. first placeholder will be replaced with Add-on name",
@@ -369,8 +312,9 @@
   "lastName.label": {
     "message": "Last Name:"
   },
-  "lblCustomPalette": {
-    "message": "Custom Palette:"
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "Thank you for recently extending your license or if you have donated. As you have helped to future proof this Add-on, you can simply close this window."
   },
   "license_restriced.standard.maxtabs": {
     "message": "QuickFolders needs a Pro license to support more than $maxTabs$ tabs.",
@@ -395,10 +339,6 @@
         "example": "10"
       }
     }
-  },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "Thank you for recently extending your license or if you have donated. As you have helped to future proof this Add-on, you can simply close this window."
   },
   "licenseComparison": {
     "message": "To compare the features of the different licenses, {link}read this list{/link}."
@@ -509,14 +449,14 @@
   "ongoing-work.order": {
     "message": "You can order a license anytime directly from the QuickFolders settings on the License page."
   },
+  "preview": {
+    "message": "Preview Mode"
+  },
   "preview.hide": {
     "message": "Hide preview"
   },
   "preview.show": {
     "message": "Show preview"
-  },
-  "preview": {
-    "message": "Preview Mode"
   },
   "pricing.section": {
     "message": "To find out your price, please select one of the following options first. This opens a separate browser window where you may complete the purchase in the web shop."
@@ -2577,6 +2517,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "Brightness"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Cancel"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Choose text color"
+  },
+  "tabProperties.close": {
+    "message": "Close"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Click OK to close the color panel."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Click the color swatch to choose the tab’s text color."
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "Also apply to subfolders"
+  },
+  "tabProperties.conflict": {
+    "message": "This setting changed in another window. Reopen the tab properties."
+  },
+  "tabProperties.cssBackground": {
+    "message": "Background"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "Enter a CSS background, e.g. linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
+  },
+  "tabProperties.cssColor": {
+    "message": "Text color"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "Enter a CSS color, e.g. rgba(100,20,20,0.8)"
+  },
+  "tabProperties.customCSS": {
+    "message": "Custom CSS"
+  },
+  "tabProperties.customPalette": {
+    "message": "Custom Palette:"
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "Account Default Identity"
+  },
+  "tabProperties.emailFields": {
+    "message": "Default Email Fields"
+  },
+  "tabProperties.expired": {
+    "message": "The preview expired. Reopen it from the QuickFolders tab."
+  },
+  "tabProperties.fromAddress": {
+    "message": "From:"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "Default Identity when composing emails"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Omit from quickJump / quickMove"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Omit this folder and its children in quickJump / quickMove results"
+  },
+  "tabProperties.hue": {
+    "message": "Hue"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "Hide Count of Mails"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "Never display number of contained mails."
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "Hide Unread Status"
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "Never display bold or any unread count even when folder contains unread mail."
+  },
+  "tabProperties.loading": {
+    "message": "Loading tab properties…"
+  },
+  "tabProperties.moreColors": {
+    "message": "More colors…"
+  },
+  "tabProperties.moved": {
+    "message": "The folder tab was moved or deleted. Reopen its properties."
+  },
+  "tabProperties.newColor": {
+    "message": "New"
+  },
+  "tabProperties.noChanges": {
+    "message": "No changes"
+  },
+  "tabProperties.previousColor": {
+    "message": "Previous"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "Saved, but the toolbar refresh failed."
+  },
+  "tabProperties.saturation": {
+    "message": "Saturation"
+  },
+  "tabProperties.saved": {
+    "message": "Saved"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Could not save tab properties."
+  },
+  "tabProperties.saving": {
+    "message": "Saving…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "Set mail to unread"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "If you move mail into this folder it is set to unread."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Tab Properties: Open the system color picker directly"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "Advanced Tab Behavior"
+  },
+  "tabProperties.title": {
+    "message": "Advanced Properties"
+  },
+  "tabProperties.toAddress": {
+    "message": "To:"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "Default To Address when composing new mails"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Unavailable identity ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "The Standard License gives you some features that were previously flagged as premium and removes restrictions of the unfunded version. It finances the upkeep with the next Thunderbird version and conversion to a modern API based mail extension architecture."
   },
@@ -2606,12 +2686,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "To:"
-  },
-  "toAddress.tooltip": {
-    "message": "Default To Address when composing new mails"
   },
   "translated-by-google": {
     "description": "disclaimer.",
@@ -2666,9 +2740,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "windowTitle": {
-    "message": "Advanced Properties"
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders Pro gives you full unrestricted access to the premium features."

@@ -302,7 +302,7 @@ var Utilities = class extends ExtensionCommon.ExtensionAPI {
           trackPropertiesWindow(parent, popup, sourceTabId, folderURI);
           return true;
         },
-        async refreshTabProperties(entries) {
+        async refreshTabProperties(entries, parentContextId, folderURI) {
           for (const win of Services.wm.getEnumerator("mail:3pane")) {
             const qf = win.QuickFolders;
             if (!qf?.Preferences?.cache || !qf.Interface) {
@@ -311,6 +311,13 @@ var Utilities = class extends ExtensionCommon.ExtensionAPI {
             qf.Preferences.cache._model.folders = cloneFolders(entries);
             renderFolderPreview(win, entries, false);
           }
+          // Reacquire the button after the redraw so palette and theme rules apply.
+          const parent = findTabOwner(parentContextId);
+          const button = parent?.QuickFolders?.Interface?.getButtonByFolder({ URI: folderURI });
+          if (!button?.isConnected) {
+            return null;
+          }
+          return parent.QuickFolders.Interface.getTabHeaderStyle(button);
         },
         async openDependentTabProperties(
           parentContextId, sourceTabId, folderURI, fragment, left, top, width, height

@@ -1,0 +1,32 @@
+diff --git a/widget/windows/nsColorPicker.cpp b/widget/windows/nsColorPicker.cpp
+--- a/widget/windows/nsColorPicker.cpp
++++ b/widget/windows/nsColorPicker.cpp
+@@ -125,3 +125,28 @@
+   if (aMsg == WM_INITDIALOG) {
++    // Leave room for a live preview at the top of the owner window.
++    RECT bounds;
++    MONITORINFO monitor = {sizeof(MONITORINFO)};
++    HMONITOR screen = MonitorFromWindow(aDialog, MONITOR_DEFAULTTONEAREST);
++    if (GetWindowRect(aDialog, &bounds) && GetMonitorInfoW(screen, &monitor)) {
++      const UINT dpi = GetDpiForWindow(aDialog);
++      const int dx = MulDiv(48, dpi, 96);
++      const int dy = MulDiv(76, dpi, 96);
++      const RECT& work = monitor.rcWork;
++      int x = bounds.left;
++      int y = bounds.top;
++      if (bounds.right + dx <= work.right) {
++        x += dx;
++      }
++      if (bounds.bottom + dy <= work.bottom) {
++        y += dy;
++      } else if (bounds.bottom < work.bottom) {
++        y += work.bottom - bounds.bottom;
++      }
++      if (x != bounds.left || y != bounds.top) {
++        SetWindowPos(aDialog, nullptr, x, y, 0, 0,
++                     SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE);
++      }
++    }
++
+     // "The default dialog box procedure processes the WM_INITDIALOG message
+     // before passing it to the hook procedure.

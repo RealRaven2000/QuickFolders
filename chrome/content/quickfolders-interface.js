@@ -3691,28 +3691,72 @@ QuickFolders.Interface = {
     this.applyIcon(button, icon);
   },
 
+  getTabLabel: function (button) {
+    const children = QuickFolders.Util.getAnonymousNodes(button.ownerDocument, button);
+    return Array.from(children || []).find(child => child.classList?.contains("toolbarbutton-text"));
+  },
+
+  getTabPaletteStyles: function (button) {
+    const doc = button.ownerDocument;
+    const pane = doc.getElementById("QuickFolders-Folders-Pane");
+    if (!pane) {
+      return {};
+    }
+    // Keep the probe outside FoldersBox and never register it as a folder button.
+    const host = doc.createXULElement("box");
+    host.style.cssText =
+      "position: fixed; left: -10000px; top: 0; visibility: hidden; pointer-events: none; " +
+      "contain: strict; width: 200px; height: 32px;";
+    const probe = doc.createXULElement("toolbarbutton");
+    probe.className = this.stripPaletteClasses(button.className);
+    probe.classList.remove("dragover", "dragleft", "dragright");
+    probe.setAttribute("label", button.getAttribute("label") || "QuickFolders");
+    host.appendChild(probe);
+    const styles = {};
+    try {
+      pane.appendChild(host);
+      const state = this.getButtonColor(button) ? "ColoredTab" : "InactiveTab";
+      for (const scheme of ["default", "0", "1", "2", "3"]) {
+        const token = scheme === "default"
+          ? this.getPaletteClass(state)
+          : this.getPaletteClassToken(scheme);
+        probe.classList.remove("plastic", "pastel", "night");
+        if (token.trim()) {
+          probe.classList.add(token.trim());
+        }
+        const style = this.getTabHeaderStyle(probe);
+        if (!/^(repeating-)?linear-gradient\(/i.test(style.tabImage) || /url\(/i.test(style.tabImage)) {
+          style.tabImage = "";
+        }
+        styles[scheme] = style;
+      }
+    } catch (error) {
+      QuickFolders.Util.logException("Could not preview tab palettes", error);
+    } finally {
+      host.remove();
+    }
+    return styles;
+  },
+
+  getTabHeaderStyle: function (button) {
+    const owner = button.ownerDocument.defaultView;
+    const style = owner.getComputedStyle(button);
+    const label = this.getTabLabel(button);
+    return {
+      tabColor: style.backgroundColor,
+      tabImage: style.backgroundImage,
+      tabText: label ? owner.getComputedStyle(label).color : style.color,
+    };
+  },
+
   addCustomStyles: function (button, entry) {
     const util = QuickFolders.Util,
       ADVANCED_FLAGS = util.ADVANCED_FLAGS;
-    function getLabel(button) {
-      let doc = button.ownerDocument || document;
-      let anonChildren = util.getAnonymousNodes(doc, button); // button  ? button.getElementsByAttribute("class", "toolbarbutton-text") : null;
-      if (!anonChildren) {
-        return null;
-      }
-      for (let i = 0; i < anonChildren.length; i++) {
-        if (anonChildren[i].classList.contains("toolbarbutton-text")) {
-          return anonChildren[i];
-        }
-      }
-      return null;
-    }
-
     // custom colors
     if (entry && entry.flags && entry.flags & ADVANCED_FLAGS.CUSTOM_CSS) {
       try {
         button.style.setProperty("background-image", entry.cssBack, "");
-        let l = getLabel(button);
+        let l = QuickFolders.Interface.getTabLabel(button);
         if (l) {
           l.style.setProperty("color", entry.cssColor, "");
         }
@@ -3723,7 +3767,7 @@ QuickFolders.Interface = {
     }
     if (button.id == "QuickFoldersCurrentFolder") {
       button.style.removeProperty("background-image");
-      let l = getLabel(button);
+      let l = QuickFolders.Interface.getTabLabel(button);
       if (l) {
         l.style.removeProperty("color");
       }
@@ -4202,15 +4246,37 @@ QuickFolders.Interface = {
     }
   },
 
-  onAdvancedProperties: function (evt, element) {
+  async getTabHeaderIcon(button) {
+    // Render the local icon here because extension pages cannot load file URLs.
+    const source = button.style.listStyleImage.match(/^url\(["']?(.+?)["']?\)$/)?.[1];
+    if (!source || !/^(file:|data:image\/|chrome:\/\/quickfolders|moz-extension:)/i.test(source)) {
+      return "";
+    }
+    try {
+      const doc = button.ownerDocument;
+      const image = new doc.defaultView.Image();
+      image.src = source;
+      await image.decode();
+      const canvas = doc.createElementNS("http://www.w3.org/1999/xhtml", "canvas");
+      canvas.width = canvas.height = 64;
+      const scale = 64 / Math.max(image.naturalWidth, image.naturalHeight);
+      const width = image.naturalWidth * scale;
+      const height = image.naturalHeight * scale;
+      canvas.getContext("2d").drawImage(image, (64 - width) / 2, (64 - height) / 2, width, height);
+      return canvas.toDataURL();
+    } catch (error) {
+      QuickFolders.Util.logException("Could not preview the tab icon", error);
+      return "";
+    }
+  },
+
+  onAdvancedProperties: async function (evt, element) {
     let util = QuickFolders.Util,
       button = util.getPopupNode(element),
       folder = button.folder,
       folderURI = folder ? folder.URI : button.getAttribute("folderURI"),
       entry = QuickFolders.Model.getFolderEntry(folderURI),
-      rect = button.getBoundingClientRect(), // was boxObject
-      x = button.screenX,
-      y = button.screenY + rect.height; // boxObject.screenY + boxObject.height
+      rect = button.getBoundingClientRect();
     if (!folder) {
       util.alertButtonNoFolder(button);
       return;
@@ -4218,85 +4284,44 @@ QuickFolders.Interface = {
 
     // attach to bottom of the Tab (like a popup menu)
     setTimeout(function () {
-      util.logDebug(`onAdvancedProperties(evt)\n screenX = ${x}\n screenY = ${y}`);
       util.popupRestrictedFeature("advancedTabProperties");
     });
 
-    const isMacPlatform = QuickFolders.Util.platformInfo.os == "mac",
-      isLinuxPlatform = QuickFolders.Util.platformInfo.os == "linux",
-      isHTMLprops = evt.shiftKey; // || isMacPlatform default for the next version!
-
-    let forcePopup = QuickFolders.Preferences.isDebugOption("advancedTabProperties.forcePopup"); // for debugging on Mac
-    let forceRaised = false; // for testing alwaysRaised
-
-    QuickFolders.Util.logDebug(rect);
-    if (QuickFolders.Preferences.isDebugOption("advancedTabProperties.html")) {
-      const owner = button.ownerDocument?.defaultView ?? window;
-      const width = Math.min(480, owner.screen.availWidth);
-      const height = Math.min(650, owner.screen.availHeight);
-      const left = Math.round(owner.mozInnerScreenX + rect.left);
-      const top = Math.round(owner.mozInnerScreenY + rect.bottom);
-      const { availLeft, availTop, availWidth, availHeight } = owner.screen;
-      const style = owner.getComputedStyle(button);
-      // Remember the actual trigger even when the toolbar index omits it.
-      this.propertiesAnchor = new WeakRef(button);
-      util.notifyTools.notifyBackground({
-        func: "previewTabProperties",
-        folderURI,
-        properties: {
-          flags: entry?.flags || 0,
-          fromIdentity: entry?.fromIdentity || "default",
-          toAddress: entry?.toAddress || "",
-          cssBack: entry?.cssBack || "",
-          cssColor: entry?.cssColor || "",
-          customPalette: entry?.customPalette ?? null,
-        },
-        flagMasks: util.ADVANCED_FLAGS,
-        parentContextId: String(owner.browsingContext.top.id),
-        sourceTabId: owner.top.document.getElementById("tabmail").currentTabInfo.tabId,
-        tabColor: style.backgroundColor,
-        tabImage: style.backgroundImage,
-        tabName: entry?.name || folder.prettyName,
-        categories: entry?.category || "",
-        left: Math.max(availLeft, Math.min(left, availLeft + availWidth - width)),
-        top: Math.max(availTop, Math.min(top, availTop + availHeight - height)),
-        width,
-        height,
-      });
-    } else if (isHTMLprops) {
-      QuickFolders.Util.notifyTools.notifyBackground({
-        func: "openAdvancedProps",
-        folderURI,
-        x,
-        y,
-      }); // rect.left, rect.top
-    } else {
-      let winProps = `chrome,left=${x},top=${y},width=490`;
-      if ((!isLinuxPlatform && !isMacPlatform) || forcePopup) {
-        // avoid color popups being hidden on Mac
-        winProps += ",popup=yes";
-      }
-      if (forceRaised) {
-        winProps += ",alwaysRaised"; // only for testing. we don't use it anymore.
-      }
-      // the window may correct its x position if cropped by screen's right edge
-
-      const propsDlg = "quickfolders-advanced-tab-props-new.xhtml";
-      let win = window.openDialog(
-        `chrome://quickfolders/content/${propsDlg}`,
-        "quickfolders-advanced",
-        winProps,
-        folder,
-        entry
-      ); //
-      win.focus();
-      win.addEventListener("blur", (event) => {
-        console.log("advanced tab lost focus:", event);
-      });
-    }
-
+    const owner = button.ownerDocument?.defaultView ?? window;
+    const width = Math.min(480, owner.screen.availWidth);
+    const height = Math.min(650, owner.screen.availHeight);
+    const left = Math.round(owner.mozInnerScreenX + rect.left);
+    const top = Math.round(owner.mozInnerScreenY + rect.bottom);
+    const { availLeft, availTop, availWidth, availHeight } = owner.screen;
+    // Remember the actual trigger even when the toolbar index omits it.
+    this.propertiesAnchor = new WeakRef(button);
     evt.stopPropagation();
     evt.preventDefault();
+    const preview = {
+      func: "previewTabProperties",
+      paletteStyles: this.getTabPaletteStyles(button),
+      folderURI,
+      properties: {
+        flags: entry?.flags || 0,
+        fromIdentity: entry?.fromIdentity || "default",
+        toAddress: entry?.toAddress || "",
+        cssBack: entry?.cssBack || "",
+        cssColor: entry?.cssColor || "",
+        customPalette: entry?.customPalette ?? null,
+      },
+      flagMasks: util.ADVANCED_FLAGS,
+      parentContextId: String(owner.browsingContext.top.id),
+      sourceTabId: owner.top.document.getElementById("tabmail").currentTabInfo.tabId,
+      ...QuickFolders.Interface.getTabHeaderStyle(button),
+      tabName: entry?.name || folder.prettyName,
+      categories: entry?.category || "",
+      left: Math.max(availLeft, Math.min(left, availLeft + availWidth - width)),
+      top: Math.max(availTop, Math.min(top, availTop + availHeight - height)),
+      width,
+      height,
+    };
+    preview.tabIcon = await this.getTabHeaderIcon(button);
+    util.notifyTools.notifyBackground(preview);
   },
 
   compactFolder: function (folder, command) {

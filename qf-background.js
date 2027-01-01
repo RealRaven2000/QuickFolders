@@ -1,4 +1,4 @@
-import { mergeTabProperties } from "./scripts/tab-properties.mjs";
+import { mergeTabProperties, TabPropertiesConflictError } from "./scripts/tab-properties.mjs";
 import { Preferences } from "./scripts/preferences.mjs";
 import * as util from "./scripts/qf-util.mjs.js";
 import { Licenser } from "./scripts/Licenser.mjs.js";
@@ -1421,23 +1421,34 @@ async function notificationHandler(data) {
         const folders = model?.folders;
         const index = folders?.findIndex(entry => entry.uri === data.folderURI) ?? -1;
         if (index < 0 || !data.folderURI) {
-          throw new Error("The folder tab was moved or deleted. Reopen its properties.");
+          throw new Error(messenger.i18n.getMessage("tabProperties.moved"));
         }
         const original = Preferences._model.folders;
-        folders[index] = mergeTabProperties(folders[index], data.before, data.after);
+        folders[index] = mergeTabProperties(folders[index], data.before, data.after, data.reset);
         if (!(await Preferences.setModelFolders(folders))) {
           Preferences._model.folders = original;
-          throw new Error("Could not save tab properties.");
+          throw new Error(messenger.i18n.getMessage("tabProperties.saveFailed"));
         }
         try {
-          await messenger.Utilities.refreshTabProperties(folders);
-          return { ok: true };
+          const style = await messenger.Utilities.refreshTabProperties(
+            folders, data.parentContextId, data.folderURI
+          );
+          const header = new URLSearchParams();
+          if (style) {
+            addTabHeaderStyles(header, style);
+          }
+          return { ok: true, header: header.toString() };
         } catch (error) {
           console.error("Could not refresh tab properties", error);
-          return { ok: true, warning: "Saved, but the toolbar refresh failed." };
+          return { ok: true, warning: messenger.i18n.getMessage("tabProperties.refreshFailed") };
         }
       });
-      tabPropertyWrite = save.catch(error => ({ ok: false, error: error.message }));
+      tabPropertyWrite = save.catch(error => ({
+        ok: false,
+        error: error instanceof TabPropertiesConflictError
+          ? messenger.i18n.getMessage("tabProperties.conflict")
+          : error.message,
+      }));
       return tabPropertyWrite;
     }
 
@@ -1455,7 +1466,11 @@ async function notificationHandler(data) {
       // Keep the editable values out of the URL and expire unopened previews.
       const token = crypto.randomUUID();
       tabPropertyPreviews.set(token, {
+        tabIcon: data.tabIcon,
+        paletteStyles: data.paletteStyles,
+        systemPicker: Preferences.get("premium.tabProperties.systemPicker"),
         folderURI: data.folderURI,
+        parentContextId: data.parentContextId,
         properties: data.properties,
         flagMasks: data.flagMasks,
       });
@@ -1463,11 +1478,7 @@ async function notificationHandler(data) {
         tabPropertyPreviews.delete(token);
       }, 60000);
       const params = new URLSearchParams({ tabName, categories, token });
-      params.set("tabColor", data.tabColor);
-      // Keep external and privileged image URLs out of the popup.
-      if (/^(repeating-)?linear-gradient\(/i.test(data.tabImage) && !/url\(/i.test(data.tabImage)) {
-        params.set("tabImage", data.tabImage);
-      }
+      addTabHeaderStyles(params, data);
       // The standard windows API cannot specify a native owner.
       try {
         if (await messenger.Utilities.openDependentTabProperties(
@@ -1495,25 +1506,6 @@ async function notificationHandler(data) {
       }
       break;
     }
-
-    case "openAdvancedProps":
-      {
-        let params = new URLSearchParams();
-        const x = parseInt(data.x, 10),
-          y = parseInt(data.y, 10);
-        params.append("folderURI", data.folderURI); // to do: pass folder or url in event
-        params.append("x", x);
-        params.append("y", y);
-        await messenger.windows.create({
-          left: x,
-          top: y,
-          type: "popup",
-          allowScriptsToClose: true,
-          url: `/html/quickfolders-tab-props.html?${params.toString()}`,
-        });
-        // focused: true,
-      }
-      break;
 
     case "updateLicense": {
       let forceSecondaryIdentity = Preferences.get("licenser.forceSecondaryIdentity"),
@@ -1946,6 +1938,15 @@ const prefsReady = Preferences.init(); // pending
 
 // Register before license validation so restored extension tabs can wait for startup.
 let tabPropertyWrite = Promise.resolve();
+function addTabHeaderStyles(params, style) {
+  params.set("tabColor", style.tabColor);
+  params.set("tabText", style.tabText);
+  // Only pass gradients to the extension page, never external image URLs.
+  if (/^(repeating-)?linear-gradient\(/i.test(style.tabImage) && !/url\(/i.test(style.tabImage)) {
+    params.set("tabImage", style.tabImage);
+  }
+}
+
 const tabPropertyPreviews = new Map();
 const msg_commands = [
   "getTabPropertiesPreview",

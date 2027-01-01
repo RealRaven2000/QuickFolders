@@ -18,7 +18,9 @@
         "type": "function",
         "async": true,
         "parameters": [
-          { "name": "entries", "type": "array", "items": { "type": "object", "additionalProperties": true } }
+          { "name": "entries", "type": "array", "items": { "type": "object", "additionalProperties": true } },
+          { "name": "parentContextId", "type": "string" },
+          { "name": "folderURI", "type": "string" }
         ]
       },
       {

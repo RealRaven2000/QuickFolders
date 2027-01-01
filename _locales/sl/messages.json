@@ -126,19 +126,52 @@
   "buyStandardLicense.instruct": {
     "message": "Ne morete si privoščiti premijskih funkcij? Pridobite zelo ugodno standardno licenco in še naprej preverjajte funkcije premium."
   },
-  "chkComposerSubfolders": {
+  "tabProperties.brightness": {
+    "message": "Svetlost"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Prekliči"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Izberite barvo besedila"
+  },
+  "tabProperties.close": {
+    "message": "Zapri"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Kliknite V redu, da zaprete podokno z barvami."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Kliknite barvno polje, da izberete barvo besedila zavihka."
+  },
+  "tabProperties.composerSubfolders": {
     "message": "Uveljavi tudi za podmape"
   },
-  "chkIgnoreCounts": {
+  "tabProperties.conflict": {
+    "message": "Ta nastavitev se je spremenila v drugem oknu. Znova odprite lastnosti zavihka."
+  },
+  "tabProperties.expired": {
+    "message": "Predogled je potekel. Znova ga odprite na zavihku QuickFolders."
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Izpusti iz quickJump / quickMove"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Ta mapa in njene podmape bodo izpuščene iz rezultatov quickJump / quickMove."
+  },
+  "tabProperties.hue": {
+    "message": "Odtenek"
+  },
+  "tabProperties.ignoreCounts": {
     "message": "Skrij števce pošte"
   },
-  "chkIgnoreCounts.tooltip": {
+  "tabProperties.ignoreCounts.tip": {
     "message": "Nikoli ne prikaži števila vsebujočih sporočil."
   },
-  "chkIgnoreUnread": {
+  "tabProperties.ignoreUnread": {
     "message": "Skrij stanje za neprebrano"
   },
-  "chkIgnoreUnread.tooltip": {
+  "tabProperties.ignoreUnread.tip": {
     "message": "Nikoli ne prikaži števila v krepkem slogu ali št. neprebranih, tudi če mapa vsebuje neprebrano pošto."
   },
   "commands.toggleFolderTree": {
@@ -150,19 +183,19 @@
   "cost-of-independence": {
     "message": "Razvoj programske opreme stane čas in denar - v nasprotju s številnimi platformnimi aplikacijami dodatkov ne pišejo velike korporacije niti jih Mozilla na noben način ne sponzorira."
   },
-  "cssBackground": {
+  "tabProperties.cssBackground": {
     "message": "Ozadje"
   },
-  "cssBackground.tooltip": {
+  "tabProperties.cssBackground.tip": {
     "message": "Vnesite ozadje CSS, npr. premo sorazmerni preliv (na dno, rgba(254,252,234,1) 0%, rgba(241,218,54,1) 100%)"
   },
-  "cssColor": {
+  "tabProperties.cssColor": {
     "message": "Barva besedila"
   },
-  "cssColor.tooltip": {
+  "tabProperties.cssColor.tip": {
     "message": "Vnesite barvo CSS, npr. rgba(100,20,20,0.8)"
   },
-  "defaultAccountAddress.value": {
+  "tabProperties.defaultIdentity": {
     "message": "Privzeta identiteta računa"
   },
   "domainLicense.email": {
@@ -294,22 +327,64 @@
   "freeLicense": {
     "message": "V primeru, da ste nedavno prispevali k projektu QuickFolders ali ste sodelovali pri razvoju, kot je prevajanje ali pisanje popravkov, ste morda upravičeni do brezplačnega ključa za dovoljenje. Navežite stik z mano iz zavihka za podporo v možnostih QuickFolders."
   },
-  "fromAddress": {
+  "tabProperties.fromAddress": {
     "message": "Od:"
   },
-  "fromAddress.tooltip": {
+  "tabProperties.fromAddress.tip": {
     "message": "Privzeta identiteta ob sestavljanju e-pošte"
   },
   "getQuickFolders": {
     "message": "Licence QuickFolders"
   },
-  "grpComposer": {
+  "tabProperties.emailFields": {
     "message": "Privzeta polja za e-pošto"
   },
-  "grpCustomCSS": {
+  "tabProperties.customCSS": {
     "message": "CSS po meri"
   },
-  "grpTabBehavior": {
+  "tabProperties.loading": {
+    "message": "Nalaganje lastnosti zavihka…"
+  },
+  "tabProperties.moreColors": {
+    "message": "Več barv…"
+  },
+  "tabProperties.moved": {
+    "message": "Zavihek mape je bil premaknjen ali izbrisan. Znova odprite njegove lastnosti."
+  },
+  "tabProperties.newColor": {
+    "message": "Nova"
+  },
+  "tabProperties.noChanges": {
+    "message": "Ni sprememb"
+  },
+  "tabProperties.previousColor": {
+    "message": "Prejšnja"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "Spremembe so shranjene, vendar orodne vrstice ni bilo mogoče osvežiti."
+  },
+  "tabProperties.saturation": {
+    "message": "Nasičenost"
+  },
+  "tabProperties.saved": {
+    "message": "Shranjeno"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Lastnosti zavihka ni bilo mogoče shraniti."
+  },
+  "tabProperties.saving": {
+    "message": "Shranjevanje…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "Označi sporočila kot neprebrana"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "Sporočila, ki jih premaknete v to mapo, bodo označena kot neprebrana."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Lastnosti zavihka: neposredno odpri sistemski izbirnik barv"
+  },
+  "tabProperties.tabBehavior": {
     "message": "Napredno vedenje zavihkov"
   },
   "heading-installed": {
@@ -350,7 +425,7 @@
   "lastName.label": {
     "message": "Priimek:"
   },
-  "lblCustomPalette": {
+  "tabProperties.customPalette": {
     "message": "Paleta po meri:"
   },
   "license_restriced.standard.maxtabs": {
@@ -2460,11 +2535,22 @@
       }
     }
   },
-  "toAddress": {
+  "tabProperties.title": {
+    "message": "Napredne lastnosti"
+  },
+  "tabProperties.toAddress": {
     "message": "Za:"
   },
-  "toAddress.tooltip": {
+  "tabProperties.toAddress.tip": {
     "message": "Privzeti naslov Za ob sestavljanju nove e-pošte"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Nedostopna identiteta ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
   },
   "translated-by-google": {
     "description": "disclaimer.",

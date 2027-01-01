@@ -93,6 +93,9 @@
   "btn-want-to-donate": {
     "message": "Tôi muốn giúp đỡ với khoản đóng góp một lần."
   },
+  "btnApply": {
+    "message": "Áp dụng"
+  },
   "btnCategory.tooltip": {
     "message": "Xác định danh mục tab"
   },
@@ -108,31 +111,94 @@
   "buyStandardLicense.instruct": {
     "message": "Không có khả năng mua các chức năng cao cấp? Nhận giấy phép tiêu chuẩn có giá cả phải chăng và tiếp tục thử nghiệm các chức năng cao cấp."
   },
-  "chkComposerSubfolders": {
+  "tabProperties.brightness": {
+    "message": "Độ sáng"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Hủy"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Chọn màu chữ"
+  },
+  "tabProperties.close": {
+    "message": "Đóng"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Nhấn OK để đóng bảng màu."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Nhấp vào ô màu để chọn màu chữ của thẻ."
+  },
+  "tabProperties.composerSubfolders": {
     "message": "Áp dụng cho các thư mục con"
   },
-  "chkHideFromQuickJump": {
+  "tabProperties.conflict": {
+    "message": "Cài đặt này đã thay đổi trong cửa sổ khác. Hãy mở lại thuộc tính thẻ."
+  },
+  "tabProperties.customPalette": {
+    "message": "Bảng màu tùy chỉnh:"
+  },
+  "tabProperties.expired": {
+    "message": "Bản xem trước đã hết hạn. Hãy mở lại từ thẻ QuickFolders."
+  },
+  "tabProperties.hideFromQuickJump": {
     "message": "Bỏ qua trong quickJump / quickMove"
   },
-  "chkHideFromQuickJump.tooltip": {
+  "tabProperties.hideFromQuickJump.tip": {
     "message": "Bỏ qua thư mục này và các thư mục con của nó trong kết quả quickJump / quickMove"
   },
-  "chkIgnoreCounts": {
+  "tabProperties.hue": {
+    "message": "Sắc độ"
+  },
+  "tabProperties.ignoreCounts": {
     "message": "Ẩn số lượng thư"
   },
-  "chkIgnoreCounts.tooltip": {
+  "tabProperties.ignoreCounts.tip": {
     "message": "Không bao giờ hiển thị số lượng thư trong thư mục."
   },
-  "chkIgnoreUnread": {
+  "tabProperties.ignoreUnread": {
     "message": "Ẩn trạng thái chưa đọc"
   },
-  "chkIgnoreUnread.tooltip": {
+  "tabProperties.ignoreUnread.tip": {
     "message": "Không hiển thị chữ in đậm hoặc số lượng chưa đọc ngay cả khi thư mục chứa thư chưa đọc."
   },
-  "chkSetMailsUnread": {
+  "tabProperties.loading": {
+    "message": "Đang tải thuộc tính thẻ…"
+  },
+  "tabProperties.moreColors": {
+    "message": "Thêm màu…"
+  },
+  "tabProperties.moved": {
+    "message": "Thẻ thư mục đã bị di chuyển hoặc xóa. Hãy mở lại thuộc tính của thẻ."
+  },
+  "tabProperties.newColor": {
+    "message": "Màu mới"
+  },
+  "tabProperties.noChanges": {
+    "message": "Không có thay đổi"
+  },
+  "tabProperties.previousColor": {
+    "message": "Màu cũ"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "Đã lưu nhưng không thể làm mới thanh công cụ."
+  },
+  "tabProperties.saturation": {
+    "message": "Độ bão hòa"
+  },
+  "tabProperties.saved": {
+    "message": "Đã lưu"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Không thể lưu thuộc tính thẻ."
+  },
+  "tabProperties.saving": {
+    "message": "Đang lưu…"
+  },
+  "tabProperties.setMailsUnread": {
     "message": "Đánh dấu thư là chưa đọc"
   },
-  "chkSetMailsUnread.tooltip": {
+  "tabProperties.setMailsUnread.tip": {
     "message": "Nếu bạn di chuyển thư vào thư mục này, thư sẽ được đánh dấu là chưa đọc."
   },
   "commands.toggleFolderTree": {
@@ -144,19 +210,19 @@
   "cost-of-independence": {
     "message": "Việc phát triển phần mềm tốn kém thời gian và tiền bạc - không giống như nhiều ứng dụng nền tảng, Tiện ích bổ sung không được viết bởi các tập đoàn lớn, cũng như không được Mozilla tài trợ theo bất kỳ hình thức nào."
   },
-  "cssBackground": {
+  "tabProperties.cssBackground": {
     "message": "Nền"
   },
-  "cssBackground.tooltip": {
+  "tabProperties.cssBackground.tip": {
     "message": "Nhập nền CSS, ví dụ: linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
   },
-  "cssColor": {
+  "tabProperties.cssColor": {
     "message": "Màu chữ"
   },
-  "cssColor.tooltip": {
+  "tabProperties.cssColor.tip": {
     "message": "Nhập màu CSS, ví dụ: rgba(100,20,20,0.8)"
   },
-  "defaultAccountAddress.value": {
+  "tabProperties.defaultIdentity": {
     "message": "Địa chỉ mặc định của tài khoản"
   },
   "donate": {
@@ -270,22 +336,25 @@
   "findRelated.terms.selectedFields": {
     "message": "Lấy chuỗi tìm kiếm từ:"
   },
-  "fromAddress": {
+  "tabProperties.fromAddress": {
     "message": "Từ:"
   },
-  "fromAddress.tooltip": {
+  "tabProperties.fromAddress.tip": {
     "message": "Danh tính mặc định khi soạn email"
   },
   "getQuickFolders": {
     "message": "Giấy phép QuickFolders"
   },
-  "grpComposer": {
+  "tabProperties.emailFields": {
     "message": "Trường Email Mặc Định"
   },
-  "grpCustomCSS": {
+  "tabProperties.customCSS": {
     "message": "CSS Tùy Chỉnh"
   },
-  "grpTabBehavior": {
+  "tabProperties.systemPicker": {
+    "message": "Thuộc tính thẻ: mở trực tiếp bộ chọn màu của hệ thống"
+  },
+  "tabProperties.tabBehavior": {
     "message": "Hành Vi Tab Nâng Cao"
   },
   "heading-installed": {
@@ -1227,6 +1296,18 @@
   },
   "qf.palette.inactive": {
     "message": "Giống như các Tab không hoạt động"
+  },
+  "qf.palette.night": {
+    "message": "Tầm nhìn ban đêm"
+  },
+  "qf.palette.pastel": {
+    "message": "Màu pastel"
+  },
+  "qf.palette.standard": {
+    "message": "Bảng màu tiêu chuẩn"
+  },
+  "qf.palette.twoColors": {
+    "message": "2 màu"
   },
   "qf.pastefolders.tooltip": {
     "message": "Xóa tất cả Thư mục nhanh và đọc cấu hình mới từ khay nhớ tạm"
@@ -2193,11 +2274,22 @@
       }
     }
   },
-  "toAddress": {
+  "tabProperties.title": {
+    "message": "Thuộc tính nâng cao"
+  },
+  "tabProperties.toAddress": {
     "message": "Đến:"
   },
-  "toAddress.tooltip": {
+  "tabProperties.toAddress.tip": {
     "message": "Địa chỉ Mục Tiêu mặc định khi soạn thư mới"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Danh tính không khả dụng ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
   },
   "translated-by-google": {
     "description": "disclaimer.",

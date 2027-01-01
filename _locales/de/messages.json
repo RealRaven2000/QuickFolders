@@ -126,33 +126,6 @@
   "buyStandardLicense.instruct": {
     "message": "Sie wollen nur die Standardfunktionen? Kaufen sie jetzt eine verbilligte Standard-Lizenz und testen Sie weiter die Premium Funktionen."
   },
-  "chkComposerSubfolders": {
-    "message": "Gilt auch für Unterverzeichnisse"
-  },
-  "chkHideFromQuickJump": {
-    "message": "Weglassen bei quickJump / quickMove"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "Dieses Verzeichnis und seine Unterverzeichnisse werden bei quickJump / quickMove operationen ausgelassen."
-  },
-  "chkIgnoreCounts": {
-    "message": "Keine Anzahlen darstellen"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "Die Anzahl enthaltener Mails wird nicht dargestellt."
-  },
-  "chkIgnoreUnread": {
-    "message": "Status ungelesener Emails unterdrücken"
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "Tabs mit ungelesenen Mails werden nie fett dargestellt oder gezählt."
-  },
-  "chkSetMailsUnread": {
-    "message": "Emails als ungelesen markieren"
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "Wenn Sie Mails in dieses Verzeichnis verschieben, wird sie als ungelesen markiert."
-  },
   "commands.toggleFolderTree": {
     "message": "Verzeichnisbaum ein / ausblenden"
   },
@@ -161,21 +134,6 @@
   },
   "cost-of-independence": {
     "message": "Softwareentwicklung kostet Zeit und Geld - im Gegensatz zu vielen Plattform-Apps werden Add-Ons weder von großen Unternehmen geschrieben noch in irgendeiner Weise von Mozilla gesponsert."
-  },
-  "cssBackground": {
-    "message": "Hintergrund"
-  },
-  "cssBackground.tooltip": {
-    "message": "Einen CSS Hintergrund angeben, z.B. linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
-  },
-  "cssColor": {
-    "message": "Textfarbe"
-  },
-  "cssColor.tooltip": {
-    "message": "Eine CSS Farbe, z.B. rgba(100,20,20,0.8)"
-  },
-  "defaultAccountAddress.value": {
-    "message": "Standard-Adresse des Kontos"
   },
   "domainLicense.email": {
     "message": "Wir kontaktieren Sie über diese Email Adresse um Ihre Domänen-Lizenz erzeugen; bitte erlauben Sie dafür 2 Werktage. Sie können den Domänen-Namen im nächsten Schritt eingeben."
@@ -307,23 +265,8 @@
   "freeLicense": {
     "message": "Falls Sie in letzter Zeit dem QuickFolders Projekt gespendet oder mit Arbeit beigetragen haben, z.B. durch Übersetzung oder Softwarepatches, können Sie für eine Gratislizenz qualifiziert sein. Kontaktieren Sie mich einfach vom 'Support' Reiter im QuickFolders Optionen Dialog."
   },
-  "fromAddress": {
-    "message": "Von:"
-  },
-  "fromAddress.tooltip": {
-    "message": "Diese Identität als Absender für neue Emails wählen"
-  },
   "getQuickFolders": {
     "message": "QuickFolders-Lizenzen"
-  },
-  "grpComposer": {
-    "message": "Email Standardfelder"
-  },
-  "grpCustomCSS": {
-    "message": "Tab-spezifisches CSS"
-  },
-  "grpTabBehavior": {
-    "message": "Spezielles Tab Verhalten"
   },
   "heading-installed": {
     "description": "page heading. first placeholder will be replaced with Add-on name",
@@ -363,8 +306,9 @@
   "lastName.label": {
     "message": "Nachname:"
   },
-  "lblCustomPalette": {
-    "message": "Individuelle Palette:"
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "Vielen Dank, dass Sie kürzlich Ihre Lizenz verlängert haben oder gespendet haben. Da Sie zur Zukunftssicherung dieses Add-ons beigetragen haben, können Sie dieses Fenster einfach schließen."
   },
   "license_restriced.standard.maxtabs": {
     "message": "QuickFolders benötigt eine Pro-Lizenz, um mehr als $maxTabs$ Registerkarten zu unterstützen.",
@@ -389,10 +333,6 @@
         "example": "10"
       }
     }
-  },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "Vielen Dank, dass Sie kürzlich Ihre Lizenz verlängert haben oder gespendet haben. Da Sie zur Zukunftssicherung dieses Add-ons beigetragen haben, können Sie dieses Fenster einfach schließen."
   },
   "licenseComparison": {
     "message": "Die Funktionalität der verschiedenen Lizenzen {link}vergleichen Sie hier{/link}."
@@ -503,14 +443,14 @@
   "ongoing-work.order": {
     "message": "Eine Lizenz kann jederzeit direkt über die QuickFolders-Einstellungen auf der Lizenz-Seite erworben werden."
   },
+  "preview": {
+    "message": "Vorschau-Modus"
+  },
   "preview.hide": {
     "message": "Vorschau ausblenden"
   },
   "preview.show": {
     "message": "Vorschau einblenden"
-  },
-  "preview": {
-    "message": "Vorschau-Modus"
   },
   "pricing.section": {
     "message": "Um Ihren Preis zu erfahren, wählen Sie bitte zuerst eine der folgenden Optionen. Dies öffnet ein separates Browserfenster, wo Sie dann im Webshop den Kauf abschließen können."
@@ -2485,6 +2425,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "Helligkeit"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Abbrechen"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Textfarbe auswählen"
+  },
+  "tabProperties.close": {
+    "message": "Schließen"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Klicken Sie auf OK, um die Farbauswahl zu schließen."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Klicken Sie auf das Farbfeld, um die Textfarbe des Tabs auszuwählen."
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "Gilt auch für Unterverzeichnisse"
+  },
+  "tabProperties.conflict": {
+    "message": "Diese Einstellung wurde in einem anderen Fenster geändert. Öffnen Sie die Tab-Eigenschaften erneut."
+  },
+  "tabProperties.cssBackground": {
+    "message": "Hintergrund"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "Einen CSS Hintergrund angeben, z.B. linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
+  },
+  "tabProperties.cssColor": {
+    "message": "Textfarbe"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "Eine CSS Farbe, z.B. rgba(100,20,20,0.8)"
+  },
+  "tabProperties.customCSS": {
+    "message": "Tab-spezifisches CSS"
+  },
+  "tabProperties.customPalette": {
+    "message": "Individuelle Palette:"
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "Standard-Adresse des Kontos"
+  },
+  "tabProperties.emailFields": {
+    "message": "Email Standardfelder"
+  },
+  "tabProperties.expired": {
+    "message": "Die Vorschau ist abgelaufen. Öffnen Sie sie erneut über den QuickFolders-Tab."
+  },
+  "tabProperties.fromAddress": {
+    "message": "Von:"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "Diese Identität als Absender für neue Emails wählen"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Weglassen bei quickJump / quickMove"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Dieses Verzeichnis und seine Unterverzeichnisse werden bei quickJump / quickMove operationen ausgelassen."
+  },
+  "tabProperties.hue": {
+    "message": "Farbton"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "Keine Anzahlen darstellen"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "Die Anzahl enthaltener Mails wird nicht dargestellt."
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "Status ungelesener Emails unterdrücken"
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "Tabs mit ungelesenen Mails werden nie fett dargestellt oder gezählt."
+  },
+  "tabProperties.loading": {
+    "message": "Tab-Eigenschaften werden geladen…"
+  },
+  "tabProperties.moreColors": {
+    "message": "Weitere Farben…"
+  },
+  "tabProperties.moved": {
+    "message": "Der Ordner-Tab wurde verschoben oder gelöscht. Öffnen Sie seine Eigenschaften erneut."
+  },
+  "tabProperties.newColor": {
+    "message": "Neu"
+  },
+  "tabProperties.noChanges": {
+    "message": "Keine Änderungen"
+  },
+  "tabProperties.previousColor": {
+    "message": "Bisher"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "Gespeichert, aber die Symbolleiste konnte nicht aktualisiert werden."
+  },
+  "tabProperties.saturation": {
+    "message": "Sättigung"
+  },
+  "tabProperties.saved": {
+    "message": "Gespeichert"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Die Tab-Eigenschaften konnten nicht gespeichert werden."
+  },
+  "tabProperties.saving": {
+    "message": "Wird gespeichert…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "Emails als ungelesen markieren"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "Wenn Sie Mails in dieses Verzeichnis verschieben, wird sie als ungelesen markiert."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Tab-Eigenschaften: Systemfarbauswahl direkt öffnen"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "Spezielles Tab Verhalten"
+  },
+  "tabProperties.title": {
+    "message": "Spezial-Eigenschaften"
+  },
+  "tabProperties.toAddress": {
+    "message": "An:"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "Standardadresse für neue Emails"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Nicht verfügbare Identität ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "Premium Funktionen können in der Gratisversion getestet werden, in manchen Fällen mit eingeschränktem Funktionsumfang."
   },
@@ -2514,12 +2594,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "An:"
-  },
-  "toAddress.tooltip": {
-    "message": "Standardadresse für neue Emails"
   },
   "update.tooltip": {
     "message": "Klicken Sie hier, um zu lesen, was es Neues in $addonName$ gibt. Dadurch wird auch das News-Abzeichen 🟠 entfernt",
@@ -2570,9 +2644,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "windowTitle": {
-    "message": "Spezial-Eigenschaften"
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders Pro bietet Ihnen vollen Zugriff auf alle Premium Funktionen."

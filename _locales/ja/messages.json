@@ -126,19 +126,52 @@
   "buyStandardLicense.instruct": {
     "message": "プレミアム機能は不要ですか？標準ライセンスでは、プレミアム機能のテストを行うことができます。"
   },
-  "chkComposerSubfolders": {
+  "tabProperties.brightness": {
+    "message": "明度"
+  },
+  "tabProperties.cancelColor": {
+    "message": "キャンセル"
+  },
+  "tabProperties.chooseColor": {
+    "message": "文字色を選択"
+  },
+  "tabProperties.close": {
+    "message": "閉じる"
+  },
+  "tabProperties.colorHelp": {
+    "message": "「OK」をクリックするとカラーパネルが閉じます。"
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "色見本をクリックしてタブの文字色を選択します。"
+  },
+  "tabProperties.composerSubfolders": {
     "message": "サブフォルダにも適用する"
   },
-  "chkIgnoreCounts": {
+  "tabProperties.conflict": {
+    "message": "別のウィンドウでこの設定が変更されました。タブのプロパティを開き直してください。"
+  },
+  "tabProperties.expired": {
+    "message": "プレビューの有効期限が切れました。QuickFolders のタブからもう一度開いてください。"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "quickJump / quickMove から除外"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "このフォルダーとそのサブフォルダーを quickJump / quickMove の検索結果から除外します。"
+  },
+  "tabProperties.hue": {
+    "message": "色相"
+  },
+  "tabProperties.ignoreCounts": {
     "message": "メール数のカウンタを隠す"
   },
-  "chkIgnoreCounts.tooltip": {
+  "tabProperties.ignoreCounts.tip": {
     "message": "フォルダに含まれるメールの数を表示しないようにします"
   },
-  "chkIgnoreUnread": {
+  "tabProperties.ignoreUnread": {
     "message": "未読状態を隠す"
   },
-  "chkIgnoreUnread.tooltip": {
+  "tabProperties.ignoreUnread.tip": {
     "message": "フォルダに未読のメールが含まれていても、太字または未読のカウントを表示しないようにします"
   },
   "commands.toggleFolderTree": {
@@ -150,19 +183,19 @@
   "cost-of-independence": {
     "message": "ソフトウェア開発には時間とお金がかかります - 多くのプラットフォームアプリとは異なり、アドオンは大企業によって作成されているわけではなく、Mozilla による支援もありません。"
   },
-  "cssBackground": {
+  "tabProperties.cssBackground": {
     "message": "背景"
   },
-  "cssBackground.tooltip": {
+  "tabProperties.cssBackground.tip": {
     "message": "背景を CSS で指定します。 linear-gradient(下方向へグラデーション rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
   },
-  "cssColor": {
+  "tabProperties.cssColor": {
     "message": "テキスト色"
   },
-  "cssColor.tooltip": {
+  "tabProperties.cssColor.tip": {
     "message": "色を CSS で指定します。rgba(100,20,20,0.8)"
   },
-  "defaultAccountAddress.value": {
+  "tabProperties.defaultIdentity": {
     "message": "既定のアカウント"
   },
   "domainLicense.email": {
@@ -294,22 +327,64 @@
   "freeLicense": {
     "message": "QuickFolders プロジェクトに最近ご寄付いただいた方や開発に貢献 (翻訳やパッチ提供) していただいている方は、無料ライセンスキーの取得資格があります。QuickFolders オプションのサポートタブからお問い合わせください。"
   },
-  "fromAddress": {
+  "tabProperties.fromAddress": {
     "message": "差出人:"
   },
-  "fromAddress.tooltip": {
+  "tabProperties.fromAddress.tip": {
     "message": "メール作成時の既定のアカウントです"
   },
   "getQuickFolders": {
     "message": "QuickFoldersライセンス"
   },
-  "grpComposer": {
+  "tabProperties.emailFields": {
     "message": "既定のメールフィールド"
   },
-  "grpCustomCSS": {
+  "tabProperties.customCSS": {
     "message": "カスタム CSS"
   },
-  "grpTabBehavior": {
+  "tabProperties.loading": {
+    "message": "タブのプロパティを読み込み中…"
+  },
+  "tabProperties.moreColors": {
+    "message": "その他の色…"
+  },
+  "tabProperties.moved": {
+    "message": "フォルダーのタブが移動または削除されました。プロパティを開き直してください。"
+  },
+  "tabProperties.newColor": {
+    "message": "新しい色"
+  },
+  "tabProperties.noChanges": {
+    "message": "変更なし"
+  },
+  "tabProperties.previousColor": {
+    "message": "元の色"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "保存しましたが、ツールバーを更新できませんでした。"
+  },
+  "tabProperties.saturation": {
+    "message": "彩度"
+  },
+  "tabProperties.saved": {
+    "message": "保存しました"
+  },
+  "tabProperties.saveFailed": {
+    "message": "タブのプロパティを保存できませんでした。"
+  },
+  "tabProperties.saving": {
+    "message": "保存中…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "メールを未読にする"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "このフォルダーに移動したメールを未読にします。"
+  },
+  "tabProperties.systemPicker": {
+    "message": "タブのプロパティでシステムのカラーピッカーを直接開く"
+  },
+  "tabProperties.tabBehavior": {
     "message": "詳細タブ動作"
   },
   "heading-installed": {
@@ -350,7 +425,7 @@
   "lastName.label": {
     "message": "姓:"
   },
-  "lblCustomPalette": {
+  "tabProperties.customPalette": {
     "message": "カスタムパレット:"
   },
   "license_restriced.standard.maxtabs": {
@@ -2409,10 +2484,10 @@
       }
     }
   },
-  "toAddress": {
+  "tabProperties.toAddress": {
     "message": "宛先:"
   },
-  "toAddress.tooltip": {
+  "tabProperties.toAddress.tip": {
     "message": "新しいメール作成時の既定の宛先アドレスです"
   },
   "translated-by-google": {
@@ -2469,8 +2544,16 @@
       }
     }
   },
-  "windowTitle": {
+  "tabProperties.title": {
     "message": "詳細プロパティ"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "使用できない差出人情報 ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders Pro は、有料機能へのアクセス制限をすべて解除します。"

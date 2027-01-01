@@ -125,33 +125,6 @@
   "buyStandardLicense.instruct": {
     "message": "Nemůžete si dovolit prémiové funkce? Získejte vysoce dostupnou standardní licenci a pokračujte v testování prémiových funkcí."
   },
-  "chkComposerSubfolders": {
-    "message": "Použít také pro podsložky"
-  },
-  "chkHideFromQuickJump": {
-    "message": "Vyloučit z rychlého skoku / rychlého přesunu"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "Vyloučit tuto složku a její podřízené složky z výsledků rychlého skoku / rychlého přesunu"
-  },
-  "chkIgnoreCounts": {
-    "message": "Skrýt počet e-mailů"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "Nikdy nezobrazovat počet obsažených e-mailů."
-  },
-  "chkIgnoreUnread": {
-    "message": "Skrýt stav nepřečtených"
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "Nikdy nezobrazovat tučné písmo nebo počet nepřečtených e-mailů, i když složka obsahuje nepřečtené zprávy."
-  },
-  "chkSetMailsUnread": {
-    "message": "Nastavit e-mail jako nepřečtený"
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "Pokud přesunete e-mail do této složky, bude nastaven jako nepřečtený."
-  },
   "commands.toggleFolderTree": {
     "message": "Přepnout viditelnost stromu složek"
   },
@@ -160,21 +133,6 @@
   },
   "cost-of-independence": {
     "message": "Vývoj softwaru stojí čas a peníze - na rozdíl od mnoha aplikací na platformě nejsou doplňky napsány velkými korporacemi, ani nejsou žádným způsobem sponzorovány společností Mozilla."
-  },
-  "cssBackground": {
-    "message": "Pozadí"
-  },
-  "cssBackground.tooltip": {
-    "message": "Zadejte CSS pozadí, např. linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
-  },
-  "cssColor": {
-    "message": "Barva textu"
-  },
-  "cssColor.tooltip": {
-    "message": "Zadejte CSS barvu, např. rgba(100,20,20,0.8)"
-  },
-  "defaultAccountAddress.value": {
-    "message": "Výchozí identita účtu"
   },
   "domainLicense.email": {
     "message": "Budeme vás kontaktovat pomocí této e-mailové adresy pro vytvoření vaší doménové licence; prosím, počkejte dva pracovní dny, než se s vámi spojíme. Doménu pro licenci zadejte na další stránce."
@@ -311,23 +269,8 @@
   "freeLicense": {
     "message": "Pokud jste nedávno přispěli na projekt QuickFolders nebo jste provedli přispívání, jako je překlad nebo psaní oprav, můžete být způsobilí pro získání zdarma licenčního klíče. Kontaktujte mě přes kartu podpory v možnostech QuickFolders."
   },
-  "fromAddress": {
-    "message": "Od:"
-  },
-  "fromAddress.tooltip": {
-    "message": "Výchozí identita při psaní e-mailů"
-  },
   "getQuickFolders": {
     "message": "Licencování QuickFolders"
-  },
-  "grpComposer": {
-    "message": "Výchozí pole e-mailu"
-  },
-  "grpCustomCSS": {
-    "message": "Vlastní CSS"
-  },
-  "grpTabBehavior": {
-    "message": "Pokročilé chování karet"
   },
   "heading-installed": {
     "message": "Úspěšně nainstalován $addonName$",
@@ -365,8 +308,9 @@
   "lastName.label": {
     "message": "Příjmení:"
   },
-  "lblCustomPalette": {
-    "message": "Vlastní paleta:"
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "Děkujeme, že jste nedávno prodloužili licenci nebo jste darovali. Jelikož jste pomohli doložit tento doplněk do budoucna, můžete toto okno jednoduše zavřít."
   },
   "license_restriced.standard.maxtabs": {
     "message": "QuickFolders potřebuje licenci Pro na podporu více než $maxTabs$ karet.",
@@ -391,10 +335,6 @@
         "example": "10"
       }
     }
-  },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "Děkujeme, že jste nedávno prodloužili licenci nebo jste darovali. Jelikož jste pomohli doložit tento doplněk do budoucna, můžete toto okno jednoduše zavřít."
   },
   "licenseComparison": {
     "message": "Chcete -li porovnat funkce různých verzí, {link}přečtěte si tento seznam{/link}."
@@ -505,14 +445,14 @@
   "ongoing-work.order": {
     "message": "Licenci si můžete kdykoli objednat přímo v nastavení QuickFolders na stránce Licence."
   },
+  "preview": {
+    "message": "Režim náhledu"
+  },
   "preview.hide": {
     "message": "Skrýt náhled"
   },
   "preview.show": {
     "message": "Zobrazit náhled"
-  },
-  "preview": {
-    "message": "Režim náhledu"
   },
   "pricing.section": {
     "message": "Chcete-li zjistit svou cenu, vyberte nejprve jednu z následujících možností. Otevře se samostatné okno prohlížeče, kde můžete dokončit nákup v internetovém obchodě."
@@ -2526,6 +2466,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "Jas"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Zrušit"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Vyberte barvu textu"
+  },
+  "tabProperties.close": {
+    "message": "Zavřít"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Kliknutím na OK zavřete panel barev."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Kliknutím na barevné políčko vyberte barvu textu karty."
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "Použít také pro podsložky"
+  },
+  "tabProperties.conflict": {
+    "message": "Toto nastavení se změnilo v jiném okně. Znovu otevřete vlastnosti karty."
+  },
+  "tabProperties.cssBackground": {
+    "message": "Pozadí"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "Zadejte CSS pozadí, např. linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
+  },
+  "tabProperties.cssColor": {
+    "message": "Barva textu"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "Zadejte CSS barvu, např. rgba(100,20,20,0.8)"
+  },
+  "tabProperties.customCSS": {
+    "message": "Vlastní CSS"
+  },
+  "tabProperties.customPalette": {
+    "message": "Vlastní paleta:"
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "Výchozí identita účtu"
+  },
+  "tabProperties.emailFields": {
+    "message": "Výchozí pole e-mailu"
+  },
+  "tabProperties.expired": {
+    "message": "Platnost náhledu vypršela. Otevřete jej znovu z karty QuickFolders."
+  },
+  "tabProperties.fromAddress": {
+    "message": "Od:"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "Výchozí identita při psaní e-mailů"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Vyloučit z rychlého skoku / rychlého přesunu"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Vyloučit tuto složku a její podřízené složky z výsledků rychlého skoku / rychlého přesunu"
+  },
+  "tabProperties.hue": {
+    "message": "Odstín"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "Skrýt počet e-mailů"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "Nikdy nezobrazovat počet obsažených e-mailů."
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "Skrýt stav nepřečtených"
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "Nikdy nezobrazovat tučné písmo nebo počet nepřečtených e-mailů, i když složka obsahuje nepřečtené zprávy."
+  },
+  "tabProperties.loading": {
+    "message": "Načítání vlastností karty…"
+  },
+  "tabProperties.moreColors": {
+    "message": "Další barvy…"
+  },
+  "tabProperties.moved": {
+    "message": "Karta složky byla přesunuta nebo odstraněna. Znovu otevřete její vlastnosti."
+  },
+  "tabProperties.newColor": {
+    "message": "Nová"
+  },
+  "tabProperties.noChanges": {
+    "message": "Žádné změny"
+  },
+  "tabProperties.previousColor": {
+    "message": "Původní"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "Změny byly uloženy, ale panel nástrojů se nepodařilo aktualizovat."
+  },
+  "tabProperties.saturation": {
+    "message": "Sytost"
+  },
+  "tabProperties.saved": {
+    "message": "Uloženo"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Vlastnosti karty se nepodařilo uložit."
+  },
+  "tabProperties.saving": {
+    "message": "Ukládání…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "Nastavit e-mail jako nepřečtený"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "Pokud přesunete e-mail do této složky, bude nastaven jako nepřečtený."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Vlastnosti karty: otevřít přímo systémový výběr barev"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "Pokročilé chování karet"
+  },
+  "tabProperties.title": {
+    "message": "Pokročilé vlastnosti"
+  },
+  "tabProperties.toAddress": {
+    "message": "Komu:"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "Výchozí adresa To při psaní nových e-mailů"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Nedostupná identita ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "Standardní licence vám poskytuje některé funkce, které byly dříve označeny jako prémiové, a odstraňuje omezení nefinancované verze. Financuje údržbu s další verzí Thunderbirdu a převod na moderní architekturu rozšíření pošty založenou na API."
   },
@@ -2555,12 +2635,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "Komu:"
-  },
-  "toAddress.tooltip": {
-    "message": "Výchozí adresa To při psaní nových e-mailů"
   },
   "translated-by-google": {
     "description": "zřetel.",

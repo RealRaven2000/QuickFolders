@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Tab Properties ? Compact dialog</title>
+  <link rel="stylesheet" href="../../prototype-theme.css">
+  <style>
+    * { box-sizing: border-box; }
+    :root {
+      --paper: light-dark(#fff, #22252c);
+      --line: light-dark(#d5dce5, #464b55);
+      --soft: light-dark(#f2f5f9, #30333b);
+      --accent: light-dark(#185ba5, #91caff);
+      --muted: light-dark(#536276, #bcc8d8);
+      font: 14px "Segoe UI", sans-serif;
+      color: light-dark(#202c3b, #eff4fc);
+      background: var(--paper);
+      accent-color: #2276cc;
+    }
+    body { margin: 0; overflow: hidden; }
+    header, label, footer, .colors { display: flex; align-items: center; gap: 8px; }
+    button, select, input {
+      font: inherit;
+      color: inherit;
+      background: var(--paper);
+      border: 1px solid light-dark(#aab6c6, #676e7b);
+      border-radius: 5px;
+      padding: 5px 9px;
+      min-width: 0;
+    }
+    button, select, label { cursor: pointer; }
+    button:hover { background: var(--soft); }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+    #panel header {
+      background: #1868b6;
+      color: white;
+
+      padding: 4px 16px;
+      justify-content: space-between;
+    }
+    #panel header:has(#context:not([hidden])) { padding-block: 8px; }
+    #panel header div { min-width: 0; overflow-wrap: anywhere; }
+    #heading { font-size: 14px; }
+    #tabIcon { vertical-align: middle; margin-inline-end: 4px; }
+    #tabName { font-size: 20px; }
+    footer .primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--paper);
+      font-weight: 600;
+    }
+    footer .primary:hover {
+      background: color-mix(in srgb, var(--accent) 88%, var(--paper));
+    }
+    footer .primary:focus-visible { outline-offset: 2px; }
+    #context { font-size: 13px; margin-top: 2px; color: inherit; }
+    #close { border: 0; background: transparent; font-size: 22px; padding: 0 6px; }
+    #close:hover { background: color-mix(in srgb, currentColor 15%, transparent); }
+    form { display: flex; flex-direction: column; min-height: 0; }
+    .scroll { overflow: auto; padding: 0 17px; }
+    fieldset { border: 0; margin: 0; padding: 0 0 12px; min-width: 0; }
+    fieldset + fieldset { border-top: 1px solid var(--line); }
+    legend { float: left; width: 100%; padding: 12px 0 2px; color: var(--accent); font-weight: 650; }
+    legend + * { clear: both; }
+    fieldset label, .pair, .colors { padding-top: 7px; }
+    .pair label, .colors label { padding: 0; }
+    input[type=checkbox] { width: 16px; height: 16px; margin: 0; flex: none; }
+    .row, .pair { display: grid; grid-template-columns: 7em minmax(0, 1fr); gap: 8px; }
+    .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; }
+    .colors label { flex: 1; min-width: 0; }
+    input[type=color] { padding: 2px; height: 31px; cursor: pointer; }
+    :disabled { opacity: .6; }
+    #help {
+      flex: none;
+      height: calc(2lh + 16px);
+      max-height: 22vh;
+      overflow: auto;
+      overflow-wrap: anywhere;
+      padding: 7px 17px;
+      border-top: 1px solid light-dark(#b6dcd7, #38615f);
+      background: light-dark(#e9f7f5, #193635);
+      color: light-dark(#164f4d, #c0efea);
+      font-size: 12px;
+      line-height: 1.35;
+    }
+    footer { border-top: 1px solid var(--line); padding: 10px 14px; flex-wrap: wrap; }
+    output { margin-right: auto; color: var(--accent); font-size: 12px; }
+    footer button { min-width: 68px; }
+    @media (max-width: 460px) {
+      .pair, .row { grid-template-columns: 1fr; }
+      footer { padding: 7px; gap: 4px; }
+      footer button { min-width: 0; }
+    }
+    #panel {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    form { flex: 1; }
+    .scroll { flex: 1; }
+    header, footer { flex-shrink: 0; }
+    output { flex: 1; min-width: 6em; }
+
+    body {
+      overflow: auto;
+      background: light-dark(#edf0f4, #14161b);
+      padding: 18px 0;
+    }
+    #qf-options-header, #panel {
+      margin-inline: auto;
+      width: min(480px, 100%);
+    }
+    #qf-options-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: flex-end;
+      font-size: 13px;
+    }
+    #panel {
+      height: 650px;
+      max-height: calc(100dvh - 60px);
+      background: var(--paper);
+      box-shadow: 0 4px 20px #0002;
+      outline: 1px solid var(--line);
+      resize: both;
+      overflow: hidden;
+      max-width: 100%;
+    }
+    #panel header {
+      background: linear-gradient(#609294, #4c777a);
+      text-shadow: 0 1px 2px #000;
+    }
+    fieldset label, fieldset input, fieldset select { font-size: 12px; }
+    fieldset input, fieldset select { padding: 3px 7px; }
+    fieldset input[type="checkbox"] { width: 14px; height: 14px; padding: 0; }
+    fieldset input[type="color"] { height: 26px; padding: 2px; }
+    fieldset label, .pair, .colors { padding-top: 5px; }
+    .pair label, .colors label { padding: 0; }
+    fieldset { padding-bottom: 10px; }
+    legend { padding-top: 10px; }
+    .row { grid-template-columns: 90px minmax(0, 1fr); }
+    @container (width < 400px) {
+      .pair, .row { grid-template-columns: 1fr; }
+      footer { padding: 6px; gap: 4px; }
+      footer button { min-width: 0; }
+      output { display: none; }
+    }
+    #panel { container-type: inline-size; }
+  </style>
+</head>
+<body>
+  <div id="qf-options-header">
+    <label class="prototypeThemeToggle">
+      <input type="checkbox" id="prototypeDarkMode">
+      <span class="prototypeThemeTrack"></span>
+      <span class="prototypeThemeState">
+        <span data-theme="light">Light mode</span>
+        <span data-theme="dark">Dark mode</span>
+      </span>
+    </label>
+    <span>6.20.1</span>
+  </div>
+  <div id="panel" role="dialog" aria-labelledby="heading">
+    <header>
+      <div>
+        <div id="heading">
+          <img id="tabIcon" src="../../../chrome/content/skin/ico/folder-shortcut.svg" width="32" height="32" alt="">
+          <strong id="tabName">FiltaQuilla</strong>
+          <span>– Spezial-Eigenschaften</span>
+        </div>
+        <div id="context">Daily</div>
+      </div>
+      <button type="button" id="close" aria-label="Schließen">×</button>
+    </header>
+    <form id="settings" autocomplete="off">
+      <div class="scroll">
+        <fieldset>
+          <legend>Email Standardfelder</legend>
+          <label class="row" data-tip="Diese Identität als Absender für neue Emails wählen">Von:
+            <select name="sender">
+              <option value="default">Thunderbird Daily &lt;daily@example.org&gt;</option>
+            </select>
+          </label>
+          <label class="row" data-tip="Standardadresse für neue Emails">An:
+            <input name="recipient" placeholder="E-Mail-Adresse">
+          </label>
+          <label><input type="checkbox" name="recursive">Gilt auch für Unterverzeichnisse</label>
+        </fieldset>
+        <fieldset>
+          <legend>Spezielles Tab Verhalten</legend>
+          <div class="pair">
+            <label data-tip="Tabs mit ungelesenen Mails werden nie fett dargestellt oder gezählt.">
+              <input type="checkbox" name="unread">Status ungelesener Emails unterdrücken
+            </label>
+            <label data-tip="Die Anzahl enthaltener Mails wird nicht dargestellt.">
+              <input type="checkbox" name="count">Keine Anzahlen darstellen
+            </label>
+          </div>
+          <label data-tip="Dieses Verzeichnis und seine Unterverzeichnisse werden bei quickJump / quickMove operationen ausgelassen.">
+            <input type="checkbox" name="omit">Weglassen bei quickJump / quickMove
+          </label>
+          <label data-tip="Wenn Sie Mails in dieses Verzeichnis verschieben, wird sie als ungelesen markiert.">
+            <input type="checkbox" name="mark">Emails als ungelesen markieren
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>Aussehen</legend>
+          <label><input type="checkbox" name="custom">Tab-spezifisches CSS</label>
+          <label class="row" data-tip="Einen CSS Hintergrund angeben, z.B. linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)">Hintergrund
+            <input name="background" disabled placeholder="#2366aa">
+          </label>
+          <div class="colors">
+            <label class="row" data-tip="Eine CSS Farbe, z.B. rgba(100,20,20,0.8)">Textfarbe
+              <input name="ink" disabled>
+            </label>
+            <input type="color" name="picker" disabled value="#ffffff"
+              data-tip="Klicken Sie auf das Farbfeld, um die Textfarbe des Tabs auszuwählen."
+              aria-label="Textfarbe">
+          </div>
+          <div class="pair">
+            <label><input type="checkbox" name="palette" checked>Individuelle Palette:</label>
+            <select name="scheme" aria-label="Individuelle Palette:">
+              <option value="1">Standardpalette</option>
+              <option value="0">2 Farben</option>
+              <option value="2" selected>Pastelfarben</option>
+              <option value="3">Nachtsicht</option>
+            </select>
+          </div>
+        </fieldset>
+      </div>
+      <aside id="help" aria-live="polite">Dieses Verzeichnis und seine Unterverzeichnisse werden bei quickJump / quickMove operationen ausgelassen.</aside>
+      <footer>
+        <button type="reset">Standard wiederherstellen</button>
+        <output></output>
+        <button type="button" id="apply">Anwenden</button>
+        <button type="submit" class="primary">OK</button>
+      </footer>
+    </form>
+  </div>
+  
+  <script>
+    const help = document.getElementById("help");
+    const initial = help.textContent;
+    for (const region of document.querySelectorAll("[data-tip]")) {
+      region.onpointerenter = region.onfocusin = () => {
+        help.textContent = region.dataset.tip;
+      };
+      region.onpointerleave = region.onfocusout = () => {
+        help.textContent = document.activeElement.closest("[data-tip]")?.dataset.tip || initial;
+      };
+    }
+    document.querySelector("form").onsubmit = event => event.preventDefault();
+  </script>
+</body>
+</html>

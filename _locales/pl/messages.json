@@ -126,33 +126,6 @@
   "buyStandardLicense.instruct": {
     "message": "Nie możesz sobie pozwolić na funkcje premium? Uzyskaj niedrogą standardową licencję i testuj funkcje premium."
   },
-  "chkComposerSubfolders": {
-    "message": "Zastosuj również do podfolderów"
-  },
-  "chkHideFromQuickJump": {
-    "message": "Pomiń od quickJump / quickMove"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "Pomiń ten folder i jego dzieci w wynikach quickJump / quickMove"
-  },
-  "chkIgnoreCounts": {
-    "message": "Ukryj liczbę wiadomości"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "Liczba wiadomości nigdy nie będzie wyświetlana"
-  },
-  "chkIgnoreUnread": {
-    "message": "Ukryj status nieprzeczytanych"
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "Pogrubiona czcionka, ani liczby nieprzeczytanych wiadomości nawet, jeśli folder zawiera nieprzeczytane wiadomości nie będzie wyświetlana"
-  },
-  "chkSetMailsUnread": {
-    "message": "Ustaw pocztę jako nieprzeczytaną"
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "Jeśli przeniesiesz pocztę do tego folderu, zostanie ona ustawiona jako nieprzeczytana."
-  },
   "commands.toggleFolderTree": {
     "message": "Przełącz widoczność drzewa folderów"
   },
@@ -161,21 +134,6 @@
   },
   "cost-of-independence": {
     "message": "Tworzenie oprogramowania kosztuje czas i pieniądze - w przeciwieństwie do wielu aplikacji platformowych, dodatki nie są pisane przez duże korporacje ani w żaden sposób nie są sponsorowane przez Mozillę."
-  },
-  "cssBackground": {
-    "message": "Tło"
-  },
-  "cssBackground.tooltip": {
-    "message": "Podaj tło w formacie CSS, np. linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
-  },
-  "cssColor": {
-    "message": "Kolor tekstu"
-  },
-  "cssColor.tooltip": {
-    "message": "Podaj kolor w formacie CSS, np. rgba(100,20,20,0.8)"
-  },
-  "defaultAccountAddress.value": {
-    "message": "Konto domyślnej tożsamości"
   },
   "domainLicense.email": {
     "message": "Kontaktujemy się z Tobą używając podanego adresu email w celu wygenerowania licencji domeny; proszę daj nam dwa dni robocze aby się z Tobą skontaktować. Podaj nazwę domeny dla licencji na następnej stronie."
@@ -306,20 +264,8 @@
   "freeLicense": {
     "message": "Jeśli niedawno przekazałeś/przekazałaś dotację na rzecz QuickFolders lub brałeś/brałaś udział przy jego tworzeniu, np. poprzez tłumaczenie, czy tworzenie kodu, możesz uzyskać za darmo klucz licencyjny. Skontaktuj się z autorem dodatku, używając przycisku znajdującego się na karcie „Pomoc techniczna” w opcjach QuickFolders."
   },
-  "fromAddress": {
-    "message": "Od:"
-  },
-  "fromAddress.tooltip": {
-    "message": "Domyślna tożsamość podczas tworzenia nowych wiadomości"
-  },
   "getQuickFolders": {
     "message": "Licencje QuickFolders"
-  },
-  "grpComposer": {
-    "message": "Pola domyślne wiadomości"
-  },
-  "grpCustomCSS": {
-    "message": "Niestandardowe CSS"
   },
   "heading-installed": {
     "description": "page heading. first placeholder will be replaced with Add-on name",
@@ -359,8 +305,9 @@
   "lastName.label": {
     "message": "Nazwisko:"
   },
-  "lblCustomPalette": {
-    "message": "Niestandardowa paleta:"
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "Dziękujemy za niedawne przedłużenie licencji lub przekazanie darowizny. Ponieważ pomogłeś w przygotowaniu tego dodatku w przyszłości, możesz po prostu zamknąć to okno."
   },
   "license_restriced.standard.maxtabs": {
     "message": "QuickFolders potrzebuje licencji Pro, aby obsługiwać więcej niż karty $maxTabs$.",
@@ -385,10 +332,6 @@
         "example": "10"
       }
     }
-  },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "Dziękujemy za niedawne przedłużenie licencji lub przekazanie darowizny. Ponieważ pomogłeś w przygotowaniu tego dodatku w przyszłości, możesz po prostu zamknąć to okno."
   },
   "licenseComparison": {
     "message": "Aby porównać funkcje różnych wersji, {link}przeczytaj tę listę{/link}."
@@ -499,14 +442,14 @@
   "ongoing-work.order": {
     "message": "Licencję możesz zamówić w dowolnym momencie bezpośrednio w ustawieniach QuickFolders na stronie Licencja."
   },
+  "preview": {
+    "message": "Tryb podglądu"
+  },
   "preview.hide": {
     "message": "Ukryj podgląd"
   },
   "preview.show": {
     "message": "Pokaż podgląd"
-  },
-  "preview": {
-    "message": "Tryb podglądu"
   },
   "pricing.section": {
     "message": "Aby poznać swoją cenę, najpierw wybierz jedną z poniższych opcji. Spowoduje to otwarcie osobnego okna przeglądarki, w którym można dokonać zakupu w sklepie internetowym."
@@ -2481,6 +2424,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "Jasność"
+  },
+  "tabProperties.cancelColor": {
+    "message": "Anuluj"
+  },
+  "tabProperties.chooseColor": {
+    "message": "Wybierz kolor tekstu"
+  },
+  "tabProperties.close": {
+    "message": "Zamknij"
+  },
+  "tabProperties.colorHelp": {
+    "message": "Kliknij OK, aby zamknąć panel kolorów."
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "Kliknij próbkę koloru, aby wybrać kolor tekstu karty."
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "Zastosuj również do podfolderów"
+  },
+  "tabProperties.conflict": {
+    "message": "To ustawienie zmieniono w innym oknie. Otwórz ponownie właściwości karty."
+  },
+  "tabProperties.cssBackground": {
+    "message": "Tło"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "Podaj tło w formacie CSS, np. linear-gradient(to bottom, rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%)"
+  },
+  "tabProperties.cssColor": {
+    "message": "Kolor tekstu"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "Podaj kolor w formacie CSS, np. rgba(100,20,20,0.8)"
+  },
+  "tabProperties.customCSS": {
+    "message": "Niestandardowe CSS"
+  },
+  "tabProperties.customPalette": {
+    "message": "Niestandardowa paleta:"
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "Konto domyślnej tożsamości"
+  },
+  "tabProperties.emailFields": {
+    "message": "Pola domyślne wiadomości"
+  },
+  "tabProperties.expired": {
+    "message": "Podgląd wygasł. Otwórz go ponownie z karty QuickFolders."
+  },
+  "tabProperties.fromAddress": {
+    "message": "Od:"
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "Domyślna tożsamość podczas tworzenia nowych wiadomości"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "Pomiń od quickJump / quickMove"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "Pomiń ten folder i jego dzieci w wynikach quickJump / quickMove"
+  },
+  "tabProperties.hue": {
+    "message": "Odcień"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "Ukryj liczbę wiadomości"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "Liczba wiadomości nigdy nie będzie wyświetlana"
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "Ukryj status nieprzeczytanych"
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "Pogrubiona czcionka, ani liczby nieprzeczytanych wiadomości nawet, jeśli folder zawiera nieprzeczytane wiadomości nie będzie wyświetlana"
+  },
+  "tabProperties.loading": {
+    "message": "Wczytywanie właściwości karty…"
+  },
+  "tabProperties.moreColors": {
+    "message": "Więcej kolorów…"
+  },
+  "tabProperties.moved": {
+    "message": "Karta folderu została przeniesiona lub usunięta. Otwórz ponownie jej właściwości."
+  },
+  "tabProperties.newColor": {
+    "message": "Nowy"
+  },
+  "tabProperties.noChanges": {
+    "message": "Brak zmian"
+  },
+  "tabProperties.previousColor": {
+    "message": "Poprzedni"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "Zapisano zmiany, ale nie udało się odświeżyć paska narzędzi."
+  },
+  "tabProperties.saturation": {
+    "message": "Nasycenie"
+  },
+  "tabProperties.saved": {
+    "message": "Zapisano"
+  },
+  "tabProperties.saveFailed": {
+    "message": "Nie udało się zapisać właściwości karty."
+  },
+  "tabProperties.saving": {
+    "message": "Zapisywanie…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "Ustaw pocztę jako nieprzeczytaną"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "Jeśli przeniesiesz pocztę do tego folderu, zostanie ona ustawiona jako nieprzeczytana."
+  },
+  "tabProperties.systemPicker": {
+    "message": "Właściwości karty: otwieraj od razu systemowy wybór koloru"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "Zaawansowane zachowanie karty"
+  },
+  "tabProperties.title": {
+    "message": "Właściwości zaawansowane"
+  },
+  "tabProperties.toAddress": {
+    "message": "Do:"
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "Domyślna zawartość pola Do podczas tworzenia nowych wiadomości"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "Niedostępna tożsamość ($identity$)",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "Możesz przetestować funkcje Premium w darmowej wersji, ale mogą być nieco ograniczone."
   },
@@ -2510,12 +2593,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "Do:"
-  },
-  "toAddress.tooltip": {
-    "message": "Domyślna zawartość pola Do podczas tworzenia nowych wiadomości"
   },
   "translated-by-google": {
     "description": "disclaimer.",
@@ -2570,9 +2647,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "windowTitle": {
-    "message": "Właściwości zaawansowane"
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders Pro oferuje pełny, nieograniczony dostęp do funkcji Premium."

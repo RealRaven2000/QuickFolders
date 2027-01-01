@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="color-scheme" content="light dark">
-  <title>Advanced Properties</title>
+  <title>__MSG_tabProperties.title__</title>
   <link rel="stylesheet" href="tab-properties.css">
 </head>
 <body>
@@ -11,67 +11,104 @@
     <header>
       <div>
         <div id="heading">
+          <img id="tabIcon" alt="" width="32" height="32" hidden>
           <strong id="tabName"></strong>
-          <span>– Advanced Properties</span>
+          <span>– __MSG_tabProperties.title__</span>
         </div>
         <div id="context"></div>
       </div>
-      <button type="button" id="close" aria-label="Close">×</button>
+      <button type="button" id="close" aria-label="__MSG_tabProperties.close__">×</button>
     </header>
     <form id="settings" autocomplete="off">
       <div class="scroll" hidden>
         <fieldset>
-          <legend>Default Email Fields</legend>
-          <label class="row">From
+          <legend>__MSG_tabProperties.emailFields__</legend>
+          <label class="row" data-tip="__MSG_tabProperties.fromAddress.tip__">__MSG_tabProperties.fromAddress__
             <select name="sender">
-              <option value="default">Account Default Identity</option>
+              <option value="default">__MSG_tabProperties.defaultIdentity__</option>
             </select>
           </label>
-          <label class="row">To
-            <input name="recipient" placeholder="Email address">
+          <label class="row" data-tip="__MSG_tabProperties.toAddress.tip__">__MSG_tabProperties.toAddress__
+            <input name="recipient" placeholder="__MSG_registration.email__">
           </label>
-          <label><input type="checkbox" name="recursive">Also apply to subfolders</label>
+          <label><input type="checkbox" name="recursive">__MSG_tabProperties.composerSubfolders__</label>
         </fieldset>
         <fieldset>
-          <legend>Advanced Tab Behavior</legend>
+          <legend>__MSG_tabProperties.tabBehavior__</legend>
           <div class="pair">
-            <label><input type="checkbox" name="unread">Hide Unread Status</label>
-            <label><input type="checkbox" name="count">Hide Count of Mails</label>
+            <label data-tip="__MSG_tabProperties.ignoreUnread.tip__">
+              <input type="checkbox" name="unread">__MSG_tabProperties.ignoreUnread__
+            </label>
+            <label data-tip="__MSG_tabProperties.ignoreCounts.tip__">
+              <input type="checkbox" name="count">__MSG_tabProperties.ignoreCounts__
+            </label>
           </div>
-          <label><input type="checkbox" name="omit">Omit from quickJump / quickMove</label>
-          <label><input type="checkbox" name="mark">Set mail to unread</label>
+          <label data-tip="__MSG_tabProperties.hideFromQuickJump.tip__">
+            <input type="checkbox" name="omit">__MSG_tabProperties.hideFromQuickJump__
+          </label>
+          <label data-tip="__MSG_tabProperties.setMailsUnread.tip__">
+            <input type="checkbox" name="mark">__MSG_tabProperties.setMailsUnread__
+          </label>
         </fieldset>
         <fieldset>
-          <legend>Tab Appearance</legend>
-          <label><input type="checkbox" name="custom">Custom CSS</label>
-          <label class="row">Background
-            <input name="background" placeholder="e.g. #2366aa">
+          <legend>__MSG_qf.label.appearance__</legend>
+          <label><input type="checkbox" name="custom">__MSG_tabProperties.customCSS__</label>
+          <label class="row" data-tip="__MSG_tabProperties.cssBackground.tip__">__MSG_tabProperties.cssBackground__
+            <input name="background" placeholder="#2366aa">
           </label>
           <div class="colors">
-            <label class="row">Text color
+            <label class="row" data-tip="__MSG_tabProperties.cssColor.tip__">__MSG_tabProperties.cssColor__
               <input name="ink" value="#ffffff">
             </label>
-            <input type="color" name="picker" value="#ffffff" aria-label="Pick text color">
+            <input type="color" name="picker" value="#ffffff"
+              data-tip="__MSG_tabProperties.colorPicker.tip__"
+              aria-label="__MSG_tabProperties.cssColor__">
           </div>
           <div class="pair">
-            <label><input type="checkbox" name="palette">Custom Palette</label>
-            <select name="scheme" aria-label="Palette">
-              <option value="1">Standard Palette</option>
-              <option value="0">2 Colors</option>
-              <option value="2">Pastel</option>
-              <option value="3">Night</option>
+            <label><input type="checkbox" name="palette">__MSG_tabProperties.customPalette__</label>
+            <select name="scheme" aria-label="__MSG_tabProperties.customPalette__">
+              <option value="1">__MSG_qf.palette.standard__</option>
+              <option value="0">__MSG_qf.palette.twoColors__</option>
+              <option value="2">__MSG_qf.palette.pastel__</option>
+              <option value="3">__MSG_qf.palette.night__</option>
             </select>
           </div>
         </fieldset>
       </div>
+      <section id="colorEditor" class="scroll" hidden aria-labelledby="colorTitle">
+        <div class="pickerHeading">
+          <h2 id="colorTitle">__MSG_tabProperties.chooseColor__</h2>
+          <button type="button" id="cancelColor">__MSG_tabProperties.cancelColor__</button>
+          <button type="button" id="useColor">__MSG_message.btn.accept__</button>
+        </div>
+        <div class="spectrum">
+          <div id="plane">
+            <input type="range" id="saturation" aria-label="__MSG_tabProperties.saturation__">
+            <input type="range" id="brightness" aria-label="__MSG_tabProperties.brightness__">
+          </div>
+          <input type="range" id="hue" max="359" aria-label="__MSG_tabProperties.hue__">
+        </div>
+        <div class="samples">
+          <span>__MSG_tabProperties.previousColor__:<i id="previousColor"></i></span>
+          <span>__MSG_tabProperties.newColor__:<i id="newColor"></i></span>
+          <label>Hex:
+            <input id="hexColor" maxlength="7" spellcheck="false" autocomplete="off">
+          </label>
+          <button type="button" id="moreColors">__MSG_tabProperties.moreColors__</button>
+          <input type="color" id="nativeColor" hidden>
+        </div>
+      </section>
+      <aside id="help" aria-live="polite"></aside>
       <footer>
-        <button type="reset">Reset to Defaults</button>
-        <output aria-live="polite">Loading tab properties…</output>
-        <button type="button" id="apply">Apply</button>
-        <button type="submit" class="primary">OK</button>
+        <button type="reset">__MSG_btnReset__</button>
+        <output aria-live="polite">__MSG_tabProperties.loading__</output>
+        <button type="button" id="apply">__MSG_btnApply__</button>
+        <button type="submit" class="primary">__MSG_message.btn.accept__</button>
       </footer>
     </form>
   </div>
+  <script src="../chrome/content/i18n.js"></script>
+  <script src="tab-color-editor.js"></script>
   <script src="tab-properties.js"></script>
 </body>
 </html>

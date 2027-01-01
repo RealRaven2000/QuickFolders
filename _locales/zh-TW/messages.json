@@ -126,33 +126,6 @@
   "buyStandardLicense.instruct": {
     "message": "买不起高级功能？ 获得更便宜的标准许可证并继续测试高级功能。"
   },
-  "chkComposerSubfolders": {
-    "message": "也適用到子目錄"
-  },
-  "chkHideFromQuickJump": {
-    "message": "從 quickJump / quickMove 捨棄"
-  },
-  "chkHideFromQuickJump.tooltip": {
-    "message": "在 quickJump / quickMove 結果中捨棄這個資料夾及其子目錄"
-  },
-  "chkIgnoreCounts": {
-    "message": "隱藏郵件數量"
-  },
-  "chkIgnoreCounts.tooltip": {
-    "message": "永不顯示包含的郵件數量"
-  },
-  "chkIgnoreUnread": {
-    "message": "隱藏未讀狀態"
-  },
-  "chkIgnoreUnread.tooltip": {
-    "message": "即使資料夾包含未讀郵件，永不顯示粗體或任何未讀數量。"
-  },
-  "chkSetMailsUnread": {
-    "message": "把信件標記成未讀"
-  },
-  "chkSetMailsUnread.tooltip": {
-    "message": "如果你移動信件到這個資料夾，將會把它標記成未讀。"
-  },
   "commands.toggleFolderTree": {
     "message": "切換文件夾樹可見性"
   },
@@ -161,21 +134,6 @@
   },
   "cost-of-independence": {
     "message": "軟件開發花費時間和金錢-與許多平台應用程序不同，附加組件不是由大公司編寫的，也不是由Mozilla以任何方式贊助的。"
-  },
-  "cssBackground": {
-    "message": "背景"
-  },
-  "cssBackground.tooltip": {
-    "message": "輸入一個CSS背景，例如線性梯度（到底部，rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%）"
-  },
-  "cssColor": {
-    "message": "文字顏色"
-  },
-  "cssColor.tooltip": {
-    "message": "輸入一個CSS色彩，例如rgba(100,20,20,0.8)"
-  },
-  "defaultAccountAddress.value": {
-    "message": "預設的E-mail帳號"
   },
   "domainLicense.email": {
     "message": "我們將使用此電子郵件地址來與您聯繫，並由此產生您的網域授權。 ；我們將在兩個工作日內跟您聯繫。請在下一個頁面輸入授權的網域名稱。"
@@ -306,23 +264,8 @@
   "freeLicense": {
     "message": "如果您最近贊助QuickFolders計畫或分擔一些工作，像是翻譯或撰寫修補程式，您將可以獲得一個免費的購買證明金鑰。請從QuickFolders選項中的支援分頁跟我聯絡。"
   },
-  "fromAddress": {
-    "message": "從："
-  },
-  "fromAddress.tooltip": {
-    "message": "當撰寫新郵件時，使用預設的帳號"
-  },
   "getQuickFolders": {
     "message": "QuickFolders 許可證"
-  },
-  "grpComposer": {
-    "message": "預設的E-mail範圍"
-  },
-  "grpCustomCSS": {
-    "message": "自訂CSS"
-  },
-  "grpTabBehavior": {
-    "message": "進階分頁風格"
   },
   "heading-installed": {
     "description": "page heading. first placeholder will be replaced with Add-on name",
@@ -362,8 +305,9 @@
   "lastName.label": {
     "message": "姓："
   },
-  "lblCustomPalette": {
-    "message": "自訂調色盤："
+  "license-is-extended": {
+    "description": "Shown if license expires more than a year from now",
+    "message": "感謝您最近延長許可證或捐贈。 當您幫助將來對該插件進行驗證時，只需關閉此窗口即可。"
   },
   "license_restriced.standard.maxtabs": {
     "message": "QuickFolders 需要 Pro 許可證才能支持多個 $maxTabs$ 選項卡。",
@@ -388,10 +332,6 @@
         "example": "10"
       }
     }
-  },
-  "license-is-extended": {
-    "description": "Shown if license expires more than a year from now",
-    "message": "感謝您最近延長許可證或捐贈。 當您幫助將來對該插件進行驗證時，只需關閉此窗口即可。"
   },
   "licenseComparison": {
     "message": "要比較不同版本的功能，請{link}閱讀此列表{/link}。"
@@ -502,14 +442,14 @@
   "ongoing-work.order": {
     "message": "您可以隨時直接在QuickFolders的設定中的授權頁面訂購授權。"
   },
+  "preview": {
+    "message": "預覽模式"
+  },
   "preview.hide": {
     "message": "隱藏預覽"
   },
   "preview.show": {
     "message": "顯示預覽"
-  },
-  "preview": {
-    "message": "預覽模式"
   },
   "pricing.section": {
     "message": "要了解您的價格，請先選擇以下選項之一。 這將打開一個單獨的瀏覽器窗口，您可以在其中完成網上商店的購買。"
@@ -2439,6 +2379,146 @@
       }
     }
   },
+  "tabProperties.brightness": {
+    "message": "明度"
+  },
+  "tabProperties.cancelColor": {
+    "message": "取消"
+  },
+  "tabProperties.chooseColor": {
+    "message": "選擇文字顏色"
+  },
+  "tabProperties.close": {
+    "message": "關閉"
+  },
+  "tabProperties.colorHelp": {
+    "message": "按「確定」關閉色彩面板。"
+  },
+  "tabProperties.colorPicker.tip": {
+    "message": "點選色塊以選擇分頁的文字顏色。"
+  },
+  "tabProperties.composerSubfolders": {
+    "message": "也適用到子目錄"
+  },
+  "tabProperties.conflict": {
+    "message": "此設定已在其他視窗中變更。請重新開啟分頁屬性。"
+  },
+  "tabProperties.cssBackground": {
+    "message": "背景"
+  },
+  "tabProperties.cssBackground.tip": {
+    "message": "輸入一個CSS背景，例如線性梯度（到底部，rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%）"
+  },
+  "tabProperties.cssColor": {
+    "message": "文字顏色"
+  },
+  "tabProperties.cssColor.tip": {
+    "message": "輸入一個CSS色彩，例如rgba(100,20,20,0.8)"
+  },
+  "tabProperties.customCSS": {
+    "message": "自訂CSS"
+  },
+  "tabProperties.customPalette": {
+    "message": "自訂調色盤："
+  },
+  "tabProperties.defaultIdentity": {
+    "message": "預設的E-mail帳號"
+  },
+  "tabProperties.emailFields": {
+    "message": "預設的E-mail範圍"
+  },
+  "tabProperties.expired": {
+    "message": "預覽已過期。請從 QuickFolders 分頁重新開啟。"
+  },
+  "tabProperties.fromAddress": {
+    "message": "從："
+  },
+  "tabProperties.fromAddress.tip": {
+    "message": "當撰寫新郵件時，使用預設的帳號"
+  },
+  "tabProperties.hideFromQuickJump": {
+    "message": "從 quickJump / quickMove 捨棄"
+  },
+  "tabProperties.hideFromQuickJump.tip": {
+    "message": "在 quickJump / quickMove 結果中捨棄這個資料夾及其子目錄"
+  },
+  "tabProperties.hue": {
+    "message": "色相"
+  },
+  "tabProperties.ignoreCounts": {
+    "message": "隱藏郵件數量"
+  },
+  "tabProperties.ignoreCounts.tip": {
+    "message": "永不顯示包含的郵件數量"
+  },
+  "tabProperties.ignoreUnread": {
+    "message": "隱藏未讀狀態"
+  },
+  "tabProperties.ignoreUnread.tip": {
+    "message": "即使資料夾包含未讀郵件，永不顯示粗體或任何未讀數量。"
+  },
+  "tabProperties.loading": {
+    "message": "正在載入分頁屬性…"
+  },
+  "tabProperties.moreColors": {
+    "message": "更多顏色…"
+  },
+  "tabProperties.moved": {
+    "message": "資料夾分頁已移動或刪除。請重新開啟其屬性。"
+  },
+  "tabProperties.newColor": {
+    "message": "新顏色"
+  },
+  "tabProperties.noChanges": {
+    "message": "沒有變更"
+  },
+  "tabProperties.previousColor": {
+    "message": "原色"
+  },
+  "tabProperties.refreshFailed": {
+    "message": "已儲存，但無法重新整理工具列。"
+  },
+  "tabProperties.saturation": {
+    "message": "飽和度"
+  },
+  "tabProperties.saved": {
+    "message": "已儲存"
+  },
+  "tabProperties.saveFailed": {
+    "message": "無法儲存分頁屬性。"
+  },
+  "tabProperties.saving": {
+    "message": "正在儲存…"
+  },
+  "tabProperties.setMailsUnread": {
+    "message": "把信件標記成未讀"
+  },
+  "tabProperties.setMailsUnread.tip": {
+    "message": "如果你移動信件到這個資料夾，將會把它標記成未讀。"
+  },
+  "tabProperties.systemPicker": {
+    "message": "分頁屬性：直接開啟系統選色器"
+  },
+  "tabProperties.tabBehavior": {
+    "message": "進階分頁風格"
+  },
+  "tabProperties.title": {
+    "message": "進階屬性"
+  },
+  "tabProperties.toAddress": {
+    "message": "到："
+  },
+  "tabProperties.toAddress.tip": {
+    "message": "當撰寫新郵件時，預設移動到E-mail Address欄位"
+  },
+  "tabProperties.unavailableIdentity": {
+    "message": "無法使用的身分（$identity$）",
+    "placeholders": {
+      "identity": {
+        "content": "$1"
+      }
+    }
+  },
   "testDrive": {
     "message": "您也能在免費版本下試用這些特殊功能，但它們會受到一些限制。"
   },
@@ -2468,12 +2548,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "toAddress": {
-    "message": "到："
-  },
-  "toAddress.tooltip": {
-    "message": "當撰寫新郵件時，預設移動到E-mail Address欄位"
   },
   "translated-by-google": {
     "description": "disclaimer.",
@@ -2528,9 +2602,6 @@
         "example": "QuickFolders"
       }
     }
-  },
-  "windowTitle": {
-    "message": "進階屬性"
   },
   "yearlyLicense.premiumFeatures": {
     "message": "QuickFolders專業版提供您完整、未受限制的特殊功能。"

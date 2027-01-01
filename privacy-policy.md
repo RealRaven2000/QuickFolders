@@ -1,0 +1,15 @@
+**QuickFolders** does not collect or transmit personal information for analytics, advertising, or tracking. Add-on settings and license information are stored locally in your Thunderbird profile. Your email messages, account credentials, and address-book data are processed locally to provide **QuickFolders** features and are not sent to the developer.
+
+## Support Site
+
+When **QuickFolders** opens certain pages on quickfolders.org, such as the home page and version history, it adds a `user` parameter to the URL. This tells the website that you use **QuickFolders** and indicates whether you have a valid Standard license (`std`), a valid Pro license (`pro`), or an expired license of either tier (`proRenew`). **QuickFolders** does not add personally identifiable information such as your name or email address to support page URLs. It also omits the exact license expiry date.
+
+The website uses this information to hide content that does not apply to your license and to show relevant purchase, upgrade, or renewal options during promotions. Links in the navigation bar carry the parameter forward so the same choices apply as you browse. The website does not store your license status.
+
+The **QuickFolders** support website does not use cookies or visitor analytics or tracking scripts. It contains links to external websites; those sites may collect data when you choose to visit them. The hosting provider may process standard connection data, such as IP addresses, to deliver and secure the website.
+
+## Licensing and Web Shop
+
+When you choose to order or renew a license, **QuickFolders** opens its registration page in Thunderbird. The page can use names and email addresses from your Thunderbird account identities to prefill the checkout form; you can review or change these details before proceeding. When you choose to continue to checkout, **QuickFolders** opens FastSpring, its third-party checkout provider, in your default browser. The checkout URL includes the name and email address entered on the registration page. For renewals, extensions, and upgrades, it may also include your existing license key as an order referrer. For a new purchase started from a premium-feature prompt, it may include the name of that feature as an order referrer. FastSpring receives this information when the checkout page opens and processes payment and order information under its own [privacy policy](https://fastspring.com/privacy/ "FastSpring Privacy Statement"). **QuickFolders** uses Thunderbird account email addresses locally to check whether an installed license matches an account; it does not transmit those addresses for this check.
+
+**QuickFolders** and the checkout page use HTTPS. The developer's website may receive standard connection data from your browser when you visit it. FastSpring receives the information included in the checkout URL and the information you provide during checkout, under its own privacy practices. **QuickFolders** itself has no analytics or telemetry service.

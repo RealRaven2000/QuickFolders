@@ -422,7 +422,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}{b}{+extensionName} 6.20 修正了 Thunderbird 近期變更所造成的問題。{/b} 此版本主要恢復 QuickFolders 設定分頁在 Thunderbird 162 和 163 中的版面配置。設定介面能更好地適應較小的螢幕，{i}{+qf.tab.findRelated}{/i} 也新增了搜尋選項和互動式說明。{/P}"
+    "message": "{P}{b}新年快樂！{/b} 2027 年，我們會繼續盡早因應 Thunderbird 的變動，讓 {+extensionName} 保持順暢運作。我們正逐步將介面改用 HTML，以便隨著 Thunderbird 的發展更輕鬆地維護介面。最近的例子是「{i}分頁屬性{/i}」，現在您可以在儲存前預覽色彩。{/P}"
   },
   "newsSection.intro": {
     "message": "{P}我們持續配合 Thunderbird 的每月發行週期，以確保相容性與穩定性。如同以往，這項工作完全由授權銷售所得資助。{/P}"
@@ -2582,7 +2582,7 @@
   },
   "whats-new-list": {
     "description": "🇹🇼 change log",
-    "message": "{L} {b}{+extensionName}{/b} 現已相容於 Thunderbird 163。{/L}{L} 恢復了 {+extensionName} 設定介面在 Thunderbird 162 中的樣式，並改善較小螢幕上的顯示效果。 [issue 734]{/L}{L} 建立資料夾並將它新增為 QuickFolders 分頁時，現在可以透過 {b}quickMove{/b} 選擇該分頁的類別。 [issue 731]{/L}{L} 修正 IMAP 資料夾的「{+qfDownloadAll}」指令。 [issue 729]{/L}{sect}改進：{i}{+qf.tab.findRelated}{/i}{/sect}{L} 新增互動式說明，提供搜尋模式和擷取群組的提示。 [issue 732]{/L}{L} 新增移除搜尋字詞中標點符號的選項。 [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} 預設會保留在快速篩選器中手動編輯的文字。您可以在「{+findRelated.options.title}」中關閉這項功能。{/L}"
+    "message": "{sect}維護更新 6.20.1{/sect}{L} {b}{+extensionName}{/b} 現已相容於 Thunderbird 164。{/L}{L} 在新版 HTML「{i}分頁屬性{/i}」視窗中，您可以預覽色彩，即使切換到其他分頁，也能將變更儲存至原本的分頁。 [issue 738]{/L}{L} 更新了資料夾選單圖示，並為「{i}設定搜尋模式…{/i}」加上圖示。 [issue 737]{/L}{L} 修正了 Thunderbird 160 以前版本無法開啟「{i}搜尋郵件{/i}」的問題。 [issue 724]{/L}{sect}6.20 版重點{/sect}{L} 恢復了 {+extensionName} 設定介面在 Thunderbird 162 中的樣式，並改善較小螢幕上的顯示效果。 [issue 734]{/L}{L} 建立資料夾並將它新增為 QuickFolders 分頁時，現在可以透過 {b}quickMove{/b} 選擇該分頁的類別。 [issue 731]{/L}{L} 修正 IMAP 資料夾的「{+qfDownloadAll}」指令。 [issue 729]{/L}{sect}改進：{i}{+qf.tab.findRelated}{/i}{/sect}{L} 新增互動式說明，提供搜尋模式和擷取群組的提示。 [issue 732]{/L}{L} 新增移除搜尋字詞中標點符號的選項。 [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} 預設會保留在快速篩選器中手動編輯的文字。您可以在「{+findRelated.options.title}」中關閉這項功能。{/L}"
   },
   "whats-new-maintenance": {
     "message": "維護更新 $ver$。此版本修正了上一版本引入、需要緊急處理的回歸問題。",

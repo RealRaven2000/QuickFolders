@@ -545,7 +545,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}{b}{+extensionName} 6.20 では、Thunderbird の最近の変更によって発生した不具合を修正しました。{/b} 主な目的は、Thunderbird 162 と 163 で QuickFolders の設定タブのレイアウトを元に戻すことです。小さな画面でも設定を操作しやすくなり、{i}{+qf.tab.findRelated}{/i} に新しい検索オプションとインタラクティブヘルプが追加されました。{/P}"
+    "message": "{P}{b}明けましておめでとうございます！{/b} 2027年も Thunderbird の変更にできる限り先回りして対応し、{+extensionName} が快適に動作するよう努めます。今後も Thunderbird の進化に合わせて保守しやすいよう、画面を段階的に HTML に移行しています。今回移行した「{i}タブのプロパティ{/i}」では、保存前に色を確認できるようになりました。{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Thunderbird の月次リリース サイクルに引き続き対応し、互換性と安定性を確保しています。なお、この作業はすべてライセンスの販売によって賄われています。{/P}"
@@ -2523,7 +2523,7 @@
   },
   "whats-new-list": {
     "description": "🇯🇵 change log",
-    "message": "{L} {b}{+extensionName}{/b} が Thunderbird 163 に対応しました。{/L}{L} Thunderbird 162 で崩れていた {+extensionName} の設定画面の表示を修正し、小さい画面幅でも使いやすくしました。 [issue 734]{/L}{L} フォルダーを作成して QuickFolders のタブとして追加するときに、{b}quickMove{/b} でタブのカテゴリーを選べるようになりました。 [issue 731]{/L}{L} IMAP フォルダーで「{+qfDownloadAll}」コマンドが機能しない問題を修正しました。 [issue 729]{/L}{sect}改善点：{i}{+qf.tab.findRelated}{/i}{/sect}{L} 検索パターンやキャプチャグループのヒントを含むインタラクティブヘルプを追加しました。 [issue 732]{/L}{L} 検索語から句読点や記号を取り除くオプションを追加しました。 [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} では、既定でクイックフィルター内の手動編集したテキストを保持します。この動作は「{+findRelated.options.title}」で無効にできます。{/L}"
+    "message": "{sect}メンテナンスアップデート 6.20.1{/sect}{L} {b}{+extensionName}{/b} が Thunderbird 164 に対応しました。{/L}{L} HTML 版の「{i}タブのプロパティ{/i}」では色をプレビューでき、別のタブに切り替えても元のタブに変更を保存できます。 [issue 738]{/L}{L} フォルダーメニューのアイコンを更新し、「{i}検索パターンを設定…{/i}」にもアイコンを追加しました。 [issue 737]{/L}{L} Thunderbird 160 より前のバージョンで「{i}メッセージを検索{/i}」が開かない問題を修正しました。 [issue 724]{/L}{sect}バージョン 6.20 の主な変更点{/sect}{L} Thunderbird 162 で崩れていた {+extensionName} の設定画面の表示を修正し、小さい画面幅でも使いやすくしました。 [issue 734]{/L}{L} フォルダーを作成して QuickFolders のタブとして追加するときに、{b}quickMove{/b} でタブのカテゴリーを選べるようになりました。 [issue 731]{/L}{L} IMAP フォルダーで「{+qfDownloadAll}」コマンドが機能しない問題を修正しました。 [issue 729]{/L}{sect}改善点：{i}{+qf.tab.findRelated}{/i}{/sect}{L} 検索パターンやキャプチャグループのヒントを含むインタラクティブヘルプを追加しました。 [issue 732]{/L}{L} 検索語から句読点や記号を取り除くオプションを追加しました。 [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} では、既定でクイックフィルター内の手動編集したテキストを保持します。この動作は「{+findRelated.options.title}」で無効にできます。{/L}"
   },
   "whats-new-maintenance": {
     "message": "メンテナンス更新 $ver$。直前のリリースで発生した、緊急対応が必要な不具合を修正するリリースです。",

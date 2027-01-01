@@ -6017,6 +6017,7 @@ QuickFolders.Interface = {
       menuitem = this.createIconicElement("menuitem", null, doc);
     menuitem.setAttribute("id", id);
     menuitem.setAttribute("label", this.getUIstring("findRelated.menu.configure"));
+    menuitem.setAttribute("image", "chrome://quickfolders/content/skin/ico/wildcard_filters.svg");
     // this will go to the settings window - find Related tab
     menuitem.addEventListener("click", (event) => {
       event.preventDefault();

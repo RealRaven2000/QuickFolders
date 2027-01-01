@@ -429,7 +429,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}{b}{+extensionName} 6.20 retter feil som oppsto etter nylige endringer i Thunderbird.{/b} Hovedmålet er å gjenopprette oppsettet for QuickFolders-innstillingene i Thunderbird 162 og 163. Innstillingene tilpasser seg bedre til små skjermer, og {i}{+qf.tab.findRelated}{/i} har fått nye søkevalg og interaktiv hjelp.{/P}"
+    "message": "{P}{b}Godt nytt år!{/b} I 2027 vil vi fortsatt prøve å være i forkant av endringer i Thunderbird slik at {+extensionName} fungerer som det skal. Vi går gradvis over til HTML i brukergrensesnittet for å gjøre vedlikeholdet enklere etter hvert som Thunderbird utvikler seg. Siste eksempel er {i}Faneegenskaper{/i}, der du nå kan forhåndsvise farger før du lagrer.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Vi fortsetter å følge Thunderbirds månedlige utgivelsessyklus for å sikre kompatibilitet og stabilitet. Som alltid finansieres dette arbeidet fullt ut av lisenssalg.{/P}"
@@ -2682,7 +2682,7 @@
   },
   "whats-new-list": {
     "description": "🇳🇴 change log",
-    "message": "{L} {b}{+extensionName}{/b} er nå kompatibel med Thunderbird 163.{/L}{L} Utseendet til {+extensionName}-innstillingene i Thunderbird 162 er gjenopprettet, og oppsettet er bedre tilpasset små skjermer. [issue 734]{/L}{L} Når du oppretter en mappe og legger den til som en QuickFolders-fane, kan du nå velge kategori for fanen med {b}quickMove{/b}. [issue 731]{/L}{L} Rettet kommandoen «{+qfDownloadAll}» for IMAP-mapper. [issue 729]{/L}{sect}Forbedringer: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Lagt til interaktiv hjelp med tips om søkemønstre og fangstgrupper. [issue 732]{/L}{L} Lagt til valg for å fjerne tegnsetting fra søkeord. [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} beholder som standard manuelt redigert tekst i hurtigfilteret. Du kan slå dette av under «{+findRelated.options.title}».{/L}"
+    "message": "{sect}Vedlikeholdsoppdatering 6.20.1{/sect}{L} {b}{+extensionName}{/b} er nå kompatibel med Thunderbird 164.{/L}{L} I det nye HTML-vinduet {i}Faneegenskaper{/i} kan du forhåndsvise farger og lagre endringer i den opprinnelige fanen selv etter at du har byttet fane. [issue 738]{/L}{L} Oppdaterte ikonene i mappemenyene og la til et ikon for {i}Konfigurer søkemønstre…{/i}. [issue 737]{/L}{L} Rettet {i}Søk etter meldinger{/i} i Thunderbird-versjoner før 160. [issue 724]{/L}{sect}Høydepunkter fra versjon 6.20{/sect}{L} Utseendet til {+extensionName}-innstillingene i Thunderbird 162 er gjenopprettet, og oppsettet er bedre tilpasset små skjermer. [issue 734]{/L}{L} Når du oppretter en mappe og legger den til som en QuickFolders-fane, kan du nå velge kategori for fanen med {b}quickMove{/b}. [issue 731]{/L}{L} Rettet kommandoen «{+qfDownloadAll}» for IMAP-mapper. [issue 729]{/L}{sect}Forbedringer: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Lagt til interaktiv hjelp med tips om søkemønstre og fangstgrupper. [issue 732]{/L}{L} Lagt til valg for å fjerne tegnsetting fra søkeord. [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} beholder som standard manuelt redigert tekst i hurtigfilteret. Du kan slå dette av under «{+findRelated.options.title}».{/L}"
   },
   "whats-new-maintenance": {
     "message": "Vedlikeholdsoppdatering $ver$. Denne versjonen retter alvorlige regresjoner fra den forrige versjonen.",

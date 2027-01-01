@@ -425,7 +425,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}{b}{+extensionName} 6.20 opravuje problémy způsobené nedávnými změnami v Thunderbirdu.{/b} Hlavním cílem je obnovit rozložení karty nastavení QuickFolders v Thunderbirdu 162 a 163. Nastavení se lépe přizpůsobí menším obrazovkám a funkce {i}{+qf.tab.findRelated}{/i} nabízí nové možnosti vyhledávání a interaktivní nápovědu.{/P}"
+    "message": "{P}{b}Šťastný nový rok!{/b} I v roce 2027 budeme sledovat změny v Thunderbirdu, aby {+extensionName} fungoval bez problémů. Rozhraní postupně převádíme do HTML, abychom je mohli snáze udržovat při dalším vývoji Thunderbirdu. Nejnovějším příkladem je okno {i}Vlastnosti karty{/i}, kde si nyní můžete barvy před uložením prohlédnout.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Stále sledujeme měsíční cyklus vydávání Thunderbird, abychom zajistili kompatibilitu a stabilitu. Tato práce je jako vždy plně financována z prodeje licencí.{/P}"
@@ -2666,7 +2666,7 @@
   },
   "whats-new-list": {
     "description": "🇨🇿 change log",
-    "message": "{L} {b}{+extensionName}{/b} je nyní kompatibilní s Thunderbirdem 163.{/L}{L} Obnovili jsme vzhled nastavení {+extensionName} v Thunderbirdu 162 a zlepšili jeho přizpůsobení menším obrazovkám. [issue 734]{/L}{L} Když vytvoříte složku a přidáte ji jako kartu QuickFolders, můžete nyní v {b}quickMove{/b} vybrat kategorii této karty. [issue 731]{/L}{L} Opravili jsme příkaz „{+qfDownloadAll}“ pro složky IMAP. [issue 729]{/L}{sect}Vylepšení: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Přidali jsme interaktivní nápovědu s tipy k vyhledávacím vzorům a zachytávacím skupinám. [issue 732]{/L}{L} Přidali jsme možnosti pro odstranění interpunkce z hledaných výrazů. [issue 733]{/L}{L} Funkce {i}{+qf.tab.findRelated}{/i} ve výchozím nastavení zachovává ručně upravený text v rychlém filtru. Tuto možnost můžete vypnout v části „{+findRelated.options.title}“.{/L}"
+    "message": "{sect}Servisní aktualizace 6.20.1{/sect}{L} {b}{+extensionName}{/b} je nyní kompatibilní s Thunderbirdem 164.{/L}{L} Nové okno {i}Vlastnosti karty{/i} v HTML umožňuje zobrazit náhled barev a uložit změny na původní kartu i po přepnutí na jinou. [issue 738]{/L}{L} Aktualizovali jsme ikony v nabídkách složek a přidali ikonu k příkazu {i}Nastavit vzory hledání…{/i}. [issue 737]{/L}{L} Opravili jsme příkaz {i}Hledat zprávy{/i} v Thunderbirdu před verzí 160. [issue 724]{/L}{sect}Hlavní novinky verze 6.20{/sect}{L} Obnovili jsme vzhled nastavení {+extensionName} v Thunderbirdu 162 a zlepšili jeho přizpůsobení menším obrazovkám. [issue 734]{/L}{L} Když vytvoříte složku a přidáte ji jako kartu QuickFolders, můžete nyní v {b}quickMove{/b} vybrat kategorii této karty. [issue 731]{/L}{L} Opravili jsme příkaz „{+qfDownloadAll}“ pro složky IMAP. [issue 729]{/L}{sect}Vylepšení: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Přidali jsme interaktivní nápovědu s tipy k vyhledávacím vzorům a zachytávacím skupinám. [issue 732]{/L}{L} Přidali jsme možnosti pro odstranění interpunkce z hledaných výrazů. [issue 733]{/L}{L} Funkce {i}{+qf.tab.findRelated}{/i} ve výchozím nastavení zachovává ručně upravený text v rychlém filtru. Tuto možnost můžete vypnout v části „{+findRelated.options.title}“.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Údržbová aktualizace $ver$. Tato verze řeší naléhavé regresní chyby z předchozí verze.",

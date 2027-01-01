@@ -1,7 +1,20 @@
-<strong>QuickFolders 6.20 fixes regressions caused by recent Thunderbird changes.</strong> Its main focus is restoring the layout of the QuickFolders Settings tab in Thunderbird 162 and 163. This update improves responsiveness for smaller screens and adds new search options and interactive help to <em>Find related mails</em>.
+<strong>QuickFolders 6.20.1 – Maintenance update</strong>
 
 <ul>
-<li>QuickFolders is now compatible with Thunderbird 163. In Thunderbird 162, Gecko tightened its allowlist for built-in UI resources. This blocked Settings from loading shared <tt>chrome://</tt> stylesheets such as <tt>in-content/common.css</tt> and <tt>preferences.css</tt>. QuickFolders now supplies its own theme-aware styles for fonts, controls, buttons, and spacing. Narrow windows use smaller text and tighter controls, and the license key box resizes in both directions with its action buttons aligned to its edge. The toolbar preview can be hidden from the Settings tab to free up space. <a href="https://github.com/RealRaven2000/QuickFolders/issues/734">[issue 734]</a>.</li>
+<li>QuickFolders is now compatible with Thunderbird 164.</li>
+<li>We modernized the <em>Tab Properties</em> popup by converting it to HTML. The popup stays linked to the tab you opened it from, so you can switch tabs and still save changes to the original tab. <a href="https://github.com/RealRaven2000/QuickFolders/issues/738">[issue 738]</a>.</li>
+<li>Updated the icons for commands in folder popup menus. <a href="https://github.com/RealRaven2000/QuickFolders/issues/737">[issue 737]</a>.</li>
+<li>Fixed a regression introduced in QuickFolders 6.20 that prevented <em>Search Messages</em> from opening in Thunderbird versions before 160. Thunderbird 160 changed the dialog filename from <tt>SearchDialog.xhtml</tt> to <tt>searchDialog.xhtml</tt>. QuickFolders now passes the running Thunderbird version to the version check so it opens the correct file. <a href="https://github.com/RealRaven2000/QuickFolders/issues/724">[issue 724]</a>.</li>
+</ul>
+
+<strong>QuickFolders 6.20 - published 13/12/2026</strong> 
+
+This version fixes regressions caused by recent Thunderbird changes.
+
+Its main focus is restoring the layout of the QuickFolders Settings tab in Thunderbird 162 and 163. This update improves responsiveness for smaller screens and adds new search options and interactive help to <em>Find related mails</em>.
+
+<ul>
+<li>Made QuickFolders compatible with Thunderbird 163. In Thunderbird 162, Gecko tightened its allowlist for built-in UI resources. This blocked Settings from loading shared <tt>chrome://</tt> stylesheets such as <tt>in-content/common.css</tt> and <tt>preferences.css</tt>. QuickFolders now supplies its own theme-aware styles for fonts, controls, buttons, and spacing. Narrow windows use smaller text and tighter controls, and the license key box resizes in both directions with its action buttons aligned to its edge. The toolbar preview can be hidden from the Settings tab to free up space. <a href="https://github.com/RealRaven2000/QuickFolders/issues/734">[issue 734]</a>.</li>
 <li>Fixed <strong>Download Folder</strong> for IMAP folders. The menu item previously had no command handler. It now asks Thunderbird to download missing message bodies for offline use in the folder whose menu you opened. <a href="https://github.com/RealRaven2000/QuickFolders/issues/729">[issue 729]</a>.</li>
 <li>When you create a folder with quickMove and add it as a QuickFolders tab, you can choose the tab's category. You can also keep your current category selected. <a href="https://github.com/RealRaven2000/QuickFolders/issues/731">[issue 731]</a>.</li>
 <li>quickMove now shows one <strong>Create subfolder</strong> suggestion per destination when both a QuickFolders tab and its underlying folder match. The suggestion keeps the QuickFolders icon. <a href="https://github.com/RealRaven2000/QuickFolders/issues/731">[issue 731]</a>.</li>

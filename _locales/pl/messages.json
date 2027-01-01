@@ -422,7 +422,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}{b}{+extensionName} 6.20 naprawia problemy spowodowane ostatnimi zmianami w Thunderbirdzie.{/b} Głównym celem jest przywrócenie układu karty ustawień QuickFolders w Thunderbirdzie 162 i 163. Ustawienia lepiej dostosowują się do mniejszych ekranów, a funkcja {i}{+qf.tab.findRelated}{/i} otrzymała nowe opcje wyszukiwania i interaktywną pomoc.{/P}"
+    "message": "{P}{b}Szczęśliwego Nowego Roku!{/b} W 2027 roku nadal będziemy starali się wyprzedzać zmiany w Thunderbirdzie, aby {+extensionName} działał bez zakłóceń. Stopniowo przenosimy interfejs do HTML, by ułatwić jego utrzymanie w miarę rozwoju Thunderbirda. Najnowszy przykład to okno {i}Właściwości karty{/i}, w którym można teraz podejrzeć kolory przed zapisaniem.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Wciąż podążamy za miesięcznym cyklem wydań Thunderbirda, aby zapewnić kompatybilność i stabilność. Jak zawsze, prace te są w całości finansowane ze sprzedaży licencji.{/P}"
@@ -2627,7 +2627,7 @@
   },
   "whats-new-list": {
     "description": "🇵🇱 change log",
-    "message": "{L} {b}{+extensionName}{/b} jest teraz zgodny z Thunderbirdem 163.{/L}{L} Przywrócono poprawny wygląd ustawień {+extensionName} w Thunderbirdzie 162 i poprawiono ich dopasowanie do mniejszych ekranów. [issue 734]{/L}{L} Gdy tworzysz folder i dodajesz go jako kartę QuickFolders, możesz teraz wybrać kategorię tej karty za pomocą {b}quickMove{/b}. [issue 731]{/L}{L} Naprawiono polecenie „{+qfDownloadAll}” dla folderów IMAP. [issue 729]{/L}{sect}Ulepszenia: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Dodano interaktywną pomoc ze wskazówkami dotyczącymi wzorców wyszukiwania i grup przechwytujących. [issue 732]{/L}{L} Dodano opcje usuwania znaków interpunkcyjnych z wyszukiwanych wyrażeń. [issue 733]{/L}{L} Funkcja {i}{+qf.tab.findRelated}{/i} domyślnie zachowuje tekst zmieniony ręcznie w szybkim filtrze. Możesz to wyłączyć w sekcji „{+findRelated.options.title}”.{/L}"
+    "message": "{sect}Aktualizacja konserwacyjna 6.20.1{/sect}{L} {b}{+extensionName}{/b} jest teraz zgodny z Thunderbirdem 164.{/L}{L} Nowe okno {i}Właściwości karty{/i} w HTML umożliwia podgląd kolorów i zapisanie zmian na pierwotnej karcie nawet po przełączeniu na inną. [issue 738]{/L}{L} Odświeżyliśmy ikony w menu folderów i dodaliśmy ikonę do polecenia {i}Konfiguruj wzorce wyszukiwania…{/i}. [issue 737]{/L}{L} Naprawiliśmy polecenie {i}Szukaj wiadomości{/i} w wersjach Thunderbirda starszych niż 160. [issue 724]{/L}{sect}Najważniejsze zmiany w wersji 6.20{/sect}{L} Przywrócono poprawny wygląd ustawień {+extensionName} w Thunderbirdzie 162 i poprawiono ich dopasowanie do mniejszych ekranów. [issue 734]{/L}{L} Gdy tworzysz folder i dodajesz go jako kartę QuickFolders, możesz teraz wybrać kategorię tej karty za pomocą {b}quickMove{/b}. [issue 731]{/L}{L} Naprawiono polecenie „{+qfDownloadAll}” dla folderów IMAP. [issue 729]{/L}{sect}Ulepszenia: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Dodano interaktywną pomoc ze wskazówkami dotyczącymi wzorców wyszukiwania i grup przechwytujących. [issue 732]{/L}{L} Dodano opcje usuwania znaków interpunkcyjnych z wyszukiwanych wyrażeń. [issue 733]{/L}{L} Funkcja {i}{+qf.tab.findRelated}{/i} domyślnie zachowuje tekst zmieniony ręcznie w szybkim filtrze. Możesz to wyłączyć w sekcji „{+findRelated.options.title}”.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Aktualizacja konserwacyjna $ver$. To wydanie zawiera pilne poprawki regresji wprowadzonych w poprzedniej wersji.",

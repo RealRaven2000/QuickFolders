@@ -1,3 +1,10 @@
+## QuickFolders 6.20.1 – Maintenance update
+
+- QuickFolders is now compatible with Thunderbird 164.
+- We modernized the *Tab Properties* popup by converting it to HTML. The popup stays linked to the tab you opened it from, so you can switch tabs and still save changes to the original tab. #738
+- Updated the icons for commands in folder popup menus. #737
+- Fixed a regression introduced in QuickFolders 6.20 that prevented *Search Messages* from opening in Thunderbird versions before 160. Thunderbird 160 changed the dialog filename from `SearchDialog.xhtml` to `searchDialog.xhtml`. QuickFolders now passes the running Thunderbird version to the version check so it opens the correct file. #724
+
 ## QuickFolders 6.20
 
 **QuickFolders 6.20 fixes regressions caused by recent Thunderbird changes.** Its main focus is restoring the layout of the QuickFolders Settings tab in Thunderbird 162 and 163. This update improves responsiveness for smaller screens and adds new search options and interactive help to *Find related mails*.

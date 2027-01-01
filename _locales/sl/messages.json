@@ -545,7 +545,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}{b}{+extensionName} 6.20 odpravlja težave, ki so jih povzročile nedavne spremembe v Thunderbirdu.{/b} Glavni cilj je obnoviti postavitev zavihka z nastavitvami QuickFolders v Thunderbirdu 162 in 163. Nastavitve se bolje prilagodijo manjšim zaslonom, funkcija {i}{+qf.tab.findRelated}{/i} pa ima nove možnosti iskanja in interaktivno pomoč.{/P}"
+    "message": "{P}{b}Srečno novo leto!{/b} Tudi v letu 2027 bomo skušali predvideti spremembe v Thunderbirdu, da bo {+extensionName} še naprej deloval brez težav. Vmesnik postopoma pretvarjamo v HTML, da ga bomo ob razvoju Thunderbirda lažje vzdrževali. Najnovejši primer je okno {i}Lastnosti zavihka{/i}, kjer si lahko pred shranjevanjem ogledate barve.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Še naprej sledimo mesečnemu ciklu izdaje Thunderbirda, da zagotovimo združljivost in stabilnost. Kot vedno je to delo v celoti financirano s prodajo licenc.{/P}"
@@ -2585,7 +2585,7 @@
   },
   "whats-new-list": {
     "description": "🇸🇮 change log",
-    "message": "{L} {b}{+extensionName}{/b} je zdaj združljiv s Thunderbirdom 163.{/L}{L} Obnovljen je videz nastavitev {+extensionName} v Thunderbirdu 162, postavitev pa se bolje prilagaja manjšim zaslonom. [issue 734]{/L}{L} Ko ustvarite mapo in jo dodate kot zavihek QuickFolders, lahko v {b}quickMove{/b} zdaj izberete kategorijo zavihka. [issue 731]{/L}{L} Popravljen je ukaz »{+qfDownloadAll}« za mape IMAP. [issue 729]{/L}{sect}Izboljšave: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Dodana je interaktivna pomoč z nasveti za iskalne vzorce in zajemne skupine. [issue 732]{/L}{L} Dodane so možnosti za odstranjevanje ločil iz iskalnih izrazov. [issue 733]{/L}{L} Funkcija {i}{+qf.tab.findRelated}{/i} privzeto ohrani ročno urejeno besedilo v hitrem filtru. To lahko izklopite v razdelku »{+findRelated.options.title}«.{/L}"
+    "message": "{sect}Vzdrževalna posodobitev 6.20.1{/sect}{L} {b}{+extensionName}{/b} je zdaj združljiv s Thunderbirdom 164.{/L}{L} V novem oknu HTML {i}Lastnosti zavihka{/i} si lahko ogledate barve in shranite spremembe na prvotni zavihek, tudi če preklopite na drugega. [issue 738]{/L}{L} Posodobili smo ikone v menijih map in dodali ikono ukazu {i}Nastavi vzorce iskanja…{/i}. [issue 737]{/L}{L} Popravili smo ukaz {i}Poišči sporočila{/i} v različicah Thunderbirda pred 160. [issue 724]{/L}{sect}Poudarki različice 6.20{/sect}{L} Obnovljen je videz nastavitev {+extensionName} v Thunderbirdu 162, postavitev pa se bolje prilagaja manjšim zaslonom. [issue 734]{/L}{L} Ko ustvarite mapo in jo dodate kot zavihek QuickFolders, lahko v {b}quickMove{/b} zdaj izberete kategorijo zavihka. [issue 731]{/L}{L} Popravljen je ukaz »{+qfDownloadAll}« za mape IMAP. [issue 729]{/L}{sect}Izboljšave: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Dodana je interaktivna pomoč z nasveti za iskalne vzorce in zajemne skupine. [issue 732]{/L}{L} Dodane so možnosti za odstranjevanje ločil iz iskalnih izrazov. [issue 733]{/L}{L} Funkcija {i}{+qf.tab.findRelated}{/i} privzeto ohrani ročno urejeno besedilo v hitrem filtru. To lahko izklopite v razdelku »{+findRelated.options.title}«.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Vzdrževalna posodobitev $ver$. Ta izdaja odpravlja nujne regresijske napake iz prejšnje izdaje.",

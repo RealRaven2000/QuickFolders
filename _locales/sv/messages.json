@@ -422,7 +422,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}{b}{+extensionName} 6.20 åtgärdar problem som uppstod efter de senaste ändringarna i Thunderbird.{/b} Huvudsyftet är att återställa layouten på inställningsfliken för QuickFolders i Thunderbird 162 och 163. Inställningarna anpassas bättre till mindre skärmar, och {i}{+qf.tab.findRelated}{/i} har fått nya sökalternativ och interaktiv hjälp.{/P}"
+    "message": "{P}{b}Gott nytt år!{/b} Även 2027 försöker vi ligga steget före ändringarna i Thunderbird så att {+extensionName} fortsätter att fungera smidigt. Vi går gradvis över till HTML i gränssnittet för att förenkla underhållet när Thunderbird utvecklas. Det senaste exemplet är {i}Flikegenskaper{/i} där du nu kan förhandsgranska färger innan du sparar.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}Vi följer fortsatt Thunderbirds månatliga utgivningscykel för att säkerställa kompatibilitet och stabilitet. Som alltid finansieras detta arbete helt genom licensförsäljning.{/P}"
@@ -2645,7 +2645,7 @@
   },
   "whats-new-list": {
     "description": "🇸🇪 change log",
-    "message": "{L} {b}{+extensionName}{/b} är nu kompatibelt med Thunderbird 163.{/L}{L} Utseendet på inställningarna för {+extensionName} har återställts i Thunderbird 162, och layouten anpassas bättre till mindre skärmar. [issue 734]{/L}{L} När du skapar en mapp och lägger till den som en QuickFolders-flik kan du nu välja flikens kategori med {b}quickMove{/b}. [issue 731]{/L}{L} Kommandot ”{+qfDownloadAll}” för IMAP-mappar har åtgärdats. [issue 729]{/L}{sect}Förbättringar: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Interaktiv hjälp har lagts till, med tips om sökmönster och fångstgrupper. [issue 732]{/L}{L} Alternativ för att ta bort skiljetecken från söktermer har lagts till. [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} behåller som standard text som du har redigerat manuellt i snabbfiltret. Du kan stänga av detta under ”{+findRelated.options.title}”.{/L}"
+    "message": "{sect}Underhållsuppdatering 6.20.1{/sect}{L} {b}{+extensionName}{/b} är nu kompatibelt med Thunderbird 164.{/L}{L} I det nya HTML-fönstret {i}Flikegenskaper{/i} kan du förhandsgranska färger och spara ändringar för den ursprungliga fliken även efter att du har bytt flik. [issue 738]{/L}{L} Vi har uppdaterat ikonerna i mappmenyerna och lagt till en ikon för {i}Konfigurera sökmönster…{/i}. [issue 737]{/L}{L} Åtgärdade {i}Sök meddelanden{/i} i Thunderbird-versioner före 160. [issue 724]{/L}{sect}Höjdpunkter från version 6.20{/sect}{L} Utseendet på inställningarna för {+extensionName} har återställts i Thunderbird 162, och layouten anpassas bättre till mindre skärmar. [issue 734]{/L}{L} När du skapar en mapp och lägger till den som en QuickFolders-flik kan du nu välja flikens kategori med {b}quickMove{/b}. [issue 731]{/L}{L} Kommandot ”{+qfDownloadAll}” för IMAP-mappar har åtgärdats. [issue 729]{/L}{sect}Förbättringar: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Interaktiv hjälp har lagts till, med tips om sökmönster och fångstgrupper. [issue 732]{/L}{L} Alternativ för att ta bort skiljetecken från söktermer har lagts till. [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} behåller som standard text som du har redigerat manuellt i snabbfiltret. Du kan stänga av detta under ”{+findRelated.options.title}”.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Underhållsuppdatering $ver$. Den här versionen åtgärdar brådskande regressioner från den föregående versionen.",

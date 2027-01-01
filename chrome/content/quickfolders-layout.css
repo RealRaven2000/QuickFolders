@@ -1422,3 +1422,9 @@ li[item-id="ext-quickfolders@curious.be"] button.unified-toolbar-button[popup] {
 }
 
 
+menuitem#findRelated-configure {
+  list-style-image: url("chrome://quickfolders/content/skin/ico/wildcard_filters.svg") !important;
+  --menuitem-icon: url("chrome://quickfolders/content/skin/ico/wildcard_filters.svg") !important;
+  -moz-context-properties: fill;
+  fill: currentColor;
+}

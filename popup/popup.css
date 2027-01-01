@@ -36,7 +36,7 @@
 
 #innerwrapper {
   position: relative;
-  background-color: white;
+  background-color: var(--update-background, white);
   padding-left: 7%;
   padding-right: 7%;
   /*  border: 1px solid rgba(120,120,120,0.3);  test */
@@ -291,19 +291,32 @@ p.featureComparison {
   text-align: center;
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --update-background: #242424;
+    --update-text: white;
+    --update-version: #a8ccff;
+    background-color: var(--update-background);
+  }
+
+  body :is(h1, h2) {
+    color: var(--update-text);
+  }
+}
+
 body, body * {
-  background-color: white;
-  color: rgb(20,15,05);
+  background-color: var(--update-background, white);
+  color: var(--update-text, rgb(20,15,05));
 }
 
 body p, body li {
-  background-color: white;
-  color: rgb(20,15,05);
+  background-color: var(--update-background, white);
+  color: var(--update-text, rgb(20,15,05));
   font-size: 12pt;
 }
 
 .versionnumber {
-  color: darkblue;
+  color: var(--update-version, darkblue);
 }
 
 /* animation */

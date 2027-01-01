@@ -429,7 +429,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}{b}{+extensionName} 6.20 fixes regressions caused by recent Thunderbird changes.{/b} Its main focus is restoring the layout of the QuickFolders Settings tab in Thunderbird 162 and 163. This update gives Settings a more responsive layout and adds new search options and interactive help to {i}{+qf.tab.findRelated}{/i}.{/P}"
+    "message": "{P}{b}Happy New Year!{/b} In 2027, we’ll keep working to stay ahead of Thunderbird changes and keep {+extensionName} running smoothly. We’re gradually converting more of the interface to HTML so it’s easier to maintain as Thunderbird evolves. The latest example is {i}Tab Properties{/i}, where you can now preview colors before saving.{/P}"
   },
   "newsSection.intro": {
     "message": "{P}We continue to follow Thunderbird’s monthly release cycle to ensure compatibility and stability. As always, this work is entirely financed by license sales.{/P}"
@@ -2720,7 +2720,7 @@
   },
   "whats-new-list": {
     "description": "🇬🇧 change log",
-    "message": "{L} {b}{+extensionName}{/b} is now compatible with Thunderbird 163.{/L}{L} Restored broken styling of {+extensionName} settings in Thunderbird 162 and improved responsiveness for smaller screens. [issue 734]{/L}{L} When you create a folder and add it as a QuickFolders tab, {b}quickMove{/b} now lets you choose the tab's category. [issue 731]{/L}{L} Fixed Download Folder for IMAP folders. [issue 729]{/L}{sect}Improvements: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Added interactive help, with tips for patterns and capture groups. [issue 732]{/L}{L} Added options to remove punctuation from search terms. [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} preserves manually edited Quick Filter text by default. You can now turn this off in Global options.{/L}"
+    "message": "{sect}Maintenance Update 6.20.1{/sect}{L} {b}{+extensionName}{/b} is now compatible with Thunderbird 164.{/L}{L} The new HTML {i}Tab Properties{/i} popup lets you preview colors and save changes to the original tab even after switching tabs. [issue 738]{/L}{L} Updated folder menu icons and added an icon to {i}Configure search patterns…{/i}. [issue 737]{/L}{L} Fixed {i}Search Messages{/i} in Thunderbird versions before 160. [issue 724]{/L}{sect}Highlights from version 6.20{/sect}{L} Restored broken styling of {+extensionName} settings in Thunderbird 162 and improved responsiveness for smaller screens. [issue 734]{/L}{L} When you create a folder and add it as a QuickFolders tab, {b}quickMove{/b} now lets you choose the tab's category. [issue 731]{/L}{L} Fixed Download Folder for IMAP folders. [issue 729]{/L}{sect}Improvements: {i}{+qf.tab.findRelated}{/i}{/sect}{L} Added interactive help, with tips for patterns and capture groups. [issue 732]{/L}{L} Added options to remove punctuation from search terms. [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} preserves manually edited Quick Filter text by default. You can now turn this off in Global options.{/L}"
   },
   "whats-new-maintenance": {
     "message": "Maintenance Update $ver$. This release addresses urgent regressions following the previous release.",

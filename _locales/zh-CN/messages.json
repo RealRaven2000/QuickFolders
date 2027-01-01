@@ -426,7 +426,7 @@
     }
   },
   "newsSection.important": {
-    "message": "{P}{b}{+extensionName} 6.20 修复了 Thunderbird 近期更改引发的问题。{/b} 此版本主要恢复 QuickFolders 设置标签页在 Thunderbird 162 和 163 中的布局。设置界面能够更好地适配较小的屏幕，{i}{+qf.tab.findRelated}{/i} 也新增了搜索选项和交互式帮助。{/P}"
+    "message": "{P}{b}新年快乐！{/b} 2027 年，我们会继续尽早跟进 Thunderbird 的变化，确保 {+extensionName} 顺畅运行。我们正逐步将界面改用 HTML，以便在 Thunderbird 不断更新时更轻松地维护界面。最近的例子是“{i}标签页属性{/i}”，现在您可以在保存前预览颜色。{/P}"
   },
   "newsSection.intro": {
     "message": "{P}我们持续跟进 Thunderbird 的每月更新周期，以确保兼容性和稳定性。与往常一样，这项工作完全依赖于许可证销售资助。{/P}"
@@ -2574,7 +2574,7 @@
   },
   "whats-new-list": {
     "description": "🇨🇳 change log",
-    "message": "{L} {b}{+extensionName}{/b} 现已兼容 Thunderbird 163。{/L}{L} 恢复了 {+extensionName} 设置界面在 Thunderbird 162 中的样式，并改善了在较小屏幕上的显示效果。 [issue 734]{/L}{L} 创建文件夹并将其添加为 QuickFolders 标签页时，现在可以通过 {b}quickMove{/b} 选择该标签页的类别。 [issue 731]{/L}{L} 修复了 IMAP 文件夹的“{+qfDownloadAll}”命令。 [issue 729]{/L}{sect}改进：{i}{+qf.tab.findRelated}{/i}{/sect}{L} 新增交互式帮助，提供有关搜索模式和捕获组的提示。 [issue 732]{/L}{L} 新增从搜索词中移除标点符号的选项。 [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} 默认保留在快速筛选器中手动编辑的文本。您可以在“{+findRelated.options.title}”中关闭此行为。{/L}"
+    "message": "{sect}维护更新 6.20.1{/sect}{L} {b}{+extensionName}{/b} 现已兼容 Thunderbird 164。{/L}{L} 在新版 HTML“{i}标签页属性{/i}”窗口中，您可以预览颜色，即使切换到其他标签页，也能将更改保存到原来的标签页。 [issue 738]{/L}{L} 更新了文件夹菜单图标，并为“{i}配置搜索模式…{/i}”添加了图标。 [issue 737]{/L}{L} 修复了 Thunderbird 160 之前版本中“{i}搜索消息{/i}”无法打开的问题。 [issue 724]{/L}{sect}6.20 版亮点{/sect}{L} 恢复了 {+extensionName} 设置界面在 Thunderbird 162 中的样式，并改善了在较小屏幕上的显示效果。 [issue 734]{/L}{L} 创建文件夹并将其添加为 QuickFolders 标签页时，现在可以通过 {b}quickMove{/b} 选择该标签页的类别。 [issue 731]{/L}{L} 修复了 IMAP 文件夹的“{+qfDownloadAll}”命令。 [issue 729]{/L}{sect}改进：{i}{+qf.tab.findRelated}{/i}{/sect}{L} 新增交互式帮助，提供有关搜索模式和捕获组的提示。 [issue 732]{/L}{L} 新增从搜索词中移除标点符号的选项。 [issue 733]{/L}{L} {i}{+qf.tab.findRelated}{/i} 默认保留在快速筛选器中手动编辑的文本。您可以在“{+findRelated.options.title}”中关闭此行为。{/L}"
   },
   "whats-new-maintenance": {
     "message": "维护更新 $ver$。此版本修复了上一版本引入、需要紧急处理的回归问题。",

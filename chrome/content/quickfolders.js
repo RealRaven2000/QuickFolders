@@ -390,7 +390,7 @@ var { MailServices } = ChromeUtils.importESModule("resource:///modules/MailServi
     ## [issue 728] Fixed: Dragging messages to a QuickFolders tab fails in Thunderbird 162.0
     ## Pass the target window to getCurrentSession() so Thunderbird resolves the drag session for that window.
 
-  6.20 QuickFolders Pro - WIP
+  6.20 QuickFolders Pro - 13/12/2026
     ## [issue 729] Fixed and renamed the IMAP Download Folder command.
        Download missing message bodies for offline use in the folder whose menu was opened.
     ## [issue 731] Converted quickMove to new folder to html, added optional category picker
@@ -399,6 +399,12 @@ var { MailServices } = ChromeUtils.importESModule("resource:///modules/MailServi
     ## [issue 734] Restored Settings styling after Thunderbird 162 restricted built-in stylesheets.
     ## Added a switch to hide the QuickFolders toolbar on the settings tab
 
+  6.20.1 QuickFolders Pro - WIP
+    ## [issue 737] New Icons in folder popup command menus
+    ## [issue 724] Fixed a regression in QuickFolders 6.20 that prevented the Search Messages dialog from opening in Thunderbird versions before 160.
+    ## [issue 738] Converted Tab Properties popup to HTML + custom added color picker with live preview
+
+
 
 	TO DO next
 	==========
@@ -406,7 +412,6 @@ var { MailServices } = ChromeUtils.importESModule("resource:///modules/MailServi
     ## [issue 504] Clicking a QuickFolders tab from a search result (show as list) should open a new tab.
     ## [issue 494] Global Settings tab for find related functions (go next = to delete quick search)
     ## [issue 423] Color Tabs with unread messages
-    ## [issue ] convert Tab-Specific Properties to HTML
     ## [issue ]
 
 	Future Work

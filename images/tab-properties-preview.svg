@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200">
+<g>
+    <rect width="420" height="200" rx="12" fill="#eef1f5" />
+
+    <defs>
+      <linearGradient id="tabBlue" x2="0" y2="1">
+          <stop stop-color="#81d6ff" />
+          <stop offset="1" stop-color="#1572ce" />
+        </linearGradient>
+      <g id="icon4" stroke-linejoin="round">
+        <path fill="url(#tabBlue)" stroke="#164f89" d="M1.5 13.5v-5q0-2 2-2h8q2 0 2 2v5Z" />
+        <path fill="none" stroke="#caf1ff" d="M2.5 12V8.5q0-1 1-1H11" />
+        <path stroke="#105695" stroke-width="2" d="M0 14h16" />
+        <path stroke="#79caff" d="M0 13.5h16" />
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 6.5 7.5 10 14 2" stroke="#743900" stroke-width="4" />
+          <path d="M4 6.5 7.5 10 14 2" stroke="#ffbf24" stroke-width="2.3" />
+        </g>
+      </g>
+    </defs>
+    <g transform="translate(0 0)">
+      <use href="#icon4" transform="translate(10 10) scale(10)" />
+      <g font-family="Segoe UI, sans-serif" font-size="14">
+        <text x="60" y="190" fill="#384455">10× detail</text>
+        <rect x="180" y="11" width="230" height="84" rx="8" fill="white" />
+        <rect x="180" y="105" width="230" height="84" rx="8" fill="#292c32" />
+        <g id="sizes4">
+          <use href="#icon4" transform="translate(211 38)" />
+          <use href="#icon4" transform="translate(285 36) scale(1.25)" />
+          <use href="#icon4" transform="translate(359 34) scale(1.5)" />
+          <g text-anchor="middle" fill="currentColor">
+            <text x="219" y="79">16 px</text>
+            <text x="295" y="79">20 px</text>
+            <text x="371" y="79">24 px</text>
+          </g>
+        </g>
+        <use href="#sizes4" y="94" color="white" />
+      </g>
+    </g>
+  </g>
+</svg>

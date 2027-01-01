@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200">
+<defs>
+    <g id="download" stroke-linejoin="round">
+      <linearGradient id="sky" x2="0" y2="1">
+        <stop stop-color="#b5ecff"/>
+        <stop offset="1" stop-color="#459fee"/>
+      </linearGradient>
+      <path fill="url(#sky)" stroke="#1b609b"
+            d="M4 10.5a3.5 3.5 0 0 1-.25-7A4.55 4.55 0 0 1 12.5 5
+               a2.76 2.76 0 0 1 0 5.5Z"/>
+      <path fill="none" stroke="#edfaff" stroke-linecap="round"
+            d="M5 4.5q1.5-4 5-2"/>
+      <path fill="#fff1a3" stroke="#db9200"
+            d="M1 11.5h4l1 1h9v3H1Z"/>
+      <path fill="#1764b0" stroke="white" stroke-width="1"
+            d="M6.5 5h3v4H12.5L8 13.5 3.5 9h3Z"/>
+    </g>
+  </defs>
+  <rect width="420" height="200" rx="12" fill="#eef1f5"/>
+  <use href="#download" transform="translate(10 10) scale(10)"/>
+  <g font-family="Segoe UI, sans-serif" font-size="14">
+    <text x="60" y="190" fill="#384455">10× detail</text>
+    <rect x="180" y="11" width="230" height="84" rx="8" fill="white"/>
+    <rect x="180" y="105" width="230" height="84" rx="8" fill="#292c32"/>
+    <g id="sizes">
+      <use href="#download" transform="translate(211 38)"/>
+      <use href="#download" transform="translate(285 36) scale(1.25)"/>
+      <use href="#download" transform="translate(359 34) scale(1.5)"/>
+      <g text-anchor="middle" fill="currentColor">
+        <text x="219" y="79">16 px</text>
+        <text x="295" y="79">20 px</text>
+        <text x="371" y="79">24 px</text>
+      </g>
+    </g>
+    <use href="#sizes" y="94" color="white"/>
+  </g>
+</svg>

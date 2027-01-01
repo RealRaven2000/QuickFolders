@@ -299,12 +299,80 @@
     </li>
     
     -->
-    <li id="6.20">
-      <a name="6.19.2">&nbsp;</a>
+    <li id="6.20.1">
+      <a name="6.20.1">&nbsp;</a>
       <h4>
-        <a href="https://addons.thunderbird.net/thunderbird/addon/quickfolders-tabbed-folders/versions/6.20"
-          onclick="alert('This is still Work in Progress!\nPlease mail me if you want a preview version for testing.')">
-          Version 6.20 - WIP
+        <a href="https://addons.thunderbird.net/thunderbird/addon/quickfolders-tabbed-folders/versions/6.20.1">
+          Version 6.20.1 - WIP
+        </a>
+      </h4>
+      <p>
+        <strong>QuickFolders is now compatible with Thunderbird 164.</strong>
+        We continue to move parts of the interface to HTML so we can more
+        easily adapt them to future Thunderbird changes.
+      </p>
+      <ul>
+        <li>
+          <p>
+            To customize a tab, right-click it and choose
+            <em>QuickFolders Commands</em> &gt; <em>Tab-specific Properties…</em>.
+            The new HTML dialog lets you preview colors before saving.
+            If you switch tabs to compare colors, <em>Apply</em> and
+            <em>OK</em> still save your changes to the tab you originally
+            opened the dialog for.
+            <a href="https://github.com/RealRaven2000/QuickFolders/issues/738">[issue 738]</a>
+          </p>
+          <a href="images/properties-new.png">
+            <img src="images/properties-new.png" loading="lazy"
+              width="390" style="max-width: 100%; height: auto;"
+              alt="Advanced Properties showing the tab text color picker">
+          </a>
+        </li>
+        <li>
+          <p>
+            We refreshed the icons in the folder popup menus.
+            <em>QuickFolders Commands</em> contains actions for the tab,
+            while <em>Mail Folder Commands</em> lets you work with the
+            underlying folder. We also added the magnifying glass and
+            wildcard icon from <em>Find related mails</em> to
+            <em>Configure search patterns…</em>.
+            <a href="https://github.com/RealRaven2000/QuickFolders/issues/737">[issue 737]</a>
+          </p>
+          <p>
+            These drawings show <em>Tab-specific Properties</em> with custom
+            settings saved, <em>Search Messages</em> and <em>Download Folder</em>
+            on light and dark backgrounds at 16, 20 and 24 pixels.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <img src="images/tab-properties-preview.svg" loading="lazy"
+              width="300" style="max-width: 100%; height: auto;"
+              alt="Tab-specific Properties with custom settings saved">
+            <img src="images/search-preview.svg" loading="lazy"
+              width="300" style="max-width: 100%; height: auto;"
+              alt="Search Messages icon concept">
+            <img src="images/download-preview.svg" loading="lazy"
+              width="300" style="max-width: 100%; height: auto;"
+              alt="Download Folder icon concept">
+          </div>
+        </li>
+        <li>
+          <p>
+            <em>Search Messages</em> opens again in Thunderbird versions
+            before 160. Thunderbird 160 renamed <code>SearchDialog.xhtml</code>
+            to <code>searchDialog.xhtml</code>. In QuickFolders 6.20 the
+            version check was missing the running Thunderbird version, so
+            older installations tried to open the newer filename. We now
+            pass the version to the check and select the correct file.
+            <a href="https://github.com/RealRaven2000/QuickFolders/issues/724">[issue 724]</a>
+          </p>
+        </li>
+      </ul>
+    </li>
+    <li id="6.20">
+      <a name="6.20">&nbsp;</a>
+      <h4>
+        <a href="https://addons.thunderbird.net/thunderbird/addon/quickfolders-tabbed-folders/versions/6.20">
+          Version 6.20 - 13/12/2026
         </a>
       </h4>
       <p>
